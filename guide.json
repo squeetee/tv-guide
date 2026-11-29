@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T04:01:25.657368-06:00",
+  "generated_at": "2026-11-29T04:16:24.316094-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-11-29T04:01:25.657368-06:00",
-  "window_end": "2026-11-29T10:01:25.657368-06:00",
+  "window_start": "2026-11-29T04:16:24.316094-06:00",
+  "window_end": "2026-11-29T10:16:24.316094-06:00",
   "channel_count": 16,
-  "programme_count": 1304,
+  "programme_count": 1302,
   "channels": [
     {
       "id": "C2.50.tunarr.com",
@@ -116,13 +116,6 @@
       "name": "Kidz!",
       "programmes": [
         {
-          "title": "Star Wars: The Clone Wars",
-          "start": "2026-11-29T03:52:40-06:00",
-          "stop": "2026-11-29T04:15:48-06:00",
-          "episode_title": "The Box",
-          "description": "The disguised Obi-Wan accompanies Cad Bane and Moralo Eval to Serenno, where they enlist in a brutal competition with other bounty hunters from around the galaxy to determine who will participate in a plot to kidnap the Chancellor."
-        },
-        {
           "title": "Elemental",
           "start": "2026-11-29T04:15:48-06:00",
           "stop": "2026-11-29T05:58:10-06:00",
@@ -231,13 +224,13 @@
         {
           "title": "Mother of the Goddess' Dormitory",
           "start": "2026-11-29T06:39:41-06:00",
-          "stop": "2026-11-29T07:04:47-06:00",
+          "stop": "2026-11-29T07:04:48-06:00",
           "episode_title": "Kiriya Wishes Upon a Christmas",
           "description": "Kiriya’s family always throws a Christmas party for their dojo, but this year she’ll have to run it all by herself! Can Koushi and Atena help her spread some holiday cheer?"
         },
         {
           "title": "Mother of the Goddess' Dormitory",
-          "start": "2026-11-29T07:04:47-06:00",
+          "start": "2026-11-29T07:04:48-06:00",
           "stop": "2026-11-29T07:29:54-06:00",
           "episode_title": "Sutea Reflects on the Kotatsu / Koushi Tackles Spring Cleaning",
           "description": "A kotatsu brings warmth into the household… warmth and shenanigans, that is. Will Kouichi be able to break free of the kotatsu’s cozy clutches?"
@@ -442,6 +435,13 @@
           "stop": "2026-11-29T10:08:12-06:00",
           "episode_title": "The Witches from Earth",
           "description": "Earth House travels to Plant Quetta to pick up the Aerial. A series of misunderstandings and her own insecurity causes Suletta to believe that her friends think of her as useless and unreliable. The facility is attacked by hostile forces."
+        },
+        {
+          "title": "Mobile Suit Gundam: The Witch from Mercury",
+          "start": "2026-11-29T10:08:12-06:00",
+          "stop": "2026-11-29T10:33:03-06:00",
+          "episode_title": "Keep Marching On Instead of Running Off",
+          "description": "Suletta has to change her attitude if she's going to save Miorine and everyone else. Meanwhile, Miorine and Guel will fight to survive."
         }
       ],
       "logo": "logos/45.png"
@@ -588,6 +588,13 @@
           "stop": "2026-11-29T10:16:05-06:00",
           "episode_title": "Farewell in Side Six",
           "description": "In need of repairs, the White Base is attacked outside the neutral Side Six by a fleet led by Captain Coskon."
+        },
+        {
+          "title": "Mobile Suit Gundam 0080: War in the Pocket",
+          "start": "2026-11-29T10:16:05-06:00",
+          "stop": "2026-11-29T10:44:20-06:00",
+          "episode_title": "Over the River and Through the Woods",
+          "description": "Al sneaks through the conduit back to Bernie and tells him he got pictures of a Federation mobile suit."
         }
       ],
       "logo": "logos/47.png"
@@ -597,13 +604,6 @@
       "number": 48,
       "name": "Cosmic Era",
       "programmes": [
-        {
-          "title": "Mobile Suit Gundam Seed Destiny",
-          "start": "2026-11-29T03:50:09-06:00",
-          "stop": "2026-11-29T04:14:58-06:00",
-          "episode_title": "Athrun on the Run",
-          "description": "Athrun, after being framed a traitor, escapes with Meyrin Hawke."
-        },
         {
           "title": "Mobile Suit Gundam Seed Destiny",
           "start": "2026-11-29T04:14:58-06:00",
@@ -700,6 +700,12 @@
           "start": "2026-11-29T09:37:22-06:00",
           "stop": "2026-11-29T10:01:40-06:00",
           "episode_title": "Episode 51"
+        },
+        {
+          "title": "Mobile Suit Gundam Seed Destiny",
+          "start": "2026-11-29T10:01:40-06:00",
+          "stop": "2026-11-29T10:48:37-06:00",
+          "episode_title": "Episode 1"
         }
       ],
       "logo": "logos/48.png"
@@ -835,6 +841,13 @@
           "stop": "2026-11-29T10:07:14-06:00",
           "episode_title": "Orpheus",
           "description": "In a firefight with Jaffa, Teal'c takes a staff blast to the gut. Without his symbiote, he cannot regenerate as he once did. Daniel feels that he cannot remember something important, so he goes searching through the logs for any sign of his lost knowledge. Teal'c expresses his feelings that the Tretonin has made him weak."
+        },
+        {
+          "title": "Stargate SG-1",
+          "start": "2026-11-29T10:07:14-06:00",
+          "stop": "2026-11-29T10:50:23-06:00",
+          "episode_title": "Revisions",
+          "description": "The team gates to a climate-controlled environment amidst a toxic wasteland, whose people are all linked to a central computer."
         }
       ],
       "logo": "logos/65.png"
@@ -844,13 +857,6 @@
       "number": 66,
       "name": "Starfleet",
       "programmes": [
-        {
-          "title": "Star Trek: The Next Generation",
-          "start": "2026-11-29T03:31:46-06:00",
-          "stop": "2026-11-29T04:15:33-06:00",
-          "episode_title": "Redemption (1)",
-          "description": "Stardate: 44995.3. Worf must choose between his people and the Federation when a civil war threatens to destroy the Klingon Empire."
-        },
         {
           "title": "Star Trek",
           "start": "2026-11-29T04:15:33-06:00",
@@ -953,251 +959,6 @@
       "number": 101,
       "name": "Promos",
       "programmes": [
-        {
-          "title": "Promo - Action",
-          "start": "2026-11-29T04:01:18-06:00",
-          "stop": "2026-11-29T04:01:36-06:00"
-        },
-        {
-          "title": "Cross Promo - Anime Cinema",
-          "start": "2026-11-29T04:01:36-06:00",
-          "stop": "2026-11-29T04:01:54-06:00"
-        },
-        {
-          "title": "Promo - Action",
-          "start": "2026-11-29T04:01:54-06:00",
-          "stop": "2026-11-29T04:02:12-06:00"
-        },
-        {
-          "title": "Promo - Kidz!",
-          "start": "2026-11-29T04:02:12-06:00",
-          "stop": "2026-11-29T04:02:30-06:00"
-        },
-        {
-          "title": "Cross Promo - Mobile Suit Network",
-          "start": "2026-11-29T04:02:30-06:00",
-          "stop": "2026-11-29T04:02:48-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 1",
-          "start": "2026-11-29T04:02:48-06:00",
-          "stop": "2026-11-29T04:03:06-06:00"
-        },
-        {
-          "title": "Cross Promo - Cosmic Era",
-          "start": "2026-11-29T04:03:06-06:00",
-          "stop": "2026-11-29T04:03:24-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 2",
-          "start": "2026-11-29T04:03:24-06:00",
-          "stop": "2026-11-29T04:03:42-06:00"
-        },
-        {
-          "title": "Promo - Gundam Browser Shooter 2",
-          "start": "2026-11-29T04:03:42-06:00",
-          "stop": "2026-11-29T04:04:00-06:00"
-        },
-        {
-          "title": "Cross Promo - Starfleet",
-          "start": "2026-11-29T04:04:00-06:00",
-          "stop": "2026-11-29T04:04:18-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 2",
-          "start": "2026-11-29T04:04:18-06:00",
-          "stop": "2026-11-29T04:04:36-06:00"
-        },
-        {
-          "title": "Promo - Gundam Tower Defense 1",
-          "start": "2026-11-29T04:04:36-06:00",
-          "stop": "2026-11-29T04:04:54-06:00"
-        },
-        {
-          "title": "Cross Promo - Fright Night",
-          "start": "2026-11-29T04:04:54-06:00",
-          "stop": "2026-11-29T04:05:12-06:00"
-        },
-        {
-          "title": "Promo - The Movie Channel",
-          "start": "2026-11-29T04:05:12-06:00",
-          "stop": "2026-11-29T04:05:30-06:00"
-        },
-        {
-          "title": "Promo - Comedy",
-          "start": "2026-11-29T04:05:30-06:00",
-          "stop": "2026-11-29T04:05:48-06:00"
-        },
-        {
-          "title": "Cross Promo - Anime Cinema",
-          "start": "2026-11-29T04:05:48-06:00",
-          "stop": "2026-11-29T04:06:06-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 2",
-          "start": "2026-11-29T04:06:06-06:00",
-          "stop": "2026-11-29T04:06:24-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 2",
-          "start": "2026-11-29T04:06:24-06:00",
-          "stop": "2026-11-29T04:06:42-06:00"
-        },
-        {
-          "title": "Cross Promo - Japanimation",
-          "start": "2026-11-29T04:06:42-06:00",
-          "stop": "2026-11-29T04:07:00-06:00"
-        },
-        {
-          "title": "Cross Promo - Kidz!",
-          "start": "2026-11-29T04:07:00-06:00",
-          "stop": "2026-11-29T04:07:18-06:00"
-        },
-        {
-          "title": "Promo - Starfleet",
-          "start": "2026-11-29T04:07:18-06:00",
-          "stop": "2026-11-29T04:07:36-06:00"
-        },
-        {
-          "title": "Promo - Gundam TV",
-          "start": "2026-11-29T04:07:36-06:00",
-          "stop": "2026-11-29T04:07:54-06:00"
-        },
-        {
-          "title": "Cross Promo - Starfleet",
-          "start": "2026-11-29T04:07:54-06:00",
-          "stop": "2026-11-29T04:08:12-06:00"
-        },
-        {
-          "title": "Promo - Gundam Movies",
-          "start": "2026-11-29T04:08:12-06:00",
-          "stop": "2026-11-29T04:08:30-06:00"
-        },
-        {
-          "title": "Promo - The Movie Channel",
-          "start": "2026-11-29T04:08:30-06:00",
-          "stop": "2026-11-29T04:08:49-06:00"
-        },
-        {
-          "title": "Cross Promo - Sci-Fi",
-          "start": "2026-11-29T04:08:49-06:00",
-          "stop": "2026-11-29T04:09:07-06:00"
-        },
-        {
-          "title": "Cross Promo - Fright Night",
-          "start": "2026-11-29T04:09:07-06:00",
-          "stop": "2026-11-29T04:09:25-06:00"
-        },
-        {
-          "title": "Promo - Gundam Browser Shooter 1",
-          "start": "2026-11-29T04:09:25-06:00",
-          "stop": "2026-11-29T04:09:43-06:00"
-        },
-        {
-          "title": "Cross Promo - Gundam Theater",
-          "start": "2026-11-29T04:09:43-06:00",
-          "stop": "2026-11-29T04:10:19-06:00"
-        },
-        {
-          "title": "Promo - TV Shows",
-          "start": "2026-11-29T04:10:19-06:00",
-          "stop": "2026-11-29T04:10:37-06:00"
-        },
-        {
-          "title": "Cross Promo - Anime Cinema",
-          "start": "2026-11-29T04:10:37-06:00",
-          "stop": "2026-11-29T04:10:55-06:00"
-        },
-        {
-          "title": "Promo - Gundam TV",
-          "start": "2026-11-29T04:10:55-06:00",
-          "stop": "2026-11-29T04:11:13-06:00"
-        },
-        {
-          "title": "Promo - Starfleet",
-          "start": "2026-11-29T04:11:13-06:00",
-          "stop": "2026-11-29T04:11:31-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 1",
-          "start": "2026-11-29T04:11:31-06:00",
-          "stop": "2026-11-29T04:11:49-06:00"
-        },
-        {
-          "title": "Promo - Stargate Command",
-          "start": "2026-11-29T04:11:49-06:00",
-          "stop": "2026-11-29T04:12:07-06:00"
-        },
-        {
-          "title": "Promo - Comedy",
-          "start": "2026-11-29T04:12:07-06:00",
-          "stop": "2026-11-29T04:12:25-06:00"
-        },
-        {
-          "title": "Cross Promo - Adrenaline",
-          "start": "2026-11-29T04:12:25-06:00",
-          "stop": "2026-11-29T04:12:43-06:00"
-        },
-        {
-          "title": "Cross Promo - The Movie Channel",
-          "start": "2026-11-29T04:12:43-06:00",
-          "stop": "2026-11-29T04:13:01-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 2",
-          "start": "2026-11-29T04:13:01-06:00",
-          "stop": "2026-11-29T04:13:19-06:00"
-        },
-        {
-          "title": "Promo - Action",
-          "start": "2026-11-29T04:13:19-06:00",
-          "stop": "2026-11-29T04:13:37-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 2",
-          "start": "2026-11-29T04:13:37-06:00",
-          "stop": "2026-11-29T04:13:55-06:00"
-        },
-        {
-          "title": "Cross Promo - Anime Cinema",
-          "start": "2026-11-29T04:13:55-06:00",
-          "stop": "2026-11-29T04:14:13-06:00"
-        },
-        {
-          "title": "Promo - The Movie Channel",
-          "start": "2026-11-29T04:14:13-06:00",
-          "stop": "2026-11-29T04:14:31-06:00"
-        },
-        {
-          "title": "Cross Promo - Starfleet",
-          "start": "2026-11-29T04:14:31-06:00",
-          "stop": "2026-11-29T04:14:49-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 2",
-          "start": "2026-11-29T04:14:49-06:00",
-          "stop": "2026-11-29T04:15:07-06:00"
-        },
-        {
-          "title": "Promo - Comedy",
-          "start": "2026-11-29T04:15:07-06:00",
-          "stop": "2026-11-29T04:15:25-06:00"
-        },
-        {
-          "title": "Cross Promo - Gundam Theater",
-          "start": "2026-11-29T04:15:25-06:00",
-          "stop": "2026-11-29T04:15:43-06:00"
-        },
-        {
-          "title": "Cross Promo - Syndication",
-          "start": "2026-11-29T04:15:43-06:00",
-          "stop": "2026-11-29T04:16:01-06:00"
-        },
-        {
-          "title": "Promo - Anime TV",
-          "start": "2026-11-29T04:16:01-06:00",
-          "stop": "2026-11-29T04:16:19-06:00"
-        },
         {
           "title": "Cross Promo - Stargate Command",
           "start": "2026-11-29T04:16:19-06:00",
@@ -6852,6 +6613,236 @@
           "title": "Promo - TV Shows",
           "start": "2026-11-29T10:01:25-06:00",
           "stop": "2026-11-29T10:01:43-06:00"
+        },
+        {
+          "title": "Cross Promo - Syndication",
+          "start": "2026-11-29T10:01:43-06:00",
+          "stop": "2026-11-29T10:02:01-06:00"
+        },
+        {
+          "title": "Cross Promo - Comedy",
+          "start": "2026-11-29T10:02:01-06:00",
+          "stop": "2026-11-29T10:02:19-06:00"
+        },
+        {
+          "title": "Cross Promo - Starfleet",
+          "start": "2026-11-29T10:02:19-06:00",
+          "stop": "2026-11-29T10:02:37-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 1",
+          "start": "2026-11-29T10:02:37-06:00",
+          "stop": "2026-11-29T10:02:55-06:00"
+        },
+        {
+          "title": "Cross Promo - Kidz!",
+          "start": "2026-11-29T10:02:55-06:00",
+          "stop": "2026-11-29T10:03:13-06:00"
+        },
+        {
+          "title": "Cross Promo - Universal Century",
+          "start": "2026-11-29T10:03:13-06:00",
+          "stop": "2026-11-29T10:03:31-06:00"
+        },
+        {
+          "title": "Cross Promo - Starfleet",
+          "start": "2026-11-29T10:03:31-06:00",
+          "stop": "2026-11-29T10:03:49-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 1",
+          "start": "2026-11-29T10:03:49-06:00",
+          "stop": "2026-11-29T10:04:07-06:00"
+        },
+        {
+          "title": "Promo - Anime TV",
+          "start": "2026-11-29T10:04:07-06:00",
+          "stop": "2026-11-29T10:04:25-06:00"
+        },
+        {
+          "title": "Promo - Universal Century",
+          "start": "2026-11-29T10:04:25-06:00",
+          "stop": "2026-11-29T10:04:43-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 2",
+          "start": "2026-11-29T10:04:43-06:00",
+          "stop": "2026-11-29T10:05:01-06:00"
+        },
+        {
+          "title": "Promo - Stargate Command",
+          "start": "2026-11-29T10:05:01-06:00",
+          "stop": "2026-11-29T10:05:19-06:00"
+        },
+        {
+          "title": "Promo - Squeetee.com 2",
+          "start": "2026-11-29T10:05:19-06:00",
+          "stop": "2026-11-29T10:05:37-06:00"
+        },
+        {
+          "title": "Promo - Action",
+          "start": "2026-11-29T10:05:37-06:00",
+          "stop": "2026-11-29T10:05:55-06:00"
+        },
+        {
+          "title": "Cross Promo - Starfleet",
+          "start": "2026-11-29T10:05:55-06:00",
+          "stop": "2026-11-29T10:06:14-06:00"
+        },
+        {
+          "title": "Promo - Kidz!",
+          "start": "2026-11-29T10:06:14-06:00",
+          "stop": "2026-11-29T10:06:50-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 1",
+          "start": "2026-11-29T10:06:50-06:00",
+          "stop": "2026-11-29T10:07:08-06:00"
+        },
+        {
+          "title": "Promo - Kidz!",
+          "start": "2026-11-29T10:07:08-06:00",
+          "stop": "2026-11-29T10:07:44-06:00"
+        },
+        {
+          "title": "Promo - Comedy",
+          "start": "2026-11-29T10:07:44-06:00",
+          "stop": "2026-11-29T10:08:02-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 1",
+          "start": "2026-11-29T10:08:02-06:00",
+          "stop": "2026-11-29T10:08:20-06:00"
+        },
+        {
+          "title": "Cross Promo - Comedy",
+          "start": "2026-11-29T10:08:20-06:00",
+          "stop": "2026-11-29T10:08:38-06:00"
+        },
+        {
+          "title": "Cross Promo - Universal Century",
+          "start": "2026-11-29T10:08:38-06:00",
+          "stop": "2026-11-29T10:08:56-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 2",
+          "start": "2026-11-29T10:08:56-06:00",
+          "stop": "2026-11-29T10:09:14-06:00"
+        },
+        {
+          "title": "Promo - TV Shows",
+          "start": "2026-11-29T10:09:14-06:00",
+          "stop": "2026-11-29T10:09:32-06:00"
+        },
+        {
+          "title": "Cross Promo - Mobile Suit Network",
+          "start": "2026-11-29T10:09:32-06:00",
+          "stop": "2026-11-29T10:09:50-06:00"
+        },
+        {
+          "title": "Cross Promo - Starfleet",
+          "start": "2026-11-29T10:09:50-06:00",
+          "stop": "2026-11-29T10:10:08-06:00"
+        },
+        {
+          "title": "Promo - Squeetee.com 1",
+          "start": "2026-11-29T10:10:08-06:00",
+          "stop": "2026-11-29T10:10:26-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 2",
+          "start": "2026-11-29T10:10:26-06:00",
+          "stop": "2026-11-29T10:10:44-06:00"
+        },
+        {
+          "title": "Cross Promo - Syndication",
+          "start": "2026-11-29T10:10:44-06:00",
+          "stop": "2026-11-29T10:11:02-06:00"
+        },
+        {
+          "title": "Cross Promo - Fright Night",
+          "start": "2026-11-29T10:11:02-06:00",
+          "stop": "2026-11-29T10:11:20-06:00"
+        },
+        {
+          "title": "Cross Promo - Universal Century",
+          "start": "2026-11-29T10:11:20-06:00",
+          "stop": "2026-11-29T10:11:38-06:00"
+        },
+        {
+          "title": "Promo - Comedy",
+          "start": "2026-11-29T10:11:38-06:00",
+          "stop": "2026-11-29T10:12:14-06:00"
+        },
+        {
+          "title": "Promo - Anime TV",
+          "start": "2026-11-29T10:12:14-06:00",
+          "stop": "2026-11-29T10:12:32-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 1",
+          "start": "2026-11-29T10:12:32-06:00",
+          "stop": "2026-11-29T10:12:50-06:00"
+        },
+        {
+          "title": "Cross Promo - Stargate Command",
+          "start": "2026-11-29T10:12:50-06:00",
+          "stop": "2026-11-29T10:13:08-06:00"
+        },
+        {
+          "title": "Promo - Universal Century",
+          "start": "2026-11-29T10:13:08-06:00",
+          "stop": "2026-11-29T10:13:26-06:00"
+        },
+        {
+          "title": "Promo - The Movie Channel",
+          "start": "2026-11-29T10:13:26-06:00",
+          "stop": "2026-11-29T10:13:44-06:00"
+        },
+        {
+          "title": "Cross Promo - Fright Night",
+          "start": "2026-11-29T10:13:44-06:00",
+          "stop": "2026-11-29T10:14:02-06:00"
+        },
+        {
+          "title": "Promo - Stargate Command",
+          "start": "2026-11-29T10:14:02-06:00",
+          "stop": "2026-11-29T10:14:20-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 1",
+          "start": "2026-11-29T10:14:20-06:00",
+          "stop": "2026-11-29T10:14:38-06:00"
+        },
+        {
+          "title": "Cross Promo - Mobile Suit Network",
+          "start": "2026-11-29T10:14:38-06:00",
+          "stop": "2026-11-29T10:14:56-06:00"
+        },
+        {
+          "title": "Cross Promo - Stargate Command",
+          "start": "2026-11-29T10:14:56-06:00",
+          "stop": "2026-11-29T10:15:14-06:00"
+        },
+        {
+          "title": "Cross Promo - Anime Cinema",
+          "start": "2026-11-29T10:15:14-06:00",
+          "stop": "2026-11-29T10:15:32-06:00"
+        },
+        {
+          "title": "Cross Promo - Kidz!",
+          "start": "2026-11-29T10:15:32-06:00",
+          "stop": "2026-11-29T10:15:50-06:00"
+        },
+        {
+          "title": "Cross Promo - Sci-Fi",
+          "start": "2026-11-29T10:15:50-06:00",
+          "stop": "2026-11-29T10:16:08-06:00"
+        },
+        {
+          "title": "Promo - Kidz!",
+          "start": "2026-11-29T10:16:08-06:00",
+          "stop": "2026-11-29T10:16:26-06:00"
         }
       ],
       "logo": "logos/101.png"
