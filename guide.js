@@ -1,12 +1,12 @@
 window.GUIDE_DATA = {
-  "generated_at": "2026-12-12T13:16:24.469420-06:00",
+  "generated_at": "2026-12-12T13:31:24.499997-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-12-12T13:16:24.469420-06:00",
-  "window_end": "2026-12-12T19:16:24.469420-06:00",
+  "window_start": "2026-12-12T13:31:24.499997-06:00",
+  "window_end": "2026-12-12T19:31:24.499997-06:00",
   "channel_count": 22,
-  "programme_count": 3,
+  "programme_count": 1,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
@@ -75,14 +75,7 @@ window.GUIDE_DATA = {
       "id": "C28.106.tunarr.com",
       "number": 28,
       "name": "Adrenaline",
-      "programmes": [
-        {
-          "title": "Indiana Jones and the Kingdom of the Crystal Skull",
-          "start": "2026-12-12T11:15:14-06:00",
-          "stop": "2026-12-12T13:17:38-06:00",
-          "description": "Set during the Cold War, the Soviets—led by sword-wielding Irina Spalko—are in search of a crystal skull which has supernatural powers related to a mystical Lost City of Gold. Indy is coerced to head to Peru at the behest of a young man whose friend—and Indy's colleague—Professor Oxley has been captured for his knowledge of the skull's whereabouts."
-        }
-      ],
+      "programmes": [],
       "logo": "logos/28.png"
     },
     {
@@ -110,14 +103,7 @@ window.GUIDE_DATA = {
       "id": "C46.106.tunarr.com",
       "number": 46,
       "name": "Gundam Theater",
-      "programmes": [
-        {
-          "title": "Mobile Suit Gundam: Char's Counterattack",
-          "start": "2026-12-12T11:26:00-06:00",
-          "stop": "2026-12-12T13:25:53-06:00",
-          "description": "Amuro and Char, two best mobile suit (robotic weapons) pilots who fought together against Titans after the Zeon's independence war, must face each other in a fateful duel where the Neo Zeon, led by Char, attempts to drop a gigantic asteroid and its nuclear weapons to Earth in order to cause Nuclear Winter to wipe out the Earth inhabitants."
-        }
-      ],
+      "programmes": [],
       "logo": "logos/46.png"
     },
     {
