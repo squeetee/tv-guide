@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T12:46:24.450738-06:00",
+  "generated_at": "2026-12-12T13:01:24.525654-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-12-12T12:46:24.450738-06:00",
-  "window_end": "2026-12-12T18:46:24.450738-06:00",
+  "window_start": "2026-12-12T13:01:24.525654-06:00",
+  "window_end": "2026-12-12T19:01:24.525654-06:00",
   "channel_count": 22,
-  "programme_count": 7,
+  "programme_count": 4,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
@@ -26,14 +26,7 @@
       "id": "C3.51.tunarr.com",
       "number": 3,
       "name": "The Movie Channel",
-      "programmes": [
-        {
-          "title": "Predator",
-          "start": "2026-12-12T11:05:21-06:00",
-          "stop": "2026-12-12T12:51:56-06:00",
-          "description": "A team of commandos on a mission in a Central American jungle find themselves hunted by an extraterrestrial warrior."
-        }
-      ],
+      "programmes": [],
       "logo": "logos/3.png"
     },
     {
@@ -75,14 +68,7 @@
       "id": "C26.104.tunarr.com",
       "number": 26,
       "name": "War Room",
-      "programmes": [
-        {
-          "title": "Apocalypse Now",
-          "start": "2026-12-12T09:31:21-06:00",
-          "stop": "2026-12-12T12:47:24-06:00",
-          "description": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory."
-        }
-      ],
+      "programmes": [],
       "logo": "logos/26.png"
     },
     {
@@ -138,14 +124,7 @@
       "id": "C47.107.tunarr.com",
       "number": 47,
       "name": "Universal Century",
-      "programmes": [
-        {
-          "title": "Turn A Gundam II: Moonlight Butterfly",
-          "start": "2026-12-12T10:47:22-06:00",
-          "stop": "2026-12-12T12:54:02-06:00",
-          "description": "Following the events of the first movie, the Militia finishes restoration work on its excavated spaceship and travels to the moon to deal with Gym Ghingnham and Agrippa Maintainer, who along with Dianna Soreil form a governing triumvirate over the Moonrace. On the moon, the political situation rapidly evolves as new deals are made, setting the stage for a decisive final battle to determine the relationship between the people of Earth and the technologically advanced Moonrace."
-        }
-      ],
+      "programmes": [],
       "logo": "logos/47.png"
     },
     {
