@@ -1,12 +1,12 @@
 window.GUIDE_DATA = {
-  "generated_at": "2026-12-12T12:31:24.480595-06:00",
+  "generated_at": "2026-12-12T12:46:24.450738-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-12-12T12:31:24.480595-06:00",
-  "window_end": "2026-12-12T18:31:24.480595-06:00",
+  "window_start": "2026-12-12T12:46:24.450738-06:00",
+  "window_end": "2026-12-12T18:46:24.450738-06:00",
   "channel_count": 22,
-  "programme_count": 9,
+  "programme_count": 7,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
@@ -40,14 +40,7 @@ window.GUIDE_DATA = {
       "id": "C11.98.tunarr.com",
       "number": 11,
       "name": "Kidz!",
-      "programmes": [
-        {
-          "title": "The Year Without a Santa Claus",
-          "start": "2026-12-12T11:54:40-06:00",
-          "stop": "2026-12-12T12:45:17-06:00",
-          "description": "Feeling forgotten by the children of the world, old St. Nick decides to skip his gift-giving journey and take a vacation. Mrs. Claus and two spunky little elves, Jingle and Jangle, set out to see to where all the season's cheer has disappeared. Aided by a magical snowfall, they reawaken the spirit of Christmas in children's hearts and put Santa back in action."
-        }
-      ],
+      "programmes": [],
       "logo": "logos/11.png"
     },
     {
@@ -194,15 +187,7 @@ window.GUIDE_DATA = {
       "id": "C66.108.tunarr.com",
       "number": 66,
       "name": "Starfleet",
-      "programmes": [
-        {
-          "title": "Star Trek: Voyager",
-          "start": "2026-12-12T11:47:31-06:00",
-          "stop": "2026-12-12T12:31:30-06:00",
-          "episode_title": "Tinker Tenor Doctor Spy",
-          "description": "Stardate: Unknown. The Doctor programs himself with the ability to daydream, but quickly loses track of the line between reality and fantasy. Meanwhile, an alien attempts to spy on Voyager through the Doctor’s eyes but takes his imaginings for reality."
-        }
-      ],
+      "programmes": [],
       "logo": "logos/66.png"
     },
     {
