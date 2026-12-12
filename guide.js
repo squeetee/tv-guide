@@ -1,10 +1,10 @@
 window.GUIDE_DATA = {
-  "generated_at": "2026-12-12T14:46:24.502429-06:00",
+  "generated_at": "2026-12-12T15:01:24.567845-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-12-12T14:46:24.502429-06:00",
-  "window_end": "2026-12-12T20:46:24.502429-06:00",
+  "window_start": "2026-12-12T15:01:24.567845-06:00",
+  "window_end": "2026-12-12T21:01:24.567845-06:00",
   "channel_count": 22,
   "programme_count": 0,
   "channels": [
