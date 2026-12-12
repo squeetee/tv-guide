@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T13:31:24.499997-06:00",
+  "generated_at": "2026-12-12T13:46:24.481998-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-12-12T13:31:24.499997-06:00",
-  "window_end": "2026-12-12T19:31:24.499997-06:00",
+  "window_start": "2026-12-12T13:46:24.481998-06:00",
+  "window_end": "2026-12-12T19:46:24.481998-06:00",
   "channel_count": 22,
-  "programme_count": 1,
+  "programme_count": 0,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
@@ -47,14 +47,7 @@
       "id": "C22.100.tunarr.com",
       "number": 22,
       "name": "Holidays",
-      "programmes": [
-        {
-          "title": "Fred Claus",
-          "start": "2026-12-12T11:41:24-06:00",
-          "stop": "2026-12-12T13:32:26-06:00",
-          "description": "Fred Claus and Santa Claus have been estranged brothers for many years. Now Fred must reconcile his differences with his brother whom he believes overshadows him. When an efficiency expert assesses the workings at the North Pole and threatens to shut Santa down, Fred must help his brother to save Christmas."
-        }
-      ],
+      "programmes": [],
       "logo": "logos/22.png"
     },
     {
