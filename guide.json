@@ -1,23 +1,18 @@
 {
-  "generated_at": "2026-12-12T01:16:24.123791-06:00",
+  "generated_at": "2026-12-12T01:31:24.129428-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-12-12T01:16:24.123791-06:00",
-  "window_end": "2026-12-12T07:16:24.123791-06:00",
+  "window_start": "2026-12-12T01:31:24.129428-06:00",
+  "window_end": "2026-12-12T07:31:24.129428-06:00",
   "channel_count": 22,
-  "programme_count": 1402,
+  "programme_count": 1399,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
       "number": 1,
       "name": "Prevue Guide",
       "programmes": [
-        {
-          "title": "Prevue Guide",
-          "start": "2026-12-12T01:00:00-06:00",
-          "stop": "2026-12-12T01:30:00-06:00"
-        },
         {
           "title": "Prevue Guide",
           "start": "2026-12-12T01:30:00-06:00",
@@ -77,6 +72,11 @@
           "title": "Prevue Guide",
           "start": "2026-12-12T07:00:00-06:00",
           "stop": "2026-12-12T07:30:00-06:00"
+        },
+        {
+          "title": "Prevue Guide",
+          "start": "2026-12-12T07:30:00-06:00",
+          "stop": "2026-12-12T08:00:00-06:00"
         }
       ],
       "logo": "logos/1.png"
@@ -140,6 +140,13 @@
           "stop": "2026-12-12T07:16:39-06:00",
           "episode_title": "Inheritance",
           "description": "Stardate: 47410.2. Data is disturbed by the claims of a woman who says she is Noonien Soong's ex-wife."
+        },
+        {
+          "title": "Top Gear",
+          "start": "2026-12-12T07:16:39-06:00",
+          "stop": "2026-12-12T08:05:47-06:00",
+          "episode_title": "Topless Showdown",
+          "description": "James and Richard enjoy camping in the wettest part of the UK so they can test a variety of Cabriolets, while Jeremy tests the Alpha Romeo 147 GTA, and Jodie Kidd is the Star in a Reasonably Priced Car."
         }
       ],
       "logo": "logos/2.png"
@@ -181,12 +188,6 @@
       "number": 11,
       "name": "Kidz!",
       "programmes": [
-        {
-          "title": "Ice Age: A Mammoth Christmas",
-          "start": "2026-12-12T01:00:32-06:00",
-          "stop": "2026-12-12T01:26:56-06:00",
-          "description": "When Sid accidentally destroys Manny's heirloom Christmas rock and ends up on Santa's naughty list, he leads a hilarious quest to the North Pole to make things right and ends up making things much worse. Now it's up to Manny and his prehistoric posse to band together and save Christmas for the entire world."
-        },
         {
           "title": "Looney Tunes",
           "start": "2026-12-12T01:26:56-06:00",
@@ -277,20 +278,6 @@
       "number": 12,
       "name": "Tweenz",
       "programmes": [
-        {
-          "title": "Adventure Time",
-          "start": "2026-12-12T01:06:02-06:00",
-          "stop": "2026-12-12T01:18:38-06:00",
-          "episode_title": "Video Makers",
-          "description": "After discovering government warnings prior to movies for their film club, Finn and Jake decide to make their own, but get into a fight over the direction of their film."
-        },
-        {
-          "title": "Adventure Time",
-          "start": "2026-12-12T01:18:38-06:00",
-          "stop": "2026-12-12T01:31:19-06:00",
-          "episode_title": "Mortal Folly",
-          "description": "When the Lich is accidentally freed from its amber prison in Princess Bubblegum's Castle, Finn and Jake must head forth to stop it from regaining its full power, all while being pestered by the Ice King to give him their blessing to marry Princess Bubblegum."
-        },
         {
           "title": "Adventure Time",
           "start": "2026-12-12T01:31:19-06:00",
@@ -486,6 +473,13 @@
           "stop": "2026-12-12T07:26:15-06:00",
           "episode_title": "Incendium",
           "description": "Jake embarks on a solo mission to help a broken-hearted Finn."
+        },
+        {
+          "title": "Adventure Time",
+          "start": "2026-12-12T07:26:15-06:00",
+          "stop": "2026-12-12T07:38:56-06:00",
+          "episode_title": "Hot to the Touch",
+          "description": "Finn develops a crush on Flame Princess and tries to get to know her, which proves difficult due to her destructive power."
         }
       ],
       "logo": "logos/12.png"
@@ -655,13 +649,6 @@
       "name": "Japanimation",
       "programmes": [
         {
-          "title": "Eureka Seven",
-          "start": "2026-12-12T01:06:01-06:00",
-          "stop": "2026-12-12T01:30:57-06:00",
-          "episode_title": "Date of Birth",
-          "description": "Renton learns more about his father, Adrock Thurston, from Eureka. Meanwhile, Dewey moves forward with his plan and confronts the Sage Council, and Stoner attempts to counter Dewey's lies to the media through Gekkostate's magazine, Ray=Out."
-        },
-        {
           "title": "Knights of Sidonia",
           "start": "2026-12-12T01:30:57-06:00",
           "stop": "2026-12-12T01:56:06-06:00",
@@ -806,13 +793,6 @@
       "programmes": [
         {
           "title": "Mobile Suit Gundam Wing",
-          "start": "2026-12-12T01:06:15-06:00",
-          "stop": "2026-12-12T01:31:09-06:00",
-          "episode_title": "The Glass Kingdom",
-          "description": "Heero and Quatre decide to stay in the Sanc Kingdom and help Relena promote pacifism. But when the Romefeller Foundation attacks, Heero, Quatre and Noin go into battle."
-        },
-        {
-          "title": "Mobile Suit Gundam Wing",
           "start": "2026-12-12T01:31:09-06:00",
           "stop": "2026-12-12T01:56:03-06:00",
           "episode_title": "The Great Destroyer Meets Zero",
@@ -898,6 +878,13 @@
           "stop": "2026-12-12T07:25:43-06:00",
           "episode_title": "Battle of the Space Fleets",
           "description": "The League Milataire's Reinforce engages in a space battle with a Zanscare Amalthea-class battleship. The Zanscare forces are pushed back when reinforcements from the Earth Federation ship Guanland arrive. During the battle, Shatki, Suzy, Karlmann, and Flanders are ejected into space."
+        },
+        {
+          "title": "Mobile Suit Gundam AGE",
+          "start": "2026-12-12T07:25:43-06:00",
+          "stop": "2026-12-12T07:50:52-06:00",
+          "episode_title": "SID the Destroyer",
+          "description": "Zeheart confronts the mobile armor SID determined to master the full power of the Gundam Legilis and reclaim the EXA-DB. The Bisidian take heed of the battle and also launch an attack against SID, but it proves more powerful than Asemu and Zeheart can handle until they end up joining forces to defeat it."
         }
       ],
       "logo": "logos/45.png"
@@ -907,12 +894,6 @@
       "number": 46,
       "name": "Gundam Theater",
       "programmes": [
-        {
-          "title": "Mobile Suit Gundam: Cucuruz Doan's Island",
-          "start": "2026-12-11T23:35:53-06:00",
-          "stop": "2026-12-12T01:25:30-06:00",
-          "description": "After Jaburo, the EFF plan an operation to capture Odessa, headquarters of Zeon's Attack Force. White Base heads to Belfast to resupply. However, White Base receives new orders; to head to an island known as the \"Island of No Return\"."
-        },
         {
           "title": "MOBILE SUIT GUNDAM HATHAWAY The Sorcery of Nymph Circe",
           "start": "2026-12-12T01:25:30-06:00",
@@ -936,6 +917,12 @@
           "start": "2026-12-12T05:48:24-06:00",
           "stop": "2026-12-12T07:19:39-06:00",
           "description": "After peace is won, rival Gundam pilots face renewed war as a vengeful faction rises, forcing them to fight one last battle to end endless cycles of conflict."
+        },
+        {
+          "title": "Mobile Suit Gundam 0083: Afterglow of Zeon",
+          "start": "2026-12-12T07:19:39-06:00",
+          "stop": "2026-12-12T09:19:36-06:00",
+          "description": "After the One Year War, peace was signed between Zeon and the Earth Federation. Three years later, however, some remaining forces of Zeon who never gave up steal the new Federation mobile suit Gundam Unit 2, capable of Nuclear Strike and use it as its primary weapon in their Operation Stardust. Can Federation rookie pilot Kou Uraki and his Gundam Unit 1 match up against Zeon's Anavel Gato, the Nightmare of Solomon, and still be albe to stop Zeon before it's too late? This is movie is the compilation of the 13-episode made-for-video series \"Kidô senshi Gundam 0083: Stardust Memory\" (1991)"
         }
       ],
       "logo": "logos/46.png"
@@ -1049,6 +1036,13 @@
           "stop": "2026-12-12T07:26:57-06:00",
           "episode_title": "Turn X Activated",
           "description": "Midgard holds Dianne, Guin and Lily hostage. Michael announces that the Willghem will destroy the city if the Moonrace tries to take the Turn A Gundam. Agrippa asks Gym to make Sweatson's Mahiroos retreat. Gym decides he'll use the Turn X, and contacts his subordinate Merrybell Gadget. Sweatson and Loran fight each other. Harry and Kihel enter the city. Agrippa tells Loran that if he fights the Turn X on the Moon's surface, the hostages will be released. Loran accepts. Agrippa thinks that by going to Earth, Dianna has rekindled the fighting spirit in the Moonrace and that she must be eliminated. Gym uses the city's power to start the Turn X. Midgard tries to kill Kihel but is stopped by the arrival of Dianna and Harry, and Guin's efforts. Agrippa escapes. The Turn X and Turn A Gundam meet each other on the Moon's surface."
+        },
+        {
+          "title": "Turn A Gundam",
+          "start": "2026-12-12T07:26:57-06:00",
+          "stop": "2026-12-12T07:52:01-06:00",
+          "episode_title": "The Shocking Black History",
+          "description": "Gym tells Loran to hand over the Turn A Gundam, that it destroyed Earth's civilization and that he is protecting Dianna by destroying it. Merrybell joins in the battle on her Bandit. Gym is told that the Militia have taken Dianna's palace, but he doesn't care, leaving it up to Agrippa. Dianna, Agrippa and others head further underground where people are kept in cryogenic stasis. People are shocked when Dianna and Kihel reveal when they had switched places. Harry defends against an attack from Sweatson's Mahiroo squad. Dianna leads everyone into the Dark History room, which plays events from the past, including all previous Gundam shows, such as mobile suit battles and colony drops. Images of the Dark History start appearing throughout the area, including the city and the fight between Loran and Gym on the surface. Lastly, a video is shown of the Turn A Gundam using the Moonlight Butterly attack to destroy Earth's civilization."
         }
       ],
       "logo": "logos/47.png"
@@ -1171,12 +1165,6 @@
       "number": 56,
       "name": "Fright Night",
       "programmes": [
-        {
-          "title": "Hellcat",
-          "start": "2026-12-11T23:52:43-06:00",
-          "stop": "2026-12-12T01:24:05-06:00",
-          "description": "A woman wakes in the back of a moving camper trailer with an infected wound, when a stranger's voice reveals that they have to get to a doctor within the hour or she'll suffer a horrifying fate. A taught, thrill ride exploring two, very different realities."
-        },
         {
           "title": "Ripper 2: Letter from Within",
           "start": "2026-12-12T01:24:05-06:00",
@@ -1348,13 +1336,6 @@
       "number": 65,
       "name": "Stargate Command",
       "programmes": [
-        {
-          "title": "Stargate SG-1",
-          "start": "2026-12-12T00:36:08-06:00",
-          "stop": "2026-12-12T01:19:28-06:00",
-          "episode_title": "Secrets",
-          "description": "While O'Neill and Carter head to Washington to be decorated by the President and find a security leak, Jackson and Teal'c go to Abydos (after they unbury their stargate) to see Sha're's father. They arrive to tell him that they have been unsuccessful in finding Sha're, only to discover that she is already on Abydos. But they find that she is pregnant by Apophis and the baby holds the secrets of the Goa'uld."
-        },
         {
           "title": "Stargate SG-1",
           "start": "2026-12-12T01:19:28-06:00",
@@ -1538,256 +1519,6 @@
       "number": 101,
       "name": "Promos",
       "programmes": [
-        {
-          "title": "Cross Promo - Comedy",
-          "start": "2026-12-12T01:16:23-06:00",
-          "stop": "2026-12-12T01:16:41-06:00"
-        },
-        {
-          "title": "Cross Promo - Anime Cinema",
-          "start": "2026-12-12T01:16:41-06:00",
-          "stop": "2026-12-12T01:16:59-06:00"
-        },
-        {
-          "title": "Cross Promo - Monster Island",
-          "start": "2026-12-12T01:16:59-06:00",
-          "stop": "2026-12-12T01:17:17-06:00"
-        },
-        {
-          "title": "Promo - Gundam RTS 2",
-          "start": "2026-12-12T01:17:17-06:00",
-          "stop": "2026-12-12T01:17:35-06:00"
-        },
-        {
-          "title": "Promo - Gundam Tower Defense 2",
-          "start": "2026-12-12T01:17:35-06:00",
-          "stop": "2026-12-12T01:17:53-06:00"
-        },
-        {
-          "title": "Promo - Gundam Browser Shooter 2",
-          "start": "2026-12-12T01:17:53-06:00",
-          "stop": "2026-12-12T01:18:11-06:00"
-        },
-        {
-          "title": "Promo - Action",
-          "start": "2026-12-12T01:18:11-06:00",
-          "stop": "2026-12-12T01:18:29-06:00"
-        },
-        {
-          "title": "Cross Promo - Cosmic Era",
-          "start": "2026-12-12T01:18:29-06:00",
-          "stop": "2026-12-12T01:18:47-06:00"
-        },
-        {
-          "title": "Cross Promo - Syndication",
-          "start": "2026-12-12T01:18:47-06:00",
-          "stop": "2026-12-12T01:19:05-06:00"
-        },
-        {
-          "title": "Promo - Gundam Movies",
-          "start": "2026-12-12T01:19:05-06:00",
-          "stop": "2026-12-12T01:19:23-06:00"
-        },
-        {
-          "title": "Cross Promo - Japanimation",
-          "start": "2026-12-12T01:19:23-06:00",
-          "stop": "2026-12-12T01:19:41-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 2",
-          "start": "2026-12-12T01:19:41-06:00",
-          "stop": "2026-12-12T01:19:59-06:00"
-        },
-        {
-          "title": "Promo - Anime TV",
-          "start": "2026-12-12T01:19:59-06:00",
-          "stop": "2026-12-12T01:20:17-06:00"
-        },
-        {
-          "title": "Promo - Universal Century",
-          "start": "2026-12-12T01:20:17-06:00",
-          "stop": "2026-12-12T01:20:35-06:00"
-        },
-        {
-          "title": "Promo - Starfleet",
-          "start": "2026-12-12T01:20:35-06:00",
-          "stop": "2026-12-12T01:20:53-06:00"
-        },
-        {
-          "title": "Cross Promo - Adrenaline",
-          "start": "2026-12-12T01:20:53-06:00",
-          "stop": "2026-12-12T01:21:11-06:00"
-        },
-        {
-          "title": "Promo - War Room",
-          "start": "2026-12-12T01:21:11-06:00",
-          "stop": "2026-12-12T01:21:29-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 2",
-          "start": "2026-12-12T01:21:29-06:00",
-          "stop": "2026-12-12T01:21:47-06:00"
-        },
-        {
-          "title": "Cross Promo - Stargate Command",
-          "start": "2026-12-12T01:21:47-06:00",
-          "stop": "2026-12-12T01:22:06-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 1",
-          "start": "2026-12-12T01:22:06-06:00",
-          "stop": "2026-12-12T01:22:24-06:00"
-        },
-        {
-          "title": "Promo - Stargate Command",
-          "start": "2026-12-12T01:22:24-06:00",
-          "stop": "2026-12-12T01:22:42-06:00"
-        },
-        {
-          "title": "Cross Promo - The Movie Channel",
-          "start": "2026-12-12T01:22:42-06:00",
-          "stop": "2026-12-12T01:23:00-06:00"
-        },
-        {
-          "title": "Cross Promo - War Room",
-          "start": "2026-12-12T01:23:00-06:00",
-          "stop": "2026-12-12T01:23:18-06:00"
-        },
-        {
-          "title": "Promo - Kidz!",
-          "start": "2026-12-12T01:23:18-06:00",
-          "stop": "2026-12-12T01:23:36-06:00"
-        },
-        {
-          "title": "Promo - Gundam Tower Defense 1",
-          "start": "2026-12-12T01:23:36-06:00",
-          "stop": "2026-12-12T01:23:54-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 1",
-          "start": "2026-12-12T01:23:54-06:00",
-          "stop": "2026-12-12T01:24:12-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 1",
-          "start": "2026-12-12T01:24:12-06:00",
-          "stop": "2026-12-12T01:24:30-06:00"
-        },
-        {
-          "title": "Promo - Gundam TV",
-          "start": "2026-12-12T01:24:30-06:00",
-          "stop": "2026-12-12T01:24:48-06:00"
-        },
-        {
-          "title": "Promo - Horror",
-          "start": "2026-12-12T01:24:48-06:00",
-          "stop": "2026-12-12T01:25:06-06:00"
-        },
-        {
-          "title": "Cross Promo - Holidays",
-          "start": "2026-12-12T01:25:06-06:00",
-          "stop": "2026-12-12T01:25:24-06:00"
-        },
-        {
-          "title": "Promo - Sci-Fi",
-          "start": "2026-12-12T01:25:24-06:00",
-          "stop": "2026-12-12T01:25:42-06:00"
-        },
-        {
-          "title": "Promo - The Movie Channel",
-          "start": "2026-12-12T01:25:42-06:00",
-          "stop": "2026-12-12T01:26:00-06:00"
-        },
-        {
-          "title": "Promo - Westerns",
-          "start": "2026-12-12T01:26:00-06:00",
-          "stop": "2026-12-12T01:26:18-06:00"
-        },
-        {
-          "title": "Promo - Cosmic Era",
-          "start": "2026-12-12T01:26:18-06:00",
-          "stop": "2026-12-12T01:26:36-06:00"
-        },
-        {
-          "title": "Cross Promo - Kidz!",
-          "start": "2026-12-12T01:26:36-06:00",
-          "stop": "2026-12-12T01:26:54-06:00"
-        },
-        {
-          "title": "Cross Promo - Starfleet",
-          "start": "2026-12-12T01:26:54-06:00",
-          "stop": "2026-12-12T01:27:12-06:00"
-        },
-        {
-          "title": "Cross Promo - Mobile Suit Network",
-          "start": "2026-12-12T01:27:12-06:00",
-          "stop": "2026-12-12T01:27:30-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 2",
-          "start": "2026-12-12T01:27:30-06:00",
-          "stop": "2026-12-12T01:27:48-06:00"
-        },
-        {
-          "title": "Cross Promo - Fright Night",
-          "start": "2026-12-12T01:27:48-06:00",
-          "stop": "2026-12-12T01:28:06-06:00"
-        },
-        {
-          "title": "Cross Promo - Universal Century",
-          "start": "2026-12-12T01:28:06-06:00",
-          "stop": "2026-12-12T01:28:24-06:00"
-        },
-        {
-          "title": "Promo - Holidays",
-          "start": "2026-12-12T01:28:24-06:00",
-          "stop": "2026-12-12T01:28:42-06:00"
-        },
-        {
-          "title": "Promo - TV Shows",
-          "start": "2026-12-12T01:28:42-06:00",
-          "stop": "2026-12-12T01:29:00-06:00"
-        },
-        {
-          "title": "Cross Promo - Tweenz",
-          "start": "2026-12-12T01:29:00-06:00",
-          "stop": "2026-12-12T01:29:18-06:00"
-        },
-        {
-          "title": "Cross Promo - Westerns",
-          "start": "2026-12-12T01:29:18-06:00",
-          "stop": "2026-12-12T01:29:36-06:00"
-        },
-        {
-          "title": "Promo - Tweenz",
-          "start": "2026-12-12T01:29:36-06:00",
-          "stop": "2026-12-12T01:29:54-06:00"
-        },
-        {
-          "title": "Promo - Gundam RTS 1",
-          "start": "2026-12-12T01:29:54-06:00",
-          "stop": "2026-12-12T01:30:12-06:00"
-        },
-        {
-          "title": "Promo - Comedy",
-          "start": "2026-12-12T01:30:12-06:00",
-          "stop": "2026-12-12T01:30:30-06:00"
-        },
-        {
-          "title": "Cross Promo - Gundam Theater",
-          "start": "2026-12-12T01:30:30-06:00",
-          "stop": "2026-12-12T01:30:48-06:00"
-        },
-        {
-          "title": "Promo - Monster Island",
-          "start": "2026-12-12T01:30:48-06:00",
-          "stop": "2026-12-12T01:31:06-06:00"
-        },
-        {
-          "title": "Promo - Anime Movies",
-          "start": "2026-12-12T01:31:06-06:00",
-          "stop": "2026-12-12T01:31:24-06:00"
-        },
         {
           "title": "Cross Promo - Sci-Fi",
           "start": "2026-12-12T01:31:24-06:00",
@@ -7527,6 +7258,256 @@
           "title": "Cross Promo - The Movie Channel",
           "start": "2026-12-12T07:16:12-06:00",
           "stop": "2026-12-12T07:16:30-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 1",
+          "start": "2026-12-12T07:16:30-06:00",
+          "stop": "2026-12-12T07:16:48-06:00"
+        },
+        {
+          "title": "Cross Promo - Mobile Suit Network",
+          "start": "2026-12-12T07:16:48-06:00",
+          "stop": "2026-12-12T07:17:06-06:00"
+        },
+        {
+          "title": "Cross Promo - Stargate Command",
+          "start": "2026-12-12T07:17:06-06:00",
+          "stop": "2026-12-12T07:17:24-06:00"
+        },
+        {
+          "title": "Cross Promo - Tweenz",
+          "start": "2026-12-12T07:17:24-06:00",
+          "stop": "2026-12-12T07:17:42-06:00"
+        },
+        {
+          "title": "Cross Promo - Westerns",
+          "start": "2026-12-12T07:17:42-06:00",
+          "stop": "2026-12-12T07:18:00-06:00"
+        },
+        {
+          "title": "Cross Promo - Comedy",
+          "start": "2026-12-12T07:18:00-06:00",
+          "stop": "2026-12-12T07:18:18-06:00"
+        },
+        {
+          "title": "Promo - War Room",
+          "start": "2026-12-12T07:18:18-06:00",
+          "stop": "2026-12-12T07:18:36-06:00"
+        },
+        {
+          "title": "Promo - Tweenz",
+          "start": "2026-12-12T07:18:36-06:00",
+          "stop": "2026-12-12T07:18:54-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 2",
+          "start": "2026-12-12T07:18:54-06:00",
+          "stop": "2026-12-12T07:19:12-06:00"
+        },
+        {
+          "title": "Promo - Gundam Movies",
+          "start": "2026-12-12T07:19:12-06:00",
+          "stop": "2026-12-12T07:19:30-06:00"
+        },
+        {
+          "title": "Promo - Universal Century",
+          "start": "2026-12-12T07:19:30-06:00",
+          "stop": "2026-12-12T07:19:49-06:00"
+        },
+        {
+          "title": "Promo - Anime Movies",
+          "start": "2026-12-12T07:19:49-06:00",
+          "stop": "2026-12-12T07:20:07-06:00"
+        },
+        {
+          "title": "Cross Promo - Syndication",
+          "start": "2026-12-12T07:20:07-06:00",
+          "stop": "2026-12-12T07:20:25-06:00"
+        },
+        {
+          "title": "Cross Promo - Fright Night",
+          "start": "2026-12-12T07:20:25-06:00",
+          "stop": "2026-12-12T07:20:43-06:00"
+        },
+        {
+          "title": "Promo - Westerns",
+          "start": "2026-12-12T07:20:43-06:00",
+          "stop": "2026-12-12T07:21:01-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 2",
+          "start": "2026-12-12T07:21:01-06:00",
+          "stop": "2026-12-12T07:21:19-06:00"
+        },
+        {
+          "title": "Promo - TV Shows",
+          "start": "2026-12-12T07:21:19-06:00",
+          "stop": "2026-12-12T07:21:37-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 2",
+          "start": "2026-12-12T07:21:37-06:00",
+          "stop": "2026-12-12T07:21:55-06:00"
+        },
+        {
+          "title": "Promo - Anime TV",
+          "start": "2026-12-12T07:21:55-06:00",
+          "stop": "2026-12-12T07:22:13-06:00"
+        },
+        {
+          "title": "Promo - Monster Island",
+          "start": "2026-12-12T07:22:13-06:00",
+          "stop": "2026-12-12T07:22:31-06:00"
+        },
+        {
+          "title": "Cross Promo - Starfleet",
+          "start": "2026-12-12T07:22:31-06:00",
+          "stop": "2026-12-12T07:22:49-06:00"
+        },
+        {
+          "title": "Cross Promo - Japanimation",
+          "start": "2026-12-12T07:22:49-06:00",
+          "stop": "2026-12-12T07:23:07-06:00"
+        },
+        {
+          "title": "Promo - Holidays",
+          "start": "2026-12-12T07:23:07-06:00",
+          "stop": "2026-12-12T07:23:25-06:00"
+        },
+        {
+          "title": "Cross Promo - Cosmic Era",
+          "start": "2026-12-12T07:23:25-06:00",
+          "stop": "2026-12-12T07:23:43-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 1",
+          "start": "2026-12-12T07:23:43-06:00",
+          "stop": "2026-12-12T07:24:01-06:00"
+        },
+        {
+          "title": "Cross Promo - Kidz!",
+          "start": "2026-12-12T07:24:01-06:00",
+          "stop": "2026-12-12T07:24:19-06:00"
+        },
+        {
+          "title": "Promo - The Movie Channel",
+          "start": "2026-12-12T07:24:19-06:00",
+          "stop": "2026-12-12T07:24:37-06:00"
+        },
+        {
+          "title": "Promo - Squeetee.com 1",
+          "start": "2026-12-12T07:24:37-06:00",
+          "stop": "2026-12-12T07:24:55-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 2",
+          "start": "2026-12-12T07:24:55-06:00",
+          "stop": "2026-12-12T07:25:13-06:00"
+        },
+        {
+          "title": "Promo - Kidz!",
+          "start": "2026-12-12T07:25:13-06:00",
+          "stop": "2026-12-12T07:25:31-06:00"
+        },
+        {
+          "title": "Promo - Horror",
+          "start": "2026-12-12T07:25:31-06:00",
+          "stop": "2026-12-12T07:25:49-06:00"
+        },
+        {
+          "title": "Promo - Stargate Command",
+          "start": "2026-12-12T07:25:49-06:00",
+          "stop": "2026-12-12T07:26:07-06:00"
+        },
+        {
+          "title": "Promo - Cosmic Era",
+          "start": "2026-12-12T07:26:07-06:00",
+          "stop": "2026-12-12T07:26:25-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 2",
+          "start": "2026-12-12T07:26:25-06:00",
+          "stop": "2026-12-12T07:26:43-06:00"
+        },
+        {
+          "title": "Cross Promo - War Room",
+          "start": "2026-12-12T07:26:43-06:00",
+          "stop": "2026-12-12T07:27:01-06:00"
+        },
+        {
+          "title": "Promo - Gundam TV",
+          "start": "2026-12-12T07:27:01-06:00",
+          "stop": "2026-12-12T07:27:19-06:00"
+        },
+        {
+          "title": "Cross Promo - Universal Century",
+          "start": "2026-12-12T07:27:19-06:00",
+          "stop": "2026-12-12T07:27:37-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 1",
+          "start": "2026-12-12T07:27:37-06:00",
+          "stop": "2026-12-12T07:27:55-06:00"
+        },
+        {
+          "title": "Cross Promo - Holidays",
+          "start": "2026-12-12T07:27:55-06:00",
+          "stop": "2026-12-12T07:28:13-06:00"
+        },
+        {
+          "title": "Promo - Sci-Fi",
+          "start": "2026-12-12T07:28:13-06:00",
+          "stop": "2026-12-12T07:28:31-06:00"
+        },
+        {
+          "title": "Cross Promo - Sci-Fi",
+          "start": "2026-12-12T07:28:31-06:00",
+          "stop": "2026-12-12T07:28:49-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 1",
+          "start": "2026-12-12T07:28:49-06:00",
+          "stop": "2026-12-12T07:29:07-06:00"
+        },
+        {
+          "title": "Promo - Squeetee.com 2",
+          "start": "2026-12-12T07:29:07-06:00",
+          "stop": "2026-12-12T07:29:25-06:00"
+        },
+        {
+          "title": "Cross Promo - Anime Cinema",
+          "start": "2026-12-12T07:29:25-06:00",
+          "stop": "2026-12-12T07:29:43-06:00"
+        },
+        {
+          "title": "Promo - Starfleet",
+          "start": "2026-12-12T07:29:43-06:00",
+          "stop": "2026-12-12T07:30:01-06:00"
+        },
+        {
+          "title": "Cross Promo - Monster Island",
+          "start": "2026-12-12T07:30:01-06:00",
+          "stop": "2026-12-12T07:30:19-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 1",
+          "start": "2026-12-12T07:30:19-06:00",
+          "stop": "2026-12-12T07:30:37-06:00"
+        },
+        {
+          "title": "Promo - Action",
+          "start": "2026-12-12T07:30:37-06:00",
+          "stop": "2026-12-12T07:30:55-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 1",
+          "start": "2026-12-12T07:30:55-06:00",
+          "stop": "2026-12-12T07:31:13-06:00"
+        },
+        {
+          "title": "Promo - Tweenz",
+          "start": "2026-12-12T07:31:13-06:00",
+          "stop": "2026-12-12T07:31:31-06:00"
         }
       ],
       "logo": "logos/101.png"
