@@ -1,12 +1,12 @@
 window.GUIDE_DATA = {
-  "generated_at": "2026-12-13T20:01:24.629311-06:00",
+  "generated_at": "2026-12-13T20:16:24.625189-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-12-13T20:01:24.629311-06:00",
-  "window_end": "2026-12-14T02:01:24.629311-06:00",
+  "window_start": "2026-12-13T20:16:24.625189-06:00",
+  "window_end": "2026-12-14T02:16:24.625189-06:00",
   "channel_count": 22,
-  "programme_count": 1403,
+  "programme_count": 1410,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
@@ -87,67 +87,67 @@ window.GUIDE_DATA = {
       "name": "Syndication",
       "programmes": [
         {
-          "title": "Homeland",
-          "start": "2026-12-13T19:56:34-06:00",
-          "stop": "2026-12-13T20:49:58-06:00",
-          "episode_title": "Iron in the Fire",
-          "description": "Carrie gets a tip from Redmond regarding Quinn's lead. Saul calls in a favor from an old friend in the Pakistani military. Fara uncovers a conspiracy."
-        },
-        {
-          "title": "Battlestar Galactica (2003)",
-          "start": "2026-12-13T20:49:58-06:00",
-          "stop": "2026-12-13T21:32:49-06:00",
-          "episode_title": "Taking a Break from All Your Worries",
-          "description": "Now on board Galactica, Baltar faces charges of treason. He contemplates suicide with the help of Number Six. Questions remain about his true identity. Is he a Cylon or isn't he? Apollo shows off the new drinking establishment on Galactica, Joe's Bar, to Tyrol. Apollo thinks about Kara and wonders whether his marriage to Dee is worth saving."
-        },
-        {
-          "title": "Battlestar Galactica (2003)",
-          "start": "2026-12-13T21:32:49-06:00",
-          "stop": "2026-12-13T22:15:43-06:00",
-          "episode_title": "The Woman King",
-          "description": "The Sagittarons allege that a doctor is discriminating against them. As Helo investigates, he becomes concerned that the doctor may even be murdering patients. Meanwhile, Athena unwittingly brings Hera to the doctor for treatment."
-        },
-        {
           "title": "Stargate SG-1",
-          "start": "2026-12-13T22:15:43-06:00",
-          "stop": "2026-12-13T22:58:32-06:00",
-          "episode_title": "Moebius (1)",
-          "description": "SG-1 travels back in time in a daring plan to steal a piece of Ancient technology from Ra, the powerful Goa'uld who ruled in ancient Egypt."
-        },
-        {
-          "title": "Stargate SG-1",
-          "start": "2026-12-13T22:58:32-06:00",
-          "stop": "2026-12-13T23:41:14-06:00",
+          "start": "2026-12-13T19:53:20-06:00",
+          "stop": "2026-12-13T20:36:02-06:00",
           "episode_title": "Moebius (2)",
           "description": "SG-1 has changed the course of history and made the SGC virtually non-existent. Doctors Carter and Jackson have helped Brigadier General Hammond to find the Antarctic Stargate, but are not being allowed to help any further. They help Jack to power up the time machine, and he gets Hammond to allow them on the mission to Chulak to find Teal'c."
         },
         {
           "title": "Tulsa King",
-          "start": "2026-12-13T23:41:14-06:00",
-          "stop": "2026-12-14T00:24:37-06:00",
+          "start": "2026-12-13T20:36:02-06:00",
+          "stop": "2026-12-13T21:19:26-06:00",
           "episode_title": "Under New Management",
           "description": "After Tyson's unauthorized shooting threatens the Tulsa organization, Dwight tries to contain the expected retaliation while federal agents warn him of a plot against his life. As his daughter prepares to leave town, Armand's dealings with Thresher unravel and rival leaders maneuver for control. The crew closes its businesses and braces for an increasingly unstable confrontation before the conflict reaches its next stage."
         },
         {
           "title": "Tulsa King",
-          "start": "2026-12-14T00:24:37-06:00",
-          "stop": "2026-12-14T01:02:06-06:00",
+          "start": "2026-12-13T21:19:26-06:00",
+          "stop": "2026-12-13T21:56:55-06:00",
           "episode_title": "Triad",
           "description": "Margaret gets caught up in the middle of Dwight's business as trouble ensues at Fennario Ranch."
         },
         {
           "title": "The X-Files",
-          "start": "2026-12-14T01:02:06-06:00",
-          "stop": "2026-12-14T01:45:42-06:00",
+          "start": "2026-12-13T21:56:55-06:00",
+          "stop": "2026-12-13T22:40:30-06:00",
           "episode_title": "Unrequited",
           "description": "When a U.S. military general is inexplicably murdered in the back of his limousine, a paramilitary group is suspected. They believe it was a soldier who they liberated from a Vietnam POW camp and is plotting to kill certain corrupt military figures."
         },
         {
           "title": "The X-Files",
-          "start": "2026-12-14T01:45:42-06:00",
-          "stop": "2026-12-14T02:31:23-06:00",
+          "start": "2026-12-13T22:40:30-06:00",
+          "stop": "2026-12-13T23:26:11-06:00",
           "episode_title": "Tempus Fugit (1)",
           "description": "While celebrating Scully's 33rd birthday, a strange woman informs Mulder that NICAP member Max Fenig (see Fallen Angel) has recently died in a plane crash. After a visit to the crash site and finding Max's body with radiation burns on it, Mulder suggests that the plane was intercepted by a UFO and is rapidly being covered up by the military."
+        },
+        {
+          "title": "Star Trek",
+          "start": "2026-12-13T23:26:11-06:00",
+          "stop": "2026-12-14T00:17:37-06:00",
+          "episode_title": "Balance of Terror",
+          "description": "Despite the earlier Romulan war, the Romulans have never been seen in person. The Enterprise, in pursuit of a Romulan aggressor, makes a discovery that causes suspicion about a senior crew member."
+        },
+        {
+          "title": "Star Trek",
+          "start": "2026-12-14T00:17:37-06:00",
+          "stop": "2026-12-14T01:08:56-06:00",
+          "episode_title": "Shore Leave",
+          "description": "The past months have left the crew exhausted and in desperate need of a break, but does this explain McCoy's encounter with a human-sized white rabbit or Kirk crossing paths with the prankster who plagued his days at Starfleet Academy?"
+        },
+        {
+          "title": "Doctor Who (2005)",
+          "start": "2026-12-14T01:08:56-06:00",
+          "stop": "2026-12-14T01:55:22-06:00",
+          "episode_title": "The Shakespeare Code",
+          "description": "Martha takes her first trip in the Tardis, all the way back to Elizabethan England. She and the Doctor hear of a series of bizarre deaths and discover that playwright William Shakespeare is being controlled by dangerous witch-like creatures. It seems the time-travelling duo must defeat ancient forces to prevent history from being rewritten."
+        },
+        {
+          "title": "Doctor Who (2005)",
+          "start": "2026-12-14T01:55:22-06:00",
+          "stop": "2026-12-14T02:41:16-06:00",
+          "episode_title": "Gridlock",
+          "description": "The TARDIS takes the Doctor and Martha to New Earth in the year Five Billion and Forty-Three, where the Face of Boe finally reveals his message to the Time Lord; meanwhile, terrifying beasts are lurking beneath the city of New New York - creatures that the Doctor believed he defeated many, many years ago."
         }
       ],
       "logo": "logos/2.png"
@@ -158,22 +158,28 @@ window.GUIDE_DATA = {
       "name": "The Movie Channel",
       "programmes": [
         {
-          "title": "Moneyball",
-          "start": "2026-12-13T19:10:56-06:00",
-          "stop": "2026-12-13T21:26:17-06:00",
-          "description": "Oakland A's GM Billy Beane is handicapped with the lowest salary constraint in baseball. If he ever wants to win the World Series, Billy must find a competitive advantage. Billy is about to turn baseball on its ear when he uses statistical data to analyze and place value on the players he picks for the team."
+          "title": "Crouching Tiger, Hidden Dragon",
+          "start": "2026-12-13T19:42:58-06:00",
+          "stop": "2026-12-13T21:45:18-06:00",
+          "description": "A young Chinese warrior steals a sword from a famed swordsman and then escapes into a world of romantic adventure with a mysterious man in the frontier of the nation."
         },
         {
-          "title": "Das Boot",
-          "start": "2026-12-13T21:26:17-06:00",
-          "stop": "2026-12-14T00:58:56-06:00",
-          "description": "A German submarine hunts allied ships during the Second World War, but it soon becomes the hunted. The crew tries to survive below the surface, while stretching both the boat and themselves to their limits."
+          "title": "The Ezzera \u0026 Gore-Girl Horror Anthology",
+          "start": "2026-12-13T21:45:18-06:00",
+          "stop": "2026-12-13T23:19:30-06:00",
+          "description": "A woman finds an old VHS tape in her deceased parents' basement that contains a series of short horror films recorded from a bizarre late-night cable TV show."
         },
         {
-          "title": "North by Northwest",
-          "start": "2026-12-14T00:58:56-06:00",
-          "stop": "2026-12-14T03:18:40-06:00",
-          "description": "A New York City advertising executive goes on the run after being mistaken for a government agent by a group of foreign spies, and falls for a woman whose loyalties he begins to doubt."
+          "title": "You Only Live Twice",
+          "start": "2026-12-13T23:19:30-06:00",
+          "stop": "2026-12-14T01:20:58-06:00",
+          "description": "A British agent fakes death to investigate spacecraft hijackings in Japan. He uncovers a volcanic lair while navigating deadly encounters with female operatives who blend seduction with lethal intent throughout his dangerous mission."
+        },
+        {
+          "title": "Street Fighter",
+          "start": "2026-12-14T01:20:58-06:00",
+          "stop": "2026-12-14T03:32:11-06:00",
+          "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
         }
       ],
       "logo": "logos/3.png"
@@ -279,6 +285,13 @@ window.GUIDE_DATA = {
           "stop": "2026-12-14T02:09:44-06:00",
           "episode_title": "Gettin' the Bugs Out",
           "description": "When Ash reaches the Hive Gym, he has just the Pokémon to challenge the Gym Leader's Bug Pokémon."
+        },
+        {
+          "title": "Pokémon",
+          "start": "2026-12-14T02:09:44-06:00",
+          "stop": "2026-12-14T02:31:27-06:00",
+          "episode_title": "A Not-So-Flying-Start!",
+          "description": "A chance discovery on their way to Anistar City gives our heroes a challenging teaching moment!"
         }
       ],
       "logo": "logos/11.png"
@@ -288,13 +301,6 @@ window.GUIDE_DATA = {
       "number": 12,
       "name": "Tweenz",
       "programmes": [
-        {
-          "title": "Adventure Time",
-          "start": "2026-12-13T19:53:52-06:00",
-          "stop": "2026-12-13T20:06:04-06:00",
-          "episode_title": "Elements: Skyhooks (1)",
-          "description": "Finn, Jake, and BMO return from their voyage to a radically changed Ooo."
-        },
         {
           "title": "Adventure Time",
           "start": "2026-12-13T20:06:04-06:00",
@@ -476,6 +482,13 @@ window.GUIDE_DATA = {
           "stop": "2026-12-14T02:01:38-06:00",
           "episode_title": "Beast Wars (1)",
           "description": "A band of benevolent Maximals track a pack of power-seeking Predacons to a mysterious planet. When they both crash-land, they establish themselves upon the planet and clash, commencing the Beast Wars."
+        },
+        {
+          "title": "Beast Wars: Transformers",
+          "start": "2026-12-14T02:01:38-06:00",
+          "stop": "2026-12-14T02:23:39-06:00",
+          "episode_title": "Beast Wars (2)",
+          "description": "Dinobot challenges Optimus for leadership of the Maximals, but while they fight the Predacons launch an ambush."
         }
       ],
       "logo": "logos/12.png"
@@ -514,6 +527,12 @@ window.GUIDE_DATA = {
           "start": "2026-12-14T01:11:52-06:00",
           "stop": "2026-12-14T02:13:57-06:00",
           "description": "It's Christmastime in the Hundred Acre Wood and all of the gang is getting ready with presents and decorations. The gang makes a list of what they want for Christmas and send it to Santa Claus - except that Pooh forgot to ask for something. So he heads out to retrieve the letter and get it to Santa by Christmas...which happens to be tomorrow!"
+        },
+        {
+          "title": "Winnie the Pooh: Seasons of Giving",
+          "start": "2026-12-14T02:13:57-06:00",
+          "stop": "2026-12-14T03:15:33-06:00",
+          "description": "A collection of Winnie the Pooh's memorable holiday adventures, as Winnie, Piglet, and Tigger set out to find the right ingredients for Winter, Rabbit learns how to manage a complicated Thanksgiving dinner, and everyone gets a special visit from a new friend. Featuring a number of delightful songs for singing along, this movie is sure to become a favorite holiday classic."
         }
       ],
       "logo": "logos/22.png"
@@ -523,13 +542,6 @@ window.GUIDE_DATA = {
       "number": 25,
       "name": "Westerns",
       "programmes": [
-        {
-          "title": "Yellowstone (2018)",
-          "start": "2026-12-13T19:15:00-06:00",
-          "stop": "2026-12-13T20:03:32-06:00",
-          "episode_title": "All I See Is You",
-          "description": "John seeks revenge with help from some unexpected allies. Kayce solves a problem with an unconventional method. Beth gives Carter his options. Jimmy prepares for a change."
-        },
         {
           "title": "Justified",
           "start": "2026-12-13T20:03:32-06:00",
@@ -562,6 +574,13 @@ window.GUIDE_DATA = {
           "start": "2026-12-14T00:44:44-06:00",
           "stop": "2026-12-14T02:10:21-06:00",
           "description": "A town Marshal, despite the disagreements of his newlywed bride and the townspeople around him, must face a gang of deadly killers alone at \"high noon\" when the gang leader, an outlaw he \"sent up\" years ago, arrives on the noon train."
+        },
+        {
+          "title": "Deadwood",
+          "start": "2026-12-14T02:10:21-06:00",
+          "stop": "2026-12-14T02:58:13-06:00",
+          "episode_title": "The Whores Can Come",
+          "description": "Jarry worries that Bullock and George Hearst will side with Montana on the annexation issue and a showdown looms between Wu and Lee. Andy Cramed holds his first religious service, though he doesn't count on Tolliver's participation."
         }
       ],
       "logo": "logos/25.png"
@@ -606,28 +625,28 @@ window.GUIDE_DATA = {
       "name": "Adrenaline",
       "programmes": [
         {
-          "title": "The Bourne Supremacy",
-          "start": "2026-12-13T18:47:47-06:00",
-          "stop": "2026-12-13T20:37:12-06:00",
-          "description": "A CIA operation to purchase classified Russian documents is blown by a rival agent, who then shows up in the sleepy seaside village where Bourne and Marie have been living. The pair run for their lives and Bourne, who promised retaliation should anyone from his former life attempt contact, is forced to once again take up his life as a trained assassin to survive."
-        },
-        {
           "title": "The Bourne Ultimatum",
-          "start": "2026-12-13T20:37:12-06:00",
-          "stop": "2026-12-13T22:33:26-06:00",
+          "start": "2026-12-13T18:31:06-06:00",
+          "stop": "2026-12-13T20:27:20-06:00",
           "description": "Bourne is brought out of hiding once again by reporter Simon Ross who is trying to unveil Operation Blackbriar, an upgrade to Project Treadstone, in a series of newspaper columns. Information from the reporter stirs a new set of memories, and Bourne must finally uncover his dark past while dodging The Company's best efforts to eradicate him."
         },
         {
           "title": "Street Fighter",
-          "start": "2026-12-13T22:33:26-06:00",
-          "stop": "2026-12-14T00:15:48-06:00",
+          "start": "2026-12-13T20:27:20-06:00",
+          "stop": "2026-12-13T22:09:42-06:00",
           "description": "In the midst of a civil war in Southeast Asia, a general raises the stakes by kidnapping 63 UN relief workers. To free the hostages, a colonel leads a group of fighters, who will have to use all their skills to be successful."
         },
         {
           "title": "Angel Has Fallen",
-          "start": "2026-12-14T00:15:48-06:00",
-          "stop": "2026-12-14T02:17:44-06:00",
+          "start": "2026-12-13T22:09:42-06:00",
+          "stop": "2026-12-14T00:11:38-06:00",
           "description": "After the events in the previous movies, Secret Service agent Mike Banning is framed for the attempted assassination of the U.S. President Alan Turnbull. Using all his strength and skill, Mike Banning must locate the real threat lurking and uncover the deep political connections and ties to the White House."
+        },
+        {
+          "title": "Black Widow",
+          "start": "2026-12-14T00:11:38-06:00",
+          "stop": "2026-12-14T02:26:19-06:00",
+          "description": "In Marvel Studios' action-packed spy thriller \"Black Widow,\" Natasha Romanoff aka Black Widow confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger."
         }
       ],
       "logo": "logos/28.png"
@@ -638,109 +657,116 @@ window.GUIDE_DATA = {
       "name": "Japanimation",
       "programmes": [
         {
-          "title": "My First Girlfriend is a Gal",
-          "start": "2026-12-13T19:49:25-06:00",
-          "stop": "2026-12-13T20:14:00-06:00",
-          "episode_title": "My First Serious Gal",
-          "description": "Junichi is eating lunch with Yukana in the courtyard, but Ranko is with them ruining the atmosphere. Kashii Yui, a serious, prim and proper type of girl, tries to talk to him. After school, she takes Junichi to a cafe, and is interested whether Junichi and Yukana are truly dating. Junichi tells Yui just how happy he is with Yukana, but…"
-        },
-        {
-          "title": "My First Girlfriend is a Gal",
-          "start": "2026-12-13T20:14:00-06:00",
-          "stop": "2026-12-13T20:38:35-06:00",
-          "episode_title": "My First Half-Assed Gal",
-          "description": "Junichi is dreaming about having sex with Yukana and is in a rather pleasant mood. In his dream, he reaches out to feel Yuaka's breasts, and unconsciously does the same thing in reality, only to find a soft sensation in front of him. Junichi, surprised, awakens to find a rather large-breasted gal on top of him, but he has no clue who she is, and is confused by her gal-speak."
-        },
-        {
-          "title": "Macross 7",
-          "start": "2026-12-13T20:38:35-06:00",
-          "stop": "2026-12-13T21:08:56-06:00",
-          "episode_title": "Macross 7 Plus 5 - Top Gamlin",
-          "description": "Gamlin is shown as a young boy attending a family funeral. He looks up at the sky and sees two planes ascending, deciding that he wants to be a pilot. Years later, Gamlin undergoes intensive training under the tutelage of Milia Fallyna Jenius. Though he didn't excel in most of the trials that the spartan instructor imposed on them, Gamlin was the only one in his class able to keep up with her during a high-altitude ascent, securing his graduation and position as an elite pilot."
-        },
-        {
-          "title": "Macross 7",
-          "start": "2026-12-13T21:08:56-06:00",
-          "stop": "2026-12-13T21:39:38-06:00",
-          "episode_title": "Macross 7 Plus 6 - Seven Bridge",
-          "description": "The girls of the Battle 7 bridge crew catch Max napping in an unlocked room close to the entrance. Some of them individually take the time to admire their captain's peaceful (and handsome) sleeping profile. Sally Saint Ford even attempts to kiss him but gets caught in the act by the others. They are soon driven away when Max sleeptalks his usual command: \"Don't take your eyes off that monitor!\""
-        },
-        {
-          "title": "Robotech",
-          "start": "2026-12-13T21:39:38-06:00",
-          "stop": "2026-12-13T22:04:27-06:00",
-          "episode_title": "Dana's Story",
-          "description": "A new generation of warriors has been called into battle. They face the threat of the Robotech Masters, who have made the 15 year journey to Earth to retrieve their lost Protoculture Factory. Dana Sterling relates the courtship of her parents, Max \u0026 Miriya, to her pal, Bowie Grant."
-        },
-        {
-          "title": "Robotech",
-          "start": "2026-12-13T22:04:27-06:00",
-          "stop": "2026-12-13T22:29:45-06:00",
-          "episode_title": "False Start",
-          "description": "A new threat has surfaced, for the next generation of Robotech Defenders, who have grown up in the wake of Earth's first victory over their alien invaders. Calling themselves the 'Robotech Masters', this ancient race of techno-voyagers has come to the Earth to claim the mysterious substance known as Protoculture."
-        },
-        {
-          "title": "Pokémon",
-          "start": "2026-12-13T22:29:45-06:00",
-          "stop": "2026-12-13T22:51:57-06:00",
-          "episode_title": "Battling a Cute Drama!",
-          "description": "On the way to Snowpoint City, Ash and friends stop in a town where they meet a girl named Marylin who only likes cute Pokémon. After she insults Dawn's Piplup, Dawn challenges her to a battle. Marylin is more concerned by how \"cute\" and \"valiant\" her Pokémon act in battle rather than whether they win or lose, or even get hurt."
-        },
-        {
-          "title": "Pokémon",
-          "start": "2026-12-13T22:51:57-06:00",
-          "stop": "2026-12-13T23:14:09-06:00",
-          "episode_title": "Classroom Training!",
-          "description": "After arriving in Snowpoint City and meeting up with Dawn's rival Zoey, our heroes discover that Snowpoint Gym Leader Candice also teaches at the Pokémon Training School!"
-        },
-        {
-          "title": "Fullmetal Alchemist: Brotherhood",
-          "start": "2026-12-13T23:14:09-06:00",
-          "stop": "2026-12-13T23:39:33-06:00",
-          "episode_title": "The Other Side of the Gateway",
-          "description": "When the battle ends, the one known as Father meets his final fate beyond the Gateway. When the one known as Fullmetal enters the sacred space, he finds only the promise of a new beginning."
-        },
-        {
-          "title": "Fullmetal Alchemist: Brotherhood",
-          "start": "2026-12-13T23:39:33-06:00",
-          "stop": "2026-12-14T00:04:35-06:00",
-          "episode_title": "Journey's End",
-          "description": "Ed and Al start a new adventure in searching for new and innovative ways of alchemy."
-        },
-        {
-          "title": "Pokémon",
-          "start": "2026-12-14T00:04:35-06:00",
-          "stop": "2026-12-14T00:27:02-06:00",
-          "episode_title": "I Politoed Ya So!",
-          "description": "It's a case of mistaken identity for Misty's Politoed when it gets roped into replacing the leader of a Pokémon Cheer team...but where has the other Politoed gone?"
-        },
-        {
-          "title": "Pokémon",
-          "start": "2026-12-14T00:27:02-06:00",
-          "stop": "2026-12-14T00:51:01-06:00",
-          "episode_title": "The Ice Cave!",
-          "description": "Satoshi and company take the Ice Path on Route 44, so the Rocket-Dan get them wet with cold water. They hope it will make the twerps too sick to battle. They then heat the cave to weaken the Ice Pokémon in order to take them without a fight."
-        },
-        {
-          "title": "Fafner",
-          "start": "2026-12-14T00:51:01-06:00",
-          "stop": "2026-12-14T01:15:45-06:00",
-          "episode_title": "Promise ~ Pledge",
-          "description": "After their discovery of Tatsumiya, the leader of the New United Nations forces Makabe to hand over the Mark VI. Shoko promises Kazuki that she will protect the island as he leaves for battle. Suddenly, another Festum attacks."
-        },
-        {
-          "title": "Fafner",
-          "start": "2026-12-14T01:15:45-06:00",
-          "stop": "2026-12-14T01:40:30-06:00",
-          "episode_title": "Soaring Sky ~ Sacrifice",
-          "description": "As the second Festum breaks through both of the island's shields and starts to ravage Alvis' underground shelters, Shoko reacts. Determined to keep her promise to Kazuki, she boards Mark VI to save the island."
+          "title": "Patlabor: The New Files",
+          "start": "2026-12-13T19:57:03-06:00",
+          "stop": "2026-12-13T20:22:43-06:00",
+          "episode_title": "The Girl Who Came from the Stars",
+          "description": "Noa has had a very hard day. She comes back to the hanger and heads straight for bed. She wakes in the middle of the night and notices a light on in a small building at the back of the hanger. She investigates, but can find no one inside. She places her hand on a poster on the wall, and a portal opens below her feet. She ends up in some sort of underground base, and finds the whole of the SV2 down there in strange uniforms. It is in fact the base for CLAT Japan (Creature from Luna Attack Team), an organization dedicated to fighting aliens, and the SV2 is just a front to keep the organization secret. Before Noa can react, aliens attack CLAT's orbiting base. Ota and Shinshi fly out to help Shinobu as her Labor has been hit by enemy fire. But Shinobu returns safely and reports Shinshi and Ota were shot down. Strangely both of them return sometime later, but they are actually aliens in disguise. The other team members are not fooled and shoot them dead before they can attack. The real O..."
         },
         {
           "title": "Patlabor: The New Files",
-          "start": "2026-12-14T01:40:30-06:00",
-          "stop": "2026-12-14T02:06:09-06:00",
-          "episode_title": "The Girl Who Came from the Stars",
-          "description": "Noa has had a very hard day. She comes back to the hanger and heads straight for bed. She wakes in the middle of the night and notices a light on in a small building at the back of the hanger. She investigates, but can find no one inside. She places her hand on a poster on the wall, and a portal opens below her feet. She ends up in some sort of underground base, and finds the whole of the SV2 down there in strange uniforms. It is in fact the base for CLAT Japan (Creature from Luna Attack Team), an organization dedicated to fighting aliens, and the SV2 is just a front to keep the organization secret. Before Noa can react, aliens attack CLAT's orbiting base. Ota and Shinshi fly out to help Shinobu as her Labor has been hit by enemy fire. But Shinobu returns safely and reports Shinshi and Ota were shot down. Strangely both of them return sometime later, but they are actually aliens in disguise. The other team members are not fooled and shoot them dead before they can attack. The real O..."
+          "start": "2026-12-13T20:22:43-06:00",
+          "stop": "2026-12-13T20:48:22-06:00",
+          "episode_title": "All Quiet at the Second Unit",
+          "description": "Division 2 are on vacation. Noa is doing some cleaning at home, but can't find a personal item she had since she was a child. She goes to work but can't find it there either. She meets Kumagami there who is writing up a proposal to create two extra Divisions. Ota is also there, dismantling and cleaning his Labor's gun. Kumagami submits her plan to Captain Goto and Shinobu. He tells her that they are already planning something like this and ask if she would be interested in being captain for the third division. She says that she would have to think it over, which surprises both Goto and Shinobu. The next day Kumagami is taking a trip to see some of the new cadets who will eventually form the third division, and asks everyone to come along. Asuma says he and Noa can't and tells them they have something important to do. Despite her protests, Noa goes along with Asuma. Meanwhile the rest of the team arrive at the Police Academy to meet the new cadets. Ota decides to prove that he can ta..."
+        },
+        {
+          "title": "Pokémon",
+          "start": "2026-12-13T20:48:22-06:00",
+          "stop": "2026-12-13T21:10:46-06:00",
+          "episode_title": "Maxxed Out!",
+          "description": "Max meets another young boy who shares his name, but differs greatly in personality. When this young and inexperienced new acquaintance goes off on his own, Ash and friends must track him down."
+        },
+        {
+          "title": "Pokémon",
+          "start": "2026-12-13T21:10:46-06:00",
+          "stop": "2026-12-13T21:33:08-06:00",
+          "episode_title": "Pros and Con Artists (1)",
+          "description": "The gang finally arrives in Fallarbor Town to begin the Pokemon Contest. While there, May meets a new coordinator named Grace as well as her Pokemon, Medicham. She also finds out that Drew is entering and sees that he has three ribbons. The next day the coordinators gather. What will be the outcome of the Fallarbor Town Pokemon Contest?"
+        },
+        {
+          "title": "Log Horizon",
+          "start": "2026-12-13T21:33:08-06:00",
+          "stop": "2026-12-13T21:58:34-06:00",
+          "episode_title": "World Fraction",
+          "description": "Shiroe and Akatsuki are invited to the room of the mysterious mage Reagan. Shiroe is shocked at the revelations he offers about the world of Elder Tale."
+        },
+        {
+          "title": "Log Horizon",
+          "start": "2026-12-13T21:58:34-06:00",
+          "stop": "2026-12-13T22:24:01-06:00",
+          "episode_title": "Attack",
+          "description": "Touya and Minori and the rest of the players in the training camp are hitting a wall with the way they fight. And Minori's suggestion is that they introduce themselves to one another!"
+        },
+        {
+          "title": "Dragon Ball Z",
+          "start": "2026-12-13T22:24:01-06:00",
+          "stop": "2026-12-13T22:49:06-06:00",
+          "episode_title": "Déjà vu",
+          "description": "Piccolo quickly takes control of the battle with Frieza, and the putrid purple monster is shocked to learn the secret behind his opponent’s powers!"
+        },
+        {
+          "title": "Dragon Ball Z",
+          "start": "2026-12-13T22:49:06-06:00",
+          "stop": "2026-12-13T23:14:11-06:00",
+          "episode_title": "Frieza's Second Transformation",
+          "description": "Just as it appears that Piccolo has gained the upper hand, Frieza quickly dashes all hopes for victory by revealing his second monstrous transformation!"
+        },
+        {
+          "title": "Patlabor: The TV Series",
+          "start": "2026-12-13T23:14:11-06:00",
+          "stop": "2026-12-13T23:39:48-06:00",
+          "episode_title": "Red Labor Landing",
+          "description": "Noa and Asuma are sent to investigate on a terrorist who is gonna steal a red labor, a military labor."
+        },
+        {
+          "title": "Patlabor: The TV Series",
+          "start": "2026-12-13T23:39:48-06:00",
+          "stop": "2026-12-14T00:05:26-06:00",
+          "episode_title": "Eve's Trap",
+          "description": "Kanuka's grandma from Hawaii visits Tokyo for Christmas. Then she suddenly disappears. The only clue to find her is \"The Christmas of 50 years ago\". When they try to find her, they are called off to duty."
+        },
+        {
+          "title": "Pokémon",
+          "start": "2026-12-14T00:05:26-06:00",
+          "stop": "2026-12-14T00:27:42-06:00",
+          "episode_title": "Ash Versus the Champion!",
+          "description": "As our heroes prepare to leave Nimbasa City, they bump into Ash's rival Trip, who introduces them to someone they had only dreamed of meeting!"
+        },
+        {
+          "title": "Pokémon",
+          "start": "2026-12-14T00:27:42-06:00",
+          "stop": "2026-12-14T00:49:58-06:00",
+          "episode_title": "A Maractus Musical!",
+          "description": "On their way to Driftveil City, our heroes meet an enterprising young man with three dedicated friends and a dream!"
+        },
+        {
+          "title": "Dolls' Frontline",
+          "start": "2026-12-14T00:49:58-06:00",
+          "stop": "2026-12-14T01:15:34-06:00",
+          "episode_title": "SILENCE 02",
+          "description": "A tense standoff during the attempt to rescue AR15 is interrupted when the Sangvis troops go out of control and start shooting each other."
+        },
+        {
+          "title": "Dolls' Frontline",
+          "start": "2026-12-14T01:15:34-06:00",
+          "stop": "2026-12-14T01:41:09-06:00",
+          "episode_title": "THE MESSAGE 01",
+          "description": "M4A1 continues her search for M16. But the members of 404 are after her as well, and they don't have good intentions…"
+        },
+        {
+          "title": "Zoids: New Century",
+          "start": "2026-12-14T01:41:09-06:00",
+          "stop": "2026-12-14T02:03:27-06:00",
+          "episode_title": "High Speed Battle: Transforming Into Zero Jager",
+          "description": "When the Champ Team hires Jack Cisco to defeat the Blitz Team, it's up to Bit to unlock the Liger's first transformation unit. Will they succeed, or will the Lightning Siax just have to much speed to be defeated?"
+        },
+        {
+          "title": "Zoids: New Century",
+          "start": "2026-12-14T02:03:27-06:00",
+          "stop": "2026-12-14T02:25:43-06:00",
+          "episode_title": "The Dark Giant: The Invincible Elephander",
+          "description": "The Back Draft Group decides to once again attack the Blitz Team with a new unknown zoid: The Elephandor, but what exactly is the Ultimate X zoid that the Back Draft group is looking for?"
         }
       ],
       "logo": "logos/32.png"
@@ -788,13 +814,6 @@ window.GUIDE_DATA = {
       "number": 45,
       "name": "Mobile Suit Network",
       "programmes": [
-        {
-          "title": "Mobile Suit Gundam SEED",
-          "start": "2026-12-13T19:41:34-06:00",
-          "stop": "2026-12-13T20:06:20-06:00",
-          "episode_title": "Decisive Fire",
-          "description": "To get a hold of Orb's mass driver, the Earth Alliance demands Orb to concede with them or be attacked for siding with ZAFT. Murrue decides the Archangel will support Orb and its crew members are discharged if they no longer wish to fight. Muruta Azrael, leader of Blue Cosmos, attacks Orb with three new mobile suits, the Forbidden, Raider, and Calamity. When Kira starts to have trouble with them, Athrun in the Justice arrives to help."
-        },
         {
           "title": "Mobile Suit Zeta Gundam",
           "start": "2026-12-13T20:06:20-06:00",
@@ -904,6 +923,18 @@ window.GUIDE_DATA = {
           "stop": "2026-12-14T02:05:39-06:00",
           "episode_title": "The Venus Globe Gang",
           "description": "While in transit to the Venus Globe the Megafauna crew gets some R\u0026R time. Their final destination s an advanced \"Hermes Foundation\" solar battery in construction, build to ensure the energy independence of mankind. A welcome party turn out to be Highly advanced mobile suit mercenaries, called the Solaria Ten. They capture the Crescent ship and Megafauna. With Bellri disabled by a sudden act of treason, the crews are now hostages aboard their own space ships."
+        },
+        {
+          "title": "Mobile Suit SD Gundam",
+          "start": "2026-12-14T02:05:39-06:00",
+          "stop": "2026-12-14T02:09:47-06:00",
+          "episode_title": "Episode 6"
+        },
+        {
+          "title": "Mobile Suit SD Gundam",
+          "start": "2026-12-14T02:09:47-06:00",
+          "stop": "2026-12-14T02:38:22-06:00",
+          "episode_title": "Episode 1"
         }
       ],
       "logo": "logos/45.png"
@@ -951,13 +982,6 @@ window.GUIDE_DATA = {
       "number": 47,
       "name": "Universal Century",
       "programmes": [
-        {
-          "title": "Mobile Suit Gundam MS IGLOO",
-          "start": "2026-12-13T19:35:10-06:00",
-          "stop": "2026-12-13T20:04:02-06:00",
-          "episode_title": "The Illusion That Lingers Over the Orbit",
-          "description": "(U.C. 0079.10.24 - 0079.11.10) Upon news of a powerful new Federation mobile suit, Zeon propagandizes the Zudah, a mobile suit claimed to be superior to the Federation prototype. The 603rd is put in charge of testing the prototype with the help of a distinguished Zimmad test pilot Maj. Jean-Luc Duvall. However, the testing soon goes wrong after a fellow test pilot is killed when his Zudah lost control and disintegrated during combat simulation. To add salt to insult, the Jotunheim crew is shock to learn that the Federation already knows the Zudah's shameful background — it is nothing but a repainted version of the failed project that previously lost the bid to Zaku I due to a lethal design flaw. The Zudah is doomed to lose all honor and become a ghost fighter."
-        },
         {
           "title": "Mobile Suit Gundam: The 08th MS Team",
           "start": "2026-12-13T20:04:02-06:00",
@@ -1055,6 +1079,13 @@ window.GUIDE_DATA = {
           "stop": "2026-12-14T02:05:01-06:00",
           "episode_title": "Reunion",
           "description": "The Apsalus makes its escape, with Shiro's Gundam clinging to its hull. When the malfunctioning mobile armor crashes in the snowy mountains, Shiro and Aina are reunited. They cooperate to survive in the frozen wasteland, but then rescuers arrive."
+        },
+        {
+          "title": "Mobile Suit Gundam",
+          "start": "2026-12-14T02:05:01-06:00",
+          "stop": "2026-12-14T02:30:41-06:00",
+          "episode_title": "Char Returns",
+          "description": "Under the command of Char Aznable, new Zeon amphibious mobile suits attack White Base, docked in a Federation base at Belfast."
         }
       ],
       "logo": "logos/47.png"
@@ -1064,13 +1095,6 @@ window.GUIDE_DATA = {
       "number": 48,
       "name": "Cosmic Era",
       "programmes": [
-        {
-          "title": "Mobile Suit Gundam Seed Destiny",
-          "start": "2026-12-13T19:48:30-06:00",
-          "stop": "2026-12-13T20:13:20-06:00",
-          "episode_title": "Survivors and Sacrifices",
-          "description": "All hell breaks loose in a three-way battle between the Minerva, the joint Orb-Earth Alliance fleet, and the Archangel."
-        },
         {
           "title": "Mobile Suit Gundam Seed Destiny",
           "start": "2026-12-13T20:13:20-06:00",
@@ -1161,6 +1185,13 @@ window.GUIDE_DATA = {
           "stop": "2026-12-14T02:02:17-06:00",
           "episode_title": "Legacy of Gold",
           "description": "Cagallia, regaining control of Orb, is given the golden mobile suit, the ORB-01 Akatsuki."
+        },
+        {
+          "title": "Mobile Suit Gundam Seed Destiny",
+          "start": "2026-12-14T02:02:17-06:00",
+          "stop": "2026-12-14T02:27:07-06:00",
+          "episode_title": "Freedom and Justice",
+          "description": "The attack on Orb continues, but Cagalli is saved from Shinn by Kira."
         }
       ],
       "logo": "logos/48.png"
@@ -1201,6 +1232,12 @@ window.GUIDE_DATA = {
           "start": "2026-12-14T00:19:23-06:00",
           "stop": "2026-12-14T02:09:09-06:00",
           "description": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother."
+        },
+        {
+          "title": "Insidious",
+          "start": "2026-12-14T02:09:09-06:00",
+          "stop": "2026-12-14T03:52:26-06:00",
+          "description": "A family discovers that dark spirits have invaded their home after their son inexplicably falls into an endless sleep. When they reach out to a professional for help, they learn things are a lot more personal than they thought."
         }
       ],
       "logo": "logos/56.png"
@@ -1211,57 +1248,72 @@ window.GUIDE_DATA = {
       "name": "Monster Island",
       "programmes": [
         {
-          "title": "Godzilla",
-          "start": "2026-12-13T19:13:19-06:00",
-          "stop": "2026-12-13T20:50:42-06:00",
-          "description": "Japan is thrown into a panic after several ships are sunk near Odo Island. An expedition to the island led by Dr. Kyohei Yamane soon discover something far more devastating than imagined in the form of a 50 meter tall monster whom the natives call Gojira. Now the monster begins a rampage that threatens to destroy not only Japan, but the rest of the world as well."
+          "title": "Ultraman",
+          "start": "2026-12-13T20:00:44-06:00",
+          "stop": "2026-12-13T20:26:55-06:00",
+          "episode_title": "Who Has Come?",
+          "description": "When an agent visiting Japan from the Science Patrol's South American headquarters begins behaving suspiciously, the Science Patrol discovers that he has been infected by an Amazonian blood-sucking creature intent on spreading its evil tendrils throughout the entire world."
         },
         {
           "title": "Ultraman",
-          "start": "2026-12-13T20:50:42-06:00",
-          "stop": "2026-12-13T21:16:54-06:00",
-          "episode_title": "The Cries of the Mummy",
-          "description": "A seven thousand year old mummy is awakened by scientific experiments and it goes on a rampage. When finally cornered, it summons an enormous, four-legged dragon so powerful that only Ultraman stands a chance of defeating it."
+          "start": "2026-12-13T20:26:55-06:00",
+          "stop": "2026-12-13T20:53:06-06:00",
+          "episode_title": "Terror on Route 87",
+          "description": "An enormous bird-monster is attacking motorists on Route 87. The Science Patrol discovers a supernatural link between the monster and a statue located nearby. Once they realize the connection, it's up to Ultraman to put a stop to this terror once and for all."
         },
         {
           "title": "Ultraman",
-          "start": "2026-12-13T21:16:54-06:00",
-          "stop": "2026-12-13T21:43:05-06:00",
-          "episode_title": "Human Specimens 5 \u0026 6",
-          "description": "A mysterious bus crash leaves Ito in the hospital with two broken ankles. Commander Ito decides to follow a mysterious woman who seemed to be unharmed by the crash and unconcerned for the other travelers on the bus. He soon learns that a strange alien named Dada is stealing scientists in a nearby research center."
+          "start": "2026-12-13T20:53:06-06:00",
+          "stop": "2026-12-13T21:19:18-06:00",
+          "episode_title": "The Snowy Mountain of Illusions",
+          "description": "A hunter claims to have been attacked by a towering, Yeti-like creature in the mountains. When the Science Patrol's investigation is impeded by a mysterious local girl named Uki, they begin unraveling her surprising connection to the giant monster."
         },
         {
           "title": "Ultraman",
-          "start": "2026-12-13T21:43:05-06:00",
-          "stop": "2026-12-13T22:09:17-06:00",
-          "episode_title": "The Monster Graveyard",
-          "description": "When a moon rocket accidentally penetrates a \"monster graveyard\" in space, it returns to earth with an unexpected visitor: a glum skeletal monster who wants nothing more than returning to its original resting place in the stars."
+          "start": "2026-12-13T21:19:18-06:00",
+          "stop": "2026-12-13T21:45:29-06:00",
+          "episode_title": "The Forbidden Words",
+          "description": "Hayata and the other Science Patrol members are trapped by the malevolent alien invader Mefilas, who proceeds to briefly turn Fuji into a giant monster herself before resurrecting doppelgangers of Ultraman's previous enemies Baltan Alien, the Kemurian, and Zarab Alien."
         },
         {
-          "title": "Destroy All Monsters",
-          "start": "2026-12-13T22:09:17-06:00",
-          "stop": "2026-12-13T23:38:54-06:00",
-          "description": "Aliens have released all of Earth's monsters from their imprisonment on Monsterland and are using them to destroy all of the major cities on the planet. It is up to the daring crew of the rocket ship Moonlight SY-3 to infiltrate the aliens' headquarters on the Moon before the Earth monsters and King Ghidorah annihilate the planet."
-        },
-        {
-          "title": "Ultraman",
-          "start": "2026-12-13T23:38:54-06:00",
-          "stop": "2026-12-14T00:05:07-06:00",
-          "episode_title": "The Ruffian from Outer Space",
-          "description": "A con artist discovers a meteorite with the power to make wishes come true. He uses it to conjure up a strange creature and begins terrorizing his neighbors. After creating a giant-sized version of the creature, only Ultraman and the Science Patrol can set things right."
+          "title": "Godzilla Raids Again",
+          "start": "2026-12-13T21:45:29-06:00",
+          "stop": "2026-12-13T23:07:56-06:00",
+          "description": "Godzilla is back! And he brought along a friend . After 2 pilots who work for a fisher company discovering Godzilla battling another monster who the 2 are ancient rivals . Unfortunately its not to long before the kaiju head to japan to have their battle to the death !"
         },
         {
           "title": "Ultraman",
-          "start": "2026-12-14T00:05:07-06:00",
-          "stop": "2026-12-14T00:31:19-06:00",
-          "episode_title": "My Home is Earth",
-          "description": "The Science Patrol is asked to investigate Strange accidents have been haunting the international space exploration agency. They soon learn that all the attacks are linked to Jamila, a Japanese astronaut lost in space years ago. Now Jamila is back, mutated into a giant massive monster who wants revenge on the human race. Ido thinks that deep down there is something left of Jamila inside that is still human. Can Jamila be reached or will the planet be doomed?"
+          "start": "2026-12-13T23:07:56-06:00",
+          "stop": "2026-12-13T23:34:08-06:00",
+          "episode_title": "Farewell, Ultraman!",
+          "description": "In this final episode of the Ultraman television series, a fiendish alien race, the Z-Ton Aliens, plots to conquer Earth. While plotting to cripple the Science Patrol Headquarters, they dispatch their giant insect-like monster, Z-Ton, to destroy it from the outside. After the Science Patrol destroy the Z-Ton fleet, Ultraman intervenes, but the monster proves to be more than a match for him! Will Ultraman, or the Science Patrol, be able to destroy Z-Ton? If Ultraman fails, what will happen next . . ."
         },
         {
-          "title": "Godzilla vs. Kong",
-          "start": "2026-12-14T00:31:19-06:00",
-          "stop": "2026-12-14T02:25:22-06:00",
-          "description": "The epic next chapter in the cinematic Monsterverse pits two of the greatest icons in motion picture history against each other--the fearsome Godzilla and the mighty Kong--with humanity caught in the balance."
+          "title": "Mothra vs. Godzilla",
+          "start": "2026-12-13T23:34:08-06:00",
+          "stop": "2026-12-14T01:03:37-06:00",
+          "description": "Journalists Ichiro Sakai and Junko cover the wreckage of a typhoon when an enormous egg is found and claimed by greedy entrepreneurs. Mothra's fairies arrive and are aided by the journalists in a plea for its return. As their requests are denied, Godzilla arises near Nagoya and the people of Infant Island must decide if they are willing to answer Japan's own pleas for help."
+        },
+        {
+          "title": "Ultraman",
+          "start": "2026-12-14T01:03:37-06:00",
+          "stop": "2026-12-14T01:29:48-06:00",
+          "episode_title": "Monster Majesty (2)",
+          "description": "With Gomorrah still on the rampage, both the army and the Science Patrol are no match for this million year old menace from the lost island. To make a bad situation worse, Hayata has lost the Beta Capsule which is now in the hands of the small boy who loves monsters."
+        },
+        {
+          "title": "Ultraman",
+          "start": "2026-12-14T01:29:48-06:00",
+          "stop": "2026-12-14T01:56:00-06:00",
+          "episode_title": "The Science Patrol to Outer Space",
+          "description": "When a manned spacecraft bound for Venus is hijacked by aliens, the Science Patrol outfits the Jet VTOL for interstellar travel. When it becomes clear that the incident is a springboard for Baltan's alien race to invade the Earth, Ultraman goes on the defense."
+        },
+        {
+          "title": "Ultraman",
+          "start": "2026-12-14T01:56:00-06:00",
+          "stop": "2026-12-14T02:22:11-06:00",
+          "episode_title": "The Pearl Oyster Protection Directive",
+          "description": "A strange creature with the face of a frog and the body of a whale is attacking pearl farms on the Japanese coastline. When napalm bombs and electrical nets fail to stop the rampage, Ultraman comes to the rescue!"
         }
       ],
       "logo": "logos/62.png"
@@ -1272,56 +1324,59 @@ window.GUIDE_DATA = {
       "name": "Sci-Fi",
       "programmes": [
         {
-          "title": "Star Trek: Enterprise",
-          "start": "2026-12-13T19:27:46-06:00",
-          "stop": "2026-12-13T20:10:26-06:00",
-          "episode_title": "Storm Front (2)",
-          "description": "With Silik's help, Archer hones in on the temporal operative who altered Earth's past and threatens to destroy all of time."
-        },
-        {
-          "title": "Star Trek: Enterprise",
-          "start": "2026-12-13T20:10:26-06:00",
-          "stop": "2026-12-13T20:53:01-06:00",
-          "episode_title": "Home",
-          "description": "Once the NX-01 finally returns to Earth, the weary crewmen face repercussions of their journeys, both positive and negative."
-        },
-        {
-          "title": "Mad Max: Beyond Thunderdome",
-          "start": "2026-12-13T20:53:01-06:00",
-          "stop": "2026-12-13T22:40:54-06:00",
-          "description": "After being exiled from the most advanced town in post-apocalyptic Australia, a drifter travels with a group of abandoned children to rebel against the town's queen."
-        },
-        {
-          "title": "Doctor Who (2005)",
-          "start": "2026-12-13T22:40:54-06:00",
-          "stop": "2026-12-13T23:27:12-06:00",
-          "episode_title": "Episode 32"
-        },
-        {
-          "title": "Doctor Who (2005)",
-          "start": "2026-12-13T23:27:12-06:00",
-          "stop": "2026-12-14T00:13:29-06:00",
-          "episode_title": "Episode 33"
-        },
-        {
-          "title": "Star Trek: The Next Generation",
-          "start": "2026-12-14T00:13:29-06:00",
-          "stop": "2026-12-14T00:57:21-06:00",
-          "episode_title": "The Host",
-          "description": "Startdate: 44821.3. Dr. Crusher falls in love with a Trill Ambassador, until she discovers the Trill's symbiotic relationship."
-        },
-        {
-          "title": "Star Trek: The Next Generation",
-          "start": "2026-12-14T00:57:21-06:00",
-          "stop": "2026-12-14T01:41:14-06:00",
-          "episode_title": "The Mind's Eye",
-          "description": "Stardate: 44885.5. While en route to Risa for shore leave, Geordi is abducted by the Romulans and brainwashed into becoming an assassin."
-        },
-        {
           "title": "Star Wars: The Mandalorian and Grogu",
-          "start": "2026-12-14T01:41:14-06:00",
-          "stop": "2026-12-14T03:54:16-06:00",
+          "start": "2026-12-13T19:30:51-06:00",
+          "stop": "2026-12-13T21:43:53-06:00",
           "description": "The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin and his young apprentice Grogu."
+        },
+        {
+          "title": "Eureka",
+          "start": "2026-12-13T21:43:53-06:00",
+          "stop": "2026-12-13T22:28:04-06:00",
+          "episode_title": "Force Quit",
+          "description": "The ship is finally found but the crew has been taken. When Carter is tasked with attempting to rescue the kidnapped crew by following them into the virtual Eureka, will he be able to get them out before their matrix world collapses for good?"
+        },
+        {
+          "title": "Eureka",
+          "start": "2026-12-13T22:28:04-06:00",
+          "stop": "2026-12-13T23:12:12-06:00",
+          "episode_title": "Friendly Fire",
+          "description": "When a smart fire experiment gets out of control, Carter and team discover that the Astraeus victims may be the cause."
+        },
+        {
+          "title": "Battlestar Galactica (2003)",
+          "start": "2026-12-13T23:12:12-06:00",
+          "stop": "2026-12-13T23:55:04-06:00",
+          "episode_title": "Kobol's Last Gleaming (1)",
+          "description": "While flying a supply patrol, Crashdown and Sharon Valerii discover a bountiful planet that can support human life. Indeed, it might be Kobol, the legendary \"home of the gods.\" The discovery prompts Commander Adama to send a ground team to investigate; it also gives new life to President Roslin's belief that she is a tool of destiny and that this discovery, like her rapidly spreading cancer, is part of an ancient prophecy."
+        },
+        {
+          "title": "Battlestar Galactica (2003)",
+          "start": "2026-12-13T23:55:04-06:00",
+          "stop": "2026-12-14T00:37:54-06:00",
+          "episode_title": "Kobol's Last Gleaming (2)",
+          "description": "When Commander Adama learns that Kara disobeyed orders and Jumped to Caprica on orders from President Roslin, he demands the president's resignation, with the implied threat of a military coup. Roslin refuses his demand and sparks a confrontation."
+        },
+        {
+          "title": "Star Trek: Enterprise",
+          "start": "2026-12-14T00:37:54-06:00",
+          "stop": "2026-12-14T01:20:36-06:00",
+          "episode_title": "The Aenar (3)",
+          "description": "Archer visits Shran's icy homeworld to find an Andorian subspecies called the Aenar, to determine their connection to the marauder destroying ships in the region."
+        },
+        {
+          "title": "Star Trek: Enterprise",
+          "start": "2026-12-14T01:20:36-06:00",
+          "stop": "2026-12-14T02:03:17-06:00",
+          "episode_title": "Affliction (1)",
+          "description": "While Enterprise is visiting Earth, Phlox is abducted by the Klingons and forced to research a cure for a virus destined to wipe out the race. Reed is tapped by a secret agency and ordered to betray Archer. Trip transfers to the Columbia."
+        },
+        {
+          "title": "Star Trek: The Next Generation",
+          "start": "2026-12-14T02:03:17-06:00",
+          "stop": "2026-12-14T02:47:03-06:00",
+          "episode_title": "Evolution",
+          "description": "Stardate: 43125.8. A system-wide computer malfunction places the crew of the U.S.S. Enterprise in grave danger while they are escorting a scientist to a star in the process of exploding."
         }
       ],
       "logo": "logos/64.png"
@@ -1331,13 +1386,6 @@ window.GUIDE_DATA = {
       "number": 65,
       "name": "Stargate Command",
       "programmes": [
-        {
-          "title": "Stargate SG-1",
-          "start": "2026-12-13T19:27:33-06:00",
-          "stop": "2026-12-13T20:10:52-06:00",
-          "episode_title": "Beast of Burden",
-          "description": "When Chaka, the Unas Daniel previously befriended, is captured by humans bearing Goa'uld weapons, SG-1 go to rescue him. There they find a society in which Unas are treated as slave labor and, in an attempt to free Chaka, Jack and Daniel are taken prisoner."
-        },
         {
           "title": "Stargate SG-1",
           "start": "2026-12-13T20:10:52-06:00",
@@ -1540,256 +1588,6 @@ window.GUIDE_DATA = {
       "number": 101,
       "name": "Promos",
       "programmes": [
-        {
-          "title": "Cross Promo - Holidays",
-          "start": "2026-12-13T20:01:22-06:00",
-          "stop": "2026-12-13T20:01:40-06:00"
-        },
-        {
-          "title": "Promo - War Room",
-          "start": "2026-12-13T20:01:40-06:00",
-          "stop": "2026-12-13T20:01:58-06:00"
-        },
-        {
-          "title": "Promo - Sci-Fi",
-          "start": "2026-12-13T20:01:58-06:00",
-          "stop": "2026-12-13T20:02:17-06:00"
-        },
-        {
-          "title": "Promo - Action",
-          "start": "2026-12-13T20:02:17-06:00",
-          "stop": "2026-12-13T20:02:35-06:00"
-        },
-        {
-          "title": "Promo - Gundam TV",
-          "start": "2026-12-13T20:02:35-06:00",
-          "stop": "2026-12-13T20:02:53-06:00"
-        },
-        {
-          "title": "Promo - Gundam Movies",
-          "start": "2026-12-13T20:02:53-06:00",
-          "stop": "2026-12-13T20:03:11-06:00"
-        },
-        {
-          "title": "Promo - Universal Century",
-          "start": "2026-12-13T20:03:11-06:00",
-          "stop": "2026-12-13T20:03:29-06:00"
-        },
-        {
-          "title": "Cross Promo - Anime Cinema",
-          "start": "2026-12-13T20:03:29-06:00",
-          "stop": "2026-12-13T20:03:47-06:00"
-        },
-        {
-          "title": "Cross Promo - Gundam Theater",
-          "start": "2026-12-13T20:03:47-06:00",
-          "stop": "2026-12-13T20:04:05-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 2",
-          "start": "2026-12-13T20:04:05-06:00",
-          "stop": "2026-12-13T20:04:23-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 1",
-          "start": "2026-12-13T20:04:23-06:00",
-          "stop": "2026-12-13T20:04:41-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 2",
-          "start": "2026-12-13T20:04:41-06:00",
-          "stop": "2026-12-13T20:04:59-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 1",
-          "start": "2026-12-13T20:04:59-06:00",
-          "stop": "2026-12-13T20:05:17-06:00"
-        },
-        {
-          "title": "Promo - Tweenz",
-          "start": "2026-12-13T20:05:17-06:00",
-          "stop": "2026-12-13T20:05:35-06:00"
-        },
-        {
-          "title": "Promo - Monster Island",
-          "start": "2026-12-13T20:05:35-06:00",
-          "stop": "2026-12-13T20:05:53-06:00"
-        },
-        {
-          "title": "Cross Promo - Monster Island",
-          "start": "2026-12-13T20:05:53-06:00",
-          "stop": "2026-12-13T20:06:11-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 2",
-          "start": "2026-12-13T20:06:11-06:00",
-          "stop": "2026-12-13T20:06:29-06:00"
-        },
-        {
-          "title": "Cross Promo - Westerns",
-          "start": "2026-12-13T20:06:29-06:00",
-          "stop": "2026-12-13T20:06:47-06:00"
-        },
-        {
-          "title": "Promo - Gundam Browser Shooter 1",
-          "start": "2026-12-13T20:06:47-06:00",
-          "stop": "2026-12-13T20:07:05-06:00"
-        },
-        {
-          "title": "Cross Promo - War Room",
-          "start": "2026-12-13T20:07:05-06:00",
-          "stop": "2026-12-13T20:07:23-06:00"
-        },
-        {
-          "title": "Cross Promo - Syndication",
-          "start": "2026-12-13T20:07:23-06:00",
-          "stop": "2026-12-13T20:07:41-06:00"
-        },
-        {
-          "title": "Promo - Gundam Tower Defense 2",
-          "start": "2026-12-13T20:07:41-06:00",
-          "stop": "2026-12-13T20:07:59-06:00"
-        },
-        {
-          "title": "Promo - Kidz!",
-          "start": "2026-12-13T20:07:59-06:00",
-          "stop": "2026-12-13T20:08:17-06:00"
-        },
-        {
-          "title": "Cross Promo - Starfleet",
-          "start": "2026-12-13T20:08:17-06:00",
-          "stop": "2026-12-13T20:08:35-06:00"
-        },
-        {
-          "title": "Promo - Stargate Command",
-          "start": "2026-12-13T20:08:35-06:00",
-          "stop": "2026-12-13T20:08:53-06:00"
-        },
-        {
-          "title": "Cross Promo - The Movie Channel",
-          "start": "2026-12-13T20:08:53-06:00",
-          "stop": "2026-12-13T20:09:11-06:00"
-        },
-        {
-          "title": "Promo - Starfleet",
-          "start": "2026-12-13T20:09:11-06:00",
-          "stop": "2026-12-13T20:09:29-06:00"
-        },
-        {
-          "title": "Promo - TV Shows",
-          "start": "2026-12-13T20:09:29-06:00",
-          "stop": "2026-12-13T20:09:47-06:00"
-        },
-        {
-          "title": "Promo - Cosmic Era",
-          "start": "2026-12-13T20:09:47-06:00",
-          "stop": "2026-12-13T20:10:05-06:00"
-        },
-        {
-          "title": "Promo - Holidays",
-          "start": "2026-12-13T20:10:05-06:00",
-          "stop": "2026-12-13T20:10:23-06:00"
-        },
-        {
-          "title": "Promo - Comedy",
-          "start": "2026-12-13T20:10:23-06:00",
-          "stop": "2026-12-13T20:10:41-06:00"
-        },
-        {
-          "title": "Cross Promo - Kidz!",
-          "start": "2026-12-13T20:10:41-06:00",
-          "stop": "2026-12-13T20:10:59-06:00"
-        },
-        {
-          "title": "Promo - Anime Movies",
-          "start": "2026-12-13T20:10:59-06:00",
-          "stop": "2026-12-13T20:11:17-06:00"
-        },
-        {
-          "title": "Promo - Gundam Browser Shooter 2",
-          "start": "2026-12-13T20:11:17-06:00",
-          "stop": "2026-12-13T20:11:35-06:00"
-        },
-        {
-          "title": "Promo - Westerns",
-          "start": "2026-12-13T20:11:35-06:00",
-          "stop": "2026-12-13T20:11:53-06:00"
-        },
-        {
-          "title": "Promo - Gundam RTS 1",
-          "start": "2026-12-13T20:11:53-06:00",
-          "stop": "2026-12-13T20:12:11-06:00"
-        },
-        {
-          "title": "Promo - Anime TV",
-          "start": "2026-12-13T20:12:11-06:00",
-          "stop": "2026-12-13T20:12:29-06:00"
-        },
-        {
-          "title": "Cross Promo - Comedy",
-          "start": "2026-12-13T20:12:29-06:00",
-          "stop": "2026-12-13T20:12:47-06:00"
-        },
-        {
-          "title": "Promo - The Movie Channel",
-          "start": "2026-12-13T20:12:47-06:00",
-          "stop": "2026-12-13T20:13:05-06:00"
-        },
-        {
-          "title": "Promo - Monster Island",
-          "start": "2026-12-13T20:13:05-06:00",
-          "stop": "2026-12-13T20:13:23-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 2",
-          "start": "2026-12-13T20:13:23-06:00",
-          "stop": "2026-12-13T20:13:41-06:00"
-        },
-        {
-          "title": "Cross Promo - Kidz!",
-          "start": "2026-12-13T20:13:41-06:00",
-          "stop": "2026-12-13T20:13:59-06:00"
-        },
-        {
-          "title": "Promo - Starfleet",
-          "start": "2026-12-13T20:13:59-06:00",
-          "stop": "2026-12-13T20:14:17-06:00"
-        },
-        {
-          "title": "Cross Promo - Westerns",
-          "start": "2026-12-13T20:14:17-06:00",
-          "stop": "2026-12-13T20:14:35-06:00"
-        },
-        {
-          "title": "Promo - Horror",
-          "start": "2026-12-13T20:14:35-06:00",
-          "stop": "2026-12-13T20:14:53-06:00"
-        },
-        {
-          "title": "Cross Promo - War Room",
-          "start": "2026-12-13T20:14:53-06:00",
-          "stop": "2026-12-13T20:15:11-06:00"
-        },
-        {
-          "title": "Cross Promo - Adrenaline",
-          "start": "2026-12-13T20:15:11-06:00",
-          "stop": "2026-12-13T20:15:29-06:00"
-        },
-        {
-          "title": "Promo - Cosmic Era",
-          "start": "2026-12-13T20:15:29-06:00",
-          "stop": "2026-12-13T20:15:47-06:00"
-        },
-        {
-          "title": "Promo - The Movie Channel",
-          "start": "2026-12-13T20:15:47-06:00",
-          "stop": "2026-12-13T20:16:05-06:00"
-        },
-        {
-          "title": "Cross Promo - Comedy",
-          "start": "2026-12-13T20:16:05-06:00",
-          "stop": "2026-12-13T20:16:23-06:00"
-        },
         {
           "title": "Promo - Gundam Tower Defense 2",
           "start": "2026-12-13T20:16:23-06:00",
@@ -7529,6 +7327,256 @@ window.GUIDE_DATA = {
           "title": "Promo - Gundam Table Top Game 1",
           "start": "2026-12-14T02:01:12-06:00",
           "stop": "2026-12-14T02:01:30-06:00"
+        },
+        {
+          "title": "Promo - Anime TV",
+          "start": "2026-12-14T02:01:30-06:00",
+          "stop": "2026-12-14T02:01:48-06:00"
+        },
+        {
+          "title": "Promo - Holidays",
+          "start": "2026-12-14T02:01:48-06:00",
+          "stop": "2026-12-14T02:02:06-06:00"
+        },
+        {
+          "title": "Promo - Kidz!",
+          "start": "2026-12-14T02:02:06-06:00",
+          "stop": "2026-12-14T02:02:24-06:00"
+        },
+        {
+          "title": "Cross Promo - Kidz!",
+          "start": "2026-12-14T02:02:24-06:00",
+          "stop": "2026-12-14T02:02:42-06:00"
+        },
+        {
+          "title": "Promo - Horror",
+          "start": "2026-12-14T02:02:42-06:00",
+          "stop": "2026-12-14T02:03:00-06:00"
+        },
+        {
+          "title": "Promo - Comedy",
+          "start": "2026-12-14T02:03:00-06:00",
+          "stop": "2026-12-14T02:03:18-06:00"
+        },
+        {
+          "title": "Promo - War Room",
+          "start": "2026-12-14T02:03:18-06:00",
+          "stop": "2026-12-14T02:03:36-06:00"
+        },
+        {
+          "title": "Promo - Cosmic Era",
+          "start": "2026-12-14T02:03:36-06:00",
+          "stop": "2026-12-14T02:03:54-06:00"
+        },
+        {
+          "title": "Cross Promo - Japanimation",
+          "start": "2026-12-14T02:03:54-06:00",
+          "stop": "2026-12-14T02:04:12-06:00"
+        },
+        {
+          "title": "Cross Promo - Monster Island",
+          "start": "2026-12-14T02:04:12-06:00",
+          "stop": "2026-12-14T02:04:30-06:00"
+        },
+        {
+          "title": "Promo - Stargate Command",
+          "start": "2026-12-14T02:04:30-06:00",
+          "stop": "2026-12-14T02:04:48-06:00"
+        },
+        {
+          "title": "Promo - Anime Movies",
+          "start": "2026-12-14T02:04:48-06:00",
+          "stop": "2026-12-14T02:05:06-06:00"
+        },
+        {
+          "title": "Promo - Universal Century",
+          "start": "2026-12-14T02:05:06-06:00",
+          "stop": "2026-12-14T02:05:24-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 1",
+          "start": "2026-12-14T02:05:24-06:00",
+          "stop": "2026-12-14T02:05:42-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 2",
+          "start": "2026-12-14T02:05:42-06:00",
+          "stop": "2026-12-14T02:06:00-06:00"
+        },
+        {
+          "title": "Cross Promo - Stargate Command",
+          "start": "2026-12-14T02:06:00-06:00",
+          "stop": "2026-12-14T02:06:18-06:00"
+        },
+        {
+          "title": "Cross Promo - Adrenaline",
+          "start": "2026-12-14T02:06:18-06:00",
+          "stop": "2026-12-14T02:06:36-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 1",
+          "start": "2026-12-14T02:06:36-06:00",
+          "stop": "2026-12-14T02:06:54-06:00"
+        },
+        {
+          "title": "Promo - Squeetee.com 1",
+          "start": "2026-12-14T02:06:54-06:00",
+          "stop": "2026-12-14T02:07:12-06:00"
+        },
+        {
+          "title": "Cross Promo - Starfleet",
+          "start": "2026-12-14T02:07:12-06:00",
+          "stop": "2026-12-14T02:07:30-06:00"
+        },
+        {
+          "title": "Cross Promo - Holidays",
+          "start": "2026-12-14T02:07:30-06:00",
+          "stop": "2026-12-14T02:07:48-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 2",
+          "start": "2026-12-14T02:07:48-06:00",
+          "stop": "2026-12-14T02:08:06-06:00"
+        },
+        {
+          "title": "Cross Promo - Sci-Fi",
+          "start": "2026-12-14T02:08:06-06:00",
+          "stop": "2026-12-14T02:08:24-06:00"
+        },
+        {
+          "title": "Promo - The Movie Channel",
+          "start": "2026-12-14T02:08:24-06:00",
+          "stop": "2026-12-14T02:08:42-06:00"
+        },
+        {
+          "title": "Cross Promo - War Room",
+          "start": "2026-12-14T02:08:42-06:00",
+          "stop": "2026-12-14T02:09:00-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 1",
+          "start": "2026-12-14T02:09:00-06:00",
+          "stop": "2026-12-14T02:09:18-06:00"
+        },
+        {
+          "title": "Cross Promo - Syndication",
+          "start": "2026-12-14T02:09:18-06:00",
+          "stop": "2026-12-14T02:09:36-06:00"
+        },
+        {
+          "title": "Cross Promo - The Movie Channel",
+          "start": "2026-12-14T02:09:36-06:00",
+          "stop": "2026-12-14T02:09:54-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 1",
+          "start": "2026-12-14T02:09:54-06:00",
+          "stop": "2026-12-14T02:10:12-06:00"
+        },
+        {
+          "title": "Cross Promo - Mobile Suit Network",
+          "start": "2026-12-14T02:10:12-06:00",
+          "stop": "2026-12-14T02:10:30-06:00"
+        },
+        {
+          "title": "Promo - Westerns",
+          "start": "2026-12-14T02:10:30-06:00",
+          "stop": "2026-12-14T02:10:48-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 2",
+          "start": "2026-12-14T02:10:48-06:00",
+          "stop": "2026-12-14T02:11:06-06:00"
+        },
+        {
+          "title": "Promo - Gundam TV",
+          "start": "2026-12-14T02:11:06-06:00",
+          "stop": "2026-12-14T02:11:24-06:00"
+        },
+        {
+          "title": "Promo - Sci-Fi",
+          "start": "2026-12-14T02:11:24-06:00",
+          "stop": "2026-12-14T02:11:42-06:00"
+        },
+        {
+          "title": "Cross Promo - Westerns",
+          "start": "2026-12-14T02:11:42-06:00",
+          "stop": "2026-12-14T02:12:00-06:00"
+        },
+        {
+          "title": "Cross Promo - Tweenz",
+          "start": "2026-12-14T02:12:00-06:00",
+          "stop": "2026-12-14T02:12:18-06:00"
+        },
+        {
+          "title": "Cross Promo - Anime Cinema",
+          "start": "2026-12-14T02:12:18-06:00",
+          "stop": "2026-12-14T02:12:36-06:00"
+        },
+        {
+          "title": "Promo - Westerns",
+          "start": "2026-12-14T02:12:36-06:00",
+          "stop": "2026-12-14T02:12:54-06:00"
+        },
+        {
+          "title": "Cross Promo - Kidz!",
+          "start": "2026-12-14T02:12:54-06:00",
+          "stop": "2026-12-14T02:13:12-06:00"
+        },
+        {
+          "title": "Promo - Comedy",
+          "start": "2026-12-14T02:13:12-06:00",
+          "stop": "2026-12-14T02:13:30-06:00"
+        },
+        {
+          "title": "Promo - Anime Movies",
+          "start": "2026-12-14T02:13:30-06:00",
+          "stop": "2026-12-14T02:13:48-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 2",
+          "start": "2026-12-14T02:13:48-06:00",
+          "stop": "2026-12-14T02:14:07-06:00"
+        },
+        {
+          "title": "Cross Promo - Cosmic Era",
+          "start": "2026-12-14T02:14:07-06:00",
+          "stop": "2026-12-14T02:14:25-06:00"
+        },
+        {
+          "title": "Promo - Starfleet",
+          "start": "2026-12-14T02:14:25-06:00",
+          "stop": "2026-12-14T02:14:43-06:00"
+        },
+        {
+          "title": "Promo - Holidays",
+          "start": "2026-12-14T02:14:43-06:00",
+          "stop": "2026-12-14T02:15:01-06:00"
+        },
+        {
+          "title": "Promo - Horror",
+          "start": "2026-12-14T02:15:01-06:00",
+          "stop": "2026-12-14T02:15:19-06:00"
+        },
+        {
+          "title": "Cross Promo - Starfleet",
+          "start": "2026-12-14T02:15:19-06:00",
+          "stop": "2026-12-14T02:15:37-06:00"
+        },
+        {
+          "title": "Cross Promo - Universal Century",
+          "start": "2026-12-14T02:15:37-06:00",
+          "stop": "2026-12-14T02:15:55-06:00"
+        },
+        {
+          "title": "Cross Promo - Monster Island",
+          "start": "2026-12-14T02:15:55-06:00",
+          "stop": "2026-12-14T02:16:13-06:00"
+        },
+        {
+          "title": "Cross Promo - Comedy",
+          "start": "2026-12-14T02:16:13-06:00",
+          "stop": "2026-12-14T02:16:31-06:00"
         }
       ],
       "logo": "logos/101.png"
