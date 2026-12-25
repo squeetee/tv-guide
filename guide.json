@@ -1,23 +1,18 @@
 {
-  "generated_at": "2026-12-25T07:46:24.390084-06:00",
+  "generated_at": "2026-12-25T08:01:24.438183-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-12-25T07:46:24.390084-06:00",
-  "window_end": "2026-12-25T13:46:24.390084-06:00",
+  "window_start": "2026-12-25T08:01:24.438183-06:00",
+  "window_end": "2026-12-25T14:01:24.438183-06:00",
   "channel_count": 37,
-  "programme_count": 1460,
+  "programme_count": 1457,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
       "number": 1,
       "name": "Prevue Guide",
       "programmes": [
-        {
-          "title": "Prevue Guide",
-          "start": "2026-12-25T07:30:00-06:00",
-          "stop": "2026-12-25T08:00:00-06:00"
-        },
         {
           "title": "Prevue Guide",
           "start": "2026-12-25T08:00:00-06:00",
@@ -77,6 +72,11 @@
           "title": "Prevue Guide",
           "start": "2026-12-25T13:30:00-06:00",
           "stop": "2026-12-25T14:00:00-06:00"
+        },
+        {
+          "title": "Prevue Guide",
+          "start": "2026-12-25T14:00:00-06:00",
+          "stop": "2026-12-25T14:30:00-06:00"
         }
       ],
       "logo": "logos/1.png"
@@ -87,81 +87,74 @@
       "name": "Syndication",
       "programmes": [
         {
-          "title": "Battlestar Galactica (2003)",
-          "start": "2026-12-25T07:23:19-06:00",
-          "stop": "2026-12-25T07:50:36-06:00",
-          "episode_title": "Face of the Enemy (5)",
-          "description": "While trying preserve the air supply, Gaeta thinks back to the Eight he knew on New Caprica."
+          "title": "Miami Vice",
+          "start": "2026-12-25T07:31:25-06:00",
+          "stop": "2026-12-25T09:09:25-06:00",
+          "episode_title": "Brother's Keeper",
+          "description": "Miami detective Sonny Crockett reluctantly teams with New York cop Rico Tubbs when both of them end up pursuing a drug dealer who killed their partners."
         },
         {
-          "title": "Battlestar Galactica (2003)",
-          "start": "2026-12-25T07:50:36-06:00",
-          "stop": "2026-12-25T08:17:53-06:00",
-          "episode_title": "Face of the Enemy (6)",
-          "description": "Gaeta decides to go with Eight's plan on getting them home."
+          "title": "Miami Vice",
+          "start": "2026-12-25T09:09:25-06:00",
+          "stop": "2026-12-25T09:59:26-06:00",
+          "episode_title": "Heart of Darkness",
+          "description": "Investigating a porn baron, Crockett and Tubbs become involved with an undercover FBI agent who may have gone native and become a criminal, and may have murdered an underage porn starlet. Meanwhile, Zito and Switek pose as fences, and Elvis the crocodile feels unloved!"
         },
         {
-          "title": "Justified",
-          "start": "2026-12-25T08:17:53-06:00",
-          "stop": "2026-12-25T09:07:15-06:00",
-          "episode_title": "Outlaw",
-          "description": "Will Arlo reveal the identity of Drew Thompson to Raylan, or will he take the secret to his grave? Meanwhile, Boyd tricks the local mob and Wynn Duffy, and Colt is blackmailed over not killing Ellen May."
+          "title": "Xena: Warrior Princess",
+          "start": "2026-12-25T09:59:26-06:00",
+          "stop": "2026-12-25T10:44:44-06:00",
+          "episode_title": "Orphan of War",
+          "description": "Xena and Gabrielle travel to the centaur lands to help them against Dagnine, a man who once fought at Xena's side when she was evil. Dagnine wants the powerful Ixion stone, who was hidden by Borias, Xena's former and now deceased lover. Xena meets there a young boy called Solan who lives with the centaurs, and she tells Gabrielle he's actually her son."
         },
         {
-          "title": "Justified",
-          "start": "2026-12-25T09:07:15-06:00",
-          "stop": "2026-12-25T09:52:19-06:00",
-          "episode_title": "The Hatchet Tour",
-          "description": "While transferring Arlo's killer, former sheriff Mosley, to another prison, Raylan stumbles upon the identity of Drew Thompson. Meanwhile, Boyd and Ava discover that Colt did not kill Ellen Mae, and that sheriff Parlow is protecting her."
+          "title": "Xena: Warrior Princess",
+          "start": "2026-12-25T10:44:44-06:00",
+          "stop": "2026-12-25T11:28:59-06:00",
+          "episode_title": "Remember Nothing",
+          "description": "When Xena defends the Fates's temple, they give her the gift of changing the past: her brother Lyceus never died and she never became the warrior princess...but that also means she never met Gabrielle."
         },
         {
-          "title": "The X-Files",
-          "start": "2026-12-25T09:52:19-06:00",
-          "stop": "2026-12-25T10:37:56-06:00",
-          "episode_title": "Paper Hearts",
-          "description": "Mulder's dreams help him in finding the body of a little girl which reopens one of his old cases in the Violent Crimes Unit. This leads him to believe that the killer he captured had more victims and that Mulder's sister Samantha may have been one of them."
+          "title": "The Office (US)",
+          "start": "2026-12-25T11:28:59-06:00",
+          "stop": "2026-12-25T11:51:26-06:00",
+          "episode_title": "Office Olympics",
+          "description": "While Michael and Dwight are out of the office for the day trying to close a deal on a new condo for Michael, Jim and Pam arrange for the staff to participate in an \"Office Olympics,\" where the workers play strange, invented games (among them, Dunderball, Hate Ball...and Pam Pong) that they usually play while the boss is out. At the end of the day, the festivities cheer up everyone - even the oblivious Michael."
         },
         {
-          "title": "The X-Files",
-          "start": "2026-12-25T10:37:56-06:00",
-          "stop": "2026-12-25T11:23:33-06:00",
-          "episode_title": "El Mundo Gira",
-          "description": "After a strange yellow rain kills a migrant girl, her family believes that a mythical creature el chupacabra was the cause and that it has manifested itself inside her fiancé's brother, who has since disappeared."
+          "title": "The Office (US)",
+          "start": "2026-12-25T11:51:26-06:00",
+          "stop": "2026-12-25T12:13:52-06:00",
+          "episode_title": "The Fire",
+          "description": "The Office is forced into the parking lot for the day when a fire starts in the kitchen. To ease everyone's boredom, Jim suggests a game of \"Desert Island\" and \"Who Would You Do?\", where certain staff members reveal a little too much information about themselves. Throughout the day, Michael talks business with Ryan, leaving Dwight feeling left out."
         },
         {
-          "title": "MXC",
-          "start": "2026-12-25T11:23:33-06:00",
-          "stop": "2026-12-25T11:44:29-06:00",
-          "episode_title": "Lumber Industry vs. Broadcast News",
-          "description": "News anchors challenge lumberjacks (and lumberjills) in this edition of MXC. Also, Vic gives being a lumberjack a try and Guy shows his flair for broadcast journalism. Games include: Slippery Slope of Slanted Death; Dash to Death; Wall Bangers; Pole Riders"
+          "title": "Entourage",
+          "start": "2026-12-25T12:13:52-06:00",
+          "stop": "2026-12-25T12:43:23-06:00",
+          "episode_title": "Dramedy",
+          "description": "Eric and Phil try to convince Drama that he has talent on the sitcom front; Ari resists Barbara's urgings to have Lizzie promoted; Turtle is intrigued by a business proposal from Alex; Scott Lavin continues to ingratiate himself with Vince."
         },
         {
-          "title": "MXC",
-          "start": "2026-12-25T11:44:29-06:00",
-          "stop": "2026-12-25T12:05:23-06:00",
-          "episode_title": "Postal Service vs. Motor Sports",
-          "description": "Ladies and Gentlemen, start your postal meters! This edition of MXC pits members of the Motor Sports community against disgruntled Postal Industry workers. Also, we will see the historic first MXC Impact Replay en español. Games include: Dead Letter Zone; Foul Balls; Irritable Bowl Syndrome; Log Drop"
+          "title": "Entourage",
+          "start": "2026-12-25T12:43:23-06:00",
+          "stop": "2026-12-25T13:13:42-06:00",
+          "episode_title": "Tequila Sunrise",
+          "description": "Turtle has a hard time trusting Alex; Drama gets off on the wrong foot with potential co-star John Stamos; Ari learns that Lizzie may be siphoning off some of his clients; Eric and Scott settle their differences."
         },
         {
-          "title": "Andromeda",
-          "start": "2026-12-25T12:05:23-06:00",
-          "stop": "2026-12-25T12:49:11-06:00",
-          "episode_title": "And Your Heart Will Fly Away",
-          "description": "An unknown armored man appears on the command deck of the Andromeda and proceeds to engage Dylan in combat with a katana. After Dylan comes out on top, Tyr leaves in Harper's new and improved slipfighter without a word. The Andromeda encounters a kilometer-tall version of Dylan that opens fire on the ship, but when the Andromeda retaliates the giant replica vanishes. Dylan investigates who attacked him and whom Tyr left to find."
+          "title": "Coupling",
+          "start": "2026-12-25T13:13:42-06:00",
+          "stop": "2026-12-25T13:43:57-06:00",
+          "episode_title": "Flushed",
+          "description": "Jeff reckons Steve is still in 'The Zone' with Jane: the time after the breakup when there can still be sex, but he wants to date Susan instead. When he has a meal in a restaurant with Jane, Susan walks in."
         },
         {
-          "title": "Andromeda",
-          "start": "2026-12-25T12:49:11-06:00",
-          "stop": "2026-12-25T13:33:00-06:00",
-          "episode_title": "The Unconquerable Man",
-          "description": "Gaheris Rhade sets out to reshape the universe according to his will and restore order amid the chaos"
-        },
-        {
-          "title": "The Rockford Files",
-          "start": "2026-12-25T13:33:00-06:00",
-          "stop": "2026-12-25T14:24:05-06:00",
-          "episode_title": "Profit and Loss (1)",
-          "description": "Jim investigates a large corporation when one of its executives is kidnapped and the wife of another executive claims the company murdered her husband."
+          "title": "Coupling",
+          "start": "2026-12-25T13:43:57-06:00",
+          "stop": "2026-12-25T14:13:54-06:00",
+          "episode_title": "Size Matters",
+          "description": "Susan invites Steve for a date at home, and offers to cook. Jeff warns him about 'The Sock Gap', and Patrick alerts him to her collection of remote controls. Somehow everyone's conversation seems to revolve around Patrick's size, and Jeff is asked by several people to accompany him to the toilet to check."
         }
       ],
       "logo": "logos/2.png"
@@ -204,95 +197,95 @@
       "name": "Sitcoms",
       "programmes": [
         {
+          "title": "Spin City",
+          "start": "2026-12-25T07:51:12-06:00",
+          "stop": "2026-12-25T08:14:11-06:00",
+          "episode_title": "Internal Affairs",
+          "description": "Mike and Nikki struggle with taking their relationship to the next level, i.e. sex. Stacy runs a phony psychic hotline on Paul. And the rest of the staff participates in a stakeout to demonstrate the city's new police technology."
+        },
+        {
+          "title": "MacGyver",
+          "start": "2026-12-25T08:14:11-06:00",
+          "stop": "2026-12-25T09:02:56-06:00",
+          "episode_title": "Collision Course",
+          "description": "When a friend of Mac's is injured in a crash, Mac agrees to test the new racing engine designed by the Phoenix Foundation. However a business rival has other plans for him, and he has someone from the inside to help him."
+        },
+        {
+          "title": "MacGyver",
+          "start": "2026-12-25T09:02:56-06:00",
+          "stop": "2026-12-25T09:52:05-06:00",
+          "episode_title": "The Survivors",
+          "description": "MacGyver leads a group of Phoenix employees through an obstacle course in the wilderness. When some uninvited guests show up things take a turn for the bad. Trapped in the middle of nowhere, MacGyver decides to take matters into his own hands."
+        },
+        {
+          "title": "Spin City",
+          "start": "2026-12-25T09:52:05-06:00",
+          "stop": "2026-12-25T10:14:38-06:00",
+          "episode_title": "Eyes Wide Open",
+          "description": "When Carter is unexpectedly called to a late-night meeting, Charlie's left in charge of entertaining Spencer, a 16-year-old boy whom Carter sponsors through the \"\"Big Brother\"\" program. Having already had a date planned, Charlie has no choice but to bring Spencer along for the ride. Meanwhile, the Mayor is racked with guilt which is causing him insomnia."
+        },
+        {
+          "title": "Spin City",
+          "start": "2026-12-25T10:14:38-06:00",
+          "stop": "2026-12-25T10:35:34-06:00",
+          "episode_title": "Age Against the Machine",
+          "description": "Charlie is exhausted from keeping up with his much-younger girlfriend Tracy. Gay art dealer Martin Davis invites Randall, Carter, and Stuart to a fund raiser, where Martin and Carter might hit it off."
+        },
+        {
+          "title": "Home Improvement",
+          "start": "2026-12-25T10:35:34-06:00",
+          "stop": "2026-12-25T10:58:39-06:00",
+          "episode_title": "Adios",
+          "description": "Randy and his girlfriend Lauren are selected to go to Costa Rica for a school program to study the rain forests. Jill is upset and does not want him to go. Tim tries to fix things by telling Randy he cannot go. Jill is more upset with this."
+        },
+        {
+          "title": "Home Improvement",
+          "start": "2026-12-25T10:58:39-06:00",
+          "stop": "2026-12-25T11:22:00-06:00",
+          "episode_title": "All in the Family",
+          "description": "Jill's sister Carrie stays with the Taylor's while in town for business. Tim's brother Jeff is over for dinner. Carrie and Jeff start seeing each other, and Jill does not think Jeff is good enough for her sister."
+        },
+        {
           "title": "Cheers",
-          "start": "2026-12-25T07:23:34-06:00",
-          "stop": "2026-12-25T07:48:39-06:00",
+          "start": "2026-12-25T11:22:00-06:00",
+          "stop": "2026-12-25T11:47:05-06:00",
           "episode_title": "Sumner's Return",
           "description": "Diane's intellectual former fiance returns to reclaim her and puts Sam into an anxiety attack when he tries to measure up by reading Tolstoy."
         },
         {
           "title": "Cheers",
-          "start": "2026-12-25T07:48:39-06:00",
-          "stop": "2026-12-25T08:13:41-06:00",
+          "start": "2026-12-25T11:47:05-06:00",
+          "stop": "2026-12-25T12:12:07-06:00",
           "episode_title": "Affairs of the Heart",
           "description": "Carla rejects a man interested in her romantically, convinced that he must have some \"fatal flaw\" to find her attractive."
         },
         {
           "title": "Spin City",
-          "start": "2026-12-25T08:13:41-06:00",
-          "stop": "2026-12-25T08:36:01-06:00",
+          "start": "2026-12-25T12:12:07-06:00",
+          "stop": "2026-12-25T12:34:27-06:00",
           "episode_title": "Mike's Best Friend's Boyfriend",
           "description": "While a reporter visits City Hall to do a story on Paul, the mayor thinks she's really there for him. Mike thinks Carter's boyfriend is hitting on him. The staff looks for good samaritans for a dinner. Stuart tries to convince James that he's getting fat."
         },
         {
           "title": "Spin City",
-          "start": "2026-12-25T08:36:01-06:00",
-          "stop": "2026-12-25T08:58:20-06:00",
+          "start": "2026-12-25T12:34:27-06:00",
+          "stop": "2026-12-25T12:56:46-06:00",
           "episode_title": "The Pig Whisperer",
           "description": "Mike has a meeting with a tomato stand owner who refuses to move his stand so that the city can build a new performing arts center. He ultimately enlists James to compete against the man in a \"\"pig-off\"\" to decide whether the stand will stay or move. The mayor befriends a rapper who sampled one of his speeches in a song. Paul and Deirdre have memories of having sex at a concert 20 years before, driving Stuart jealous."
         },
         {
           "title": "MacGyver",
-          "start": "2026-12-25T08:58:20-06:00",
-          "stop": "2026-12-25T09:47:17-06:00",
+          "start": "2026-12-25T12:56:46-06:00",
+          "stop": "2026-12-25T13:45:42-06:00",
           "episode_title": "Jenny's Chance",
           "description": "MacGyver, Dalton, and Thornton go undercover to expose a murderous money launderer."
         },
         {
           "title": "MacGyver",
-          "start": "2026-12-25T09:47:17-06:00",
-          "stop": "2026-12-25T10:36:09-06:00",
+          "start": "2026-12-25T13:45:42-06:00",
+          "stop": "2026-12-25T14:34:35-06:00",
           "episode_title": "Deep Cover",
           "description": "Pete and Mac try to help when a Phoenix Foundation engineer is seduced and betrayed by a spy seeking her prototype for a new stealth technology for submarines."
-        },
-        {
-          "title": "The King of Queens",
-          "start": "2026-12-25T10:36:09-06:00",
-          "stop": "2026-12-25T10:58:48-06:00",
-          "episode_title": "Connect Four",
-          "description": "Carrie wins four company seats to Knicks games, but insists on taking a couple over Doug's friends. Meanwhile, Arthur digs himself a hole by pretending he can \"fix\" parking tickets."
-        },
-        {
-          "title": "The King of Queens",
-          "start": "2026-12-25T10:58:48-06:00",
-          "stop": "2026-12-25T11:21:51-06:00",
-          "episode_title": "Loaner Car",
-          "description": "Doug loans Carrie to Deacon to help prepare Thanksgiving dinner. When Deacon ditches her for Holly's services, his web of lies soon gets out of control. Trying to cover it up, Doug continues to dig a hole for himself."
-        },
-        {
-          "title": "Coach",
-          "start": "2026-12-25T11:21:51-06:00",
-          "stop": "2026-12-25T11:44:50-06:00",
-          "episode_title": "Retrospective (2)",
-          "description": "In this second of the two-part interview with Mary Hart, the show explores Hayden's relationships with the other significant people in his life (i.e. Luther, Dauber, Howard, and his daughter). This two-part series is essentially a greatest moments episode from the first six seasons."
-        },
-        {
-          "title": "Coach",
-          "start": "2026-12-25T11:44:50-06:00",
-          "stop": "2026-12-25T12:07:46-06:00",
-          "episode_title": "Pros & Cons",
-          "description": "Hayden is offered a position at an unnamed pro team. He goes to New York to interview for the job. After first finding out about the offer, he doesn't tell Dauber or Luther. Finally he does and everyone becomes excited about a future in the NFL. Unfortunately Hayden is not offered the job. The show ends with Christine and Hayden discussing their unrelenting ambition that leaves them restless in Minnesota."
-        },
-        {
-          "title": "Moonlighting",
-          "start": "2026-12-25T12:07:46-06:00",
-          "stop": "2026-12-25T12:53:03-06:00",
-          "episode_title": "Funeral for a Door Nail",
-          "description": "A man's wife is killed in a car accident, which leaves him so upset he wants to die. He arranges to have himself killed by a hit man. From the distance he sees his wife in the street and so he then hires Maddie and Addison to stop the hit."
-        },
-        {
-          "title": "Moonlighting",
-          "start": "2026-12-25T12:53:03-06:00",
-          "stop": "2026-12-25T13:40:46-06:00",
-          "episode_title": "Camille",
-          "description": "When a con woman escapes from the custody of a crooked detective she accidentally stops an assassin killing an American senator. Addison has the bright idea of employing Camille to raise the profile of the company."
-        },
-        {
-          "title": "Entourage",
-          "start": "2026-12-25T13:40:46-06:00",
-          "stop": "2026-12-25T14:08:08-06:00",
-          "episode_title": "Fantasy Island",
-          "description": "As the dismal reviews for Medellin continue to roll in, Vince hides out in a Mexican paradise with Turtle. Meanwhile, producer Carl Ertz wants a meeting with Vince about a role in a guaranteed hit, and Eric and Ari go all out to persuade him to come back to LA. Drama turns prima donna during a Five Towns photo shoot, and begins a \"virtual\" romance with Jacqueline, his Cannes girlfriend."
         }
       ],
       "logo": "logos/5.png"
@@ -302,13 +295,6 @@
       "number": 11,
       "name": "Kidz!",
       "programmes": [
-        {
-          "title": "Pokémon",
-          "start": "2026-12-25T07:36:25-06:00",
-          "stop": "2026-12-25T07:58:34-06:00",
-          "episode_title": "A Faux Oak Finish!",
-          "description": "On the first day of the Twinleaf Festival, keynote speaker Professor Oak runs into some trouble when someone else tries to take his place!"
-        },
         {
           "title": "Looney Tunes",
           "start": "2026-12-25T07:58:34-06:00",
@@ -505,6 +491,13 @@
           "stop": "2026-12-25T13:57:54-06:00",
           "episode_title": "Mystery Dungeon",
           "description": "Ice King, NEPTR, Tree Trunks, Shelby, and Lemongrab are trapped inside a mysterious dungeon and must work together to free themselves."
+        },
+        {
+          "title": "Voltron: Legendary Defender",
+          "start": "2026-12-25T13:57:54-06:00",
+          "stop": "2026-12-25T14:22:28-06:00",
+          "episode_title": "White Lion",
+          "description": "The team searches for a portal to a mysterious, fabled Altean land called Oriande. Shiro starts to feel like there’s something wrong with him."
         }
       ],
       "logo": "logos/12.png"
@@ -559,58 +552,45 @@
       "name": "Westerns",
       "programmes": [
         {
-          "title": "Sagebrush Trail",
-          "start": "2026-12-25T07:12:56-06:00",
-          "stop": "2026-12-25T08:07:49-06:00",
-          "description": "A man framed for murder escapes prison and goes west, where he joins a gang with the real killer involved."
-        },
-        {
-          "title": "Deadwood",
-          "start": "2026-12-25T08:07:49-06:00",
-          "stop": "2026-12-25T09:01:30-06:00",
-          "episode_title": "Tell Your God to Ready for Blood",
-          "description": "Elections are just days away, and Bullock lets his temper get away from him. Alma's pregnancy is not progressing as expected, and Swearengen baits Hearst."
-        },
-        {
-          "title": "Deadwood",
-          "start": "2026-12-25T09:01:30-06:00",
-          "stop": "2026-12-25T09:54:53-06:00",
-          "episode_title": "I Am Not the Man You Take Me For",
-          "description": "A cryptic note delivered by Captain Turner tips off Swearengen to another bloody incident at the Gem; later, Hearst makes his intentions known in a more straightforward message. While Jane finds a captive audience for her oratory skills, the candidates for Mayor and Sheriff aren't as fortunate. Alma's health raises the issue of Sofia's stewardship. Newly reformed Andy pays an unexpected visit to Tolliver, with a different agenda and outcome."
+          "title": "Justified",
+          "start": "2026-12-25T07:55:50-06:00",
+          "stop": "2026-12-25T08:39:06-06:00",
+          "episode_title": "Blowback",
+          "description": "Raylan tries to defuse a hostage situation in the Marshals' office without any casualties, and later discovers that his relationship with Ava could have repercussions on Boyd Crowder's prison sentence."
         },
         {
           "title": "Yellowstone (2018)",
-          "start": "2026-12-25T09:54:53-06:00",
-          "stop": "2026-12-25T10:42:54-06:00",
-          "episode_title": "New Beginnings",
-          "description": "Kayce and Rip come to blows. Beth starts buying up land to protect the ranch. Monica begins a new chapter at the university."
+          "start": "2026-12-25T08:39:06-06:00",
+          "stop": "2026-12-25T09:27:21-06:00",
+          "episode_title": "Sins of the Father",
+          "description": "The feud with the Becks comes to a head as the Duttons scramble to save one of their own."
         },
         {
           "title": "Yellowstone (2018)",
-          "start": "2026-12-25T10:42:54-06:00",
-          "stop": "2026-12-25T11:31:04-06:00",
-          "episode_title": "The Reek of Desperation",
-          "description": "Rainwater teams up with Jenkins for a big business deal, but powerful new enemies look to block their plans. John and Beth groom a new political candidate."
+          "start": "2026-12-25T09:27:21-06:00",
+          "stop": "2026-12-25T10:08:21-06:00",
+          "episode_title": "You're the Indian Now",
+          "description": "When John Dutton must surrender his livestock office, he reshuffles power among his family before resort developers cross the ranch's borders, while Tate's nightmares threaten the fragile peace of the cattle camp."
         },
         {
-          "title": "The Dawn Rider",
-          "start": "2026-12-25T11:31:04-06:00",
-          "stop": "2026-12-25T12:25:36-06:00",
-          "description": "Just as John travels to visit his father, he witnesses his death and suffers a gun wound - a beautiful woman is kind enough to help him bring the killers to justice, but jealousy from another man may cause problems."
+          "title": "The Alamo",
+          "start": "2026-12-25T10:08:21-06:00",
+          "stop": "2026-12-25T12:51:07-06:00",
+          "description": "In 1836, a small band of soldiers sacrifice their lives in hopeless combat against a massive army in order to prevent a tyrant from smashing the new Republic of Texas."
         },
         {
-          "title": "Justified",
-          "start": "2026-12-25T12:25:36-06:00",
-          "stop": "2026-12-25T13:08:14-06:00",
-          "episode_title": "Get Drew",
-          "description": "With his identity exposed, Drew Thompson goes on the run from Raylan's law enforcement dragnet and Boyd's plan to turn him over to the Detroit mob."
+          "title": "Maverick",
+          "start": "2026-12-25T12:51:07-06:00",
+          "stop": "2026-12-25T13:42:11-06:00",
+          "episode_title": "The Golden Fleecing",
+          "description": "Bart has to try to bluff wealthy Loftus Jaggers--and Jaggers' beautiful daughter when Bart gives up the poker table and tries his hand at being a stockbroker when he agrees to help a local farmer start a gold-mining company"
         },
         {
-          "title": "Justified",
-          "start": "2026-12-25T13:08:14-06:00",
-          "stop": "2026-12-25T13:51:30-06:00",
-          "episode_title": "Decoy",
-          "description": "After capturing Drew Thompson, Raylan must find a way to get him past Boyd and the Detroit mob henchmen who've been sent to stop him."
+          "title": "Maverick",
+          "start": "2026-12-25T13:42:11-06:00",
+          "stop": "2026-12-25T14:33:04-06:00",
+          "episode_title": "Three Queens Full",
+          "description": "Bart must either face two years in jail or chaperone three brides to their intendeds â€” the sons of wealthy Joe Wheelwright (Jim Backus)."
         }
       ],
       "logo": "logos/25.png"
@@ -865,6 +845,13 @@
           "stop": "2026-12-25T14:00:01-06:00",
           "episode_title": "A Trip to the City",
           "description": "In order to fix his malfunctioning Dragon Radar, Goku heads to West City, where Bulma lives. Kinto'un is also revived, and the trip goes well. However, Goku doesn’t know Bulma’s address! While having trouble with hoodlums, Goku goes around asking for Bulma, but there’s no way for him to find her in such a big city. Goku is taken to Bulma’s house by a policeman. It turns out that Bulma is the sole daughter of Capsule Corporation, a large company famous even in this metropolis!!"
+        },
+        {
+          "title": "Dragon Ball",
+          "start": "2026-12-25T14:00:01-06:00",
+          "stop": "2026-12-25T14:20:55-06:00",
+          "episode_title": "Master Thief, Hasky",
+          "description": "Goku finally reunites with Bulma. However, Bulma and Yamcha are right in the middle of an argument! Riding on Kinto'un with Bulma, who has become small using the micro-band, Goku reunites with Yamcha and the others. But Yamcha, unaware of the shrunken Bulma, talks bad about her right to her face!! Goku and the others set off for the floating amusement park, with Bulma in a completely bad mood. Husky is there, an entrepreneur hired by the Red Ribbon Army, and is aiming for Goku’s Dragon Balls."
         }
       ],
       "logo": "logos/32.png"
@@ -912,13 +899,6 @@
       "number": 45,
       "name": "Mobile Suit Network",
       "programmes": [
-        {
-          "title": "Gundam Build Divers",
-          "start": "2026-12-25T07:27:03-06:00",
-          "stop": "2026-12-25T07:52:39-06:00",
-          "episode_title": "Return of the Ogre",
-          "description": "The Build Divers decide to participate in a Battle-Random mission in which the matchups are randomly determined. Their opponent turns out to be a force called Hyakki, which includes Do-ji, against whom Riku won his first victory, and Ogre, who gave him his first taste of defeat. Riku's heart pounds with anticipation at the idea of assessing his growth by taking on Ogre, using the strength he's accumulated through his previous experiences. Meanwhile, Do-ji's own heart burns with desire for revenge."
-        },
         {
           "title": "Gundam Build Divers",
           "start": "2026-12-25T07:52:39-06:00",
@@ -1070,13 +1050,6 @@
       "name": "Universal Century",
       "programmes": [
         {
-          "title": "Mobile Suit Gundam Unicorn RE:0096",
-          "start": "2026-12-25T07:35:36-06:00",
-          "stop": "2026-12-25T08:00:09-06:00",
-          "episode_title": "Return",
-          "description": "As the Gryps 2 colony laser fires toward Magallanica, Banagher and Riddhe use their full potential in an attempt to stop its destructive force. Their combined psycho field successfully blocks the colony laser, but at the cost of Banagher being absorbed into the Unicorn Gundam. Audrey then reveals herself to the Earth sphere as Mineva Lao Zabi as she broadcasts her speech about Laplace's Box."
-        },
-        {
           "title": "Mobile Suit Gundam: Twilight AXIS Remain of the Red",
           "start": "2026-12-25T08:00:09-06:00",
           "stop": "2026-12-25T08:27:37-06:00",
@@ -1180,6 +1153,13 @@
           "stop": "2026-12-25T13:48:08-06:00",
           "episode_title": "Silent Run",
           "description": "Kira discovers a malfunctioning lifeboat and brings it aboard the Archangel. Everyone is surprised to find Flay Allster as one of the rescued civilians. The Archangel decides to head for the Eurasian Federation military satellite Artemis to seek help. Rau Le Creuset follows and plans an attack on the Archangel. Kira decides to continue piloting the Strike and his friends volunteer to become members of the Archangel crew as his support."
+        },
+        {
+          "title": "Mobile Suit Gundam SEED",
+          "start": "2026-12-25T13:48:08-06:00",
+          "stop": "2026-12-25T14:12:54-06:00",
+          "episode_title": "Phase Shift Down",
+          "description": "Mu La Flaga and Kira launch a counteroffensive against the ZAFT ship Vesalius. The Strike's Phase Shift Armor runs out of power in the middle of the battle and Athrun uses this moment to grab the Strike so he can take Kira with him, but Kira frees himself with Mu's help."
         }
       ],
       "logo": "logos/48.png"
@@ -1273,13 +1253,6 @@
       "number": 64,
       "name": "Sci-Fi",
       "programmes": [
-        {
-          "title": "Star Trek: Enterprise",
-          "start": "2026-12-25T07:03:31-06:00",
-          "stop": "2026-12-25T07:46:31-06:00",
-          "episode_title": "Detained",
-          "description": "While exploring a planet, Archer and Mayweather enter a “military zone” and are detained in an internment prison by an alien race called Tandarans, who are at war with the Suliban. While the Enterprise crew's previous encounters with the Suliban have been disastrous, Archer and Mayweather find themselves sharing a cell with some Suliban detainees who they believe may be wrongly imprisoned."
-        },
         {
           "title": "The Twilight Zone",
           "start": "2026-12-25T07:46:31-06:00",
@@ -1405,6 +1378,13 @@
           "stop": "2026-12-25T13:57:30-06:00",
           "episode_title": "A Matter of Time",
           "description": "SG-10 are on a planet when one of the binary stars becomes a black hole. They try to escape by dialing Earth, but fail to get back. The SGC sends a probe and sees the black hole, but then they find they cannot disengage the wormhole and the gravitational effects are starting to affect Earth."
+        },
+        {
+          "title": "Stargate Infinity",
+          "start": "2026-12-25T13:57:30-06:00",
+          "stop": "2026-12-25T14:19:42-06:00",
+          "episode_title": "The Mother of Invention",
+          "description": "Major Bonner's team arrives at a world destroyed by its inhabitants. Kreeda, the inventor, attempts to save what's left of her civilisation—even if it means stealing and lying. Ec'co acquires a sympathy for her, but the next day the team finds their power sources stolen. Kreeda is the obvious suspect. She wishes to make up for her previous actions and warns the team about Tlak'kahn warriors nearby—but will they listen?"
         }
       ],
       "logo": "logos/65.png"
@@ -1414,13 +1394,6 @@
       "number": 66,
       "name": "Starfleet",
       "programmes": [
-        {
-          "title": "Star Trek: Deep Space Nine",
-          "start": "2026-12-25T07:11:21-06:00",
-          "stop": "2026-12-25T07:57:42-06:00",
-          "episode_title": "The Ship",
-          "description": "Stardate: 50049.3. The crew find a crashed Jem’Hadar ship and work to repair it and capture it for the Federation, but are confronted by a Dominion force determined to recover the ship’s cargo."
-        },
         {
           "title": "Star Trek",
           "start": "2026-12-25T07:57:42-06:00",
@@ -1486,79 +1459,93 @@
       "name": "Comedy",
       "programmes": [
         {
-          "title": "Star Wars: Episode I - The Phantom Menace",
-          "start": "2026-12-25T05:54:26-06:00",
-          "stop": "2026-12-25T08:11:31-06:00",
-          "description": "Two Jedi escape a hostile blockade to find allies and come across a young boy who may bring balance to the Force, but the long-dormant Sith resurface to claim their former glory."
+          "title": "MXC",
+          "start": "2026-12-25T08:00:54-06:00",
+          "stop": "2026-12-25T08:22:25-06:00",
+          "episode_title": "Hot Chicks of Primetime vs. Hot Celebrity Moms",
+          "description": "It's beautiful babes and baby buggies, as the ladies of primetime TV take on hot celebrity moms. It's the classic battle of collagen lips vs. spreading hips. Games - Pinheads, Sinkers & Floaters, Irritable Bowl Syndrome & Brass Balls."
         },
         {
-          "title": "Coach",
-          "start": "2026-12-25T08:11:31-06:00",
-          "stop": "2026-12-25T08:36:27-06:00",
-          "episode_title": "If a Coach Falls in the Woods (2)",
-          "description": "Hayden runs away to protest Kelly's wedding to Stuart."
+          "title": "Californication",
+          "start": "2026-12-25T08:22:25-06:00",
+          "stop": "2026-12-25T08:51:50-06:00",
+          "episode_title": "Home Sweet Home",
+          "description": "Hank takes advantage of the misperception that he tried to commit suicide and moves back home with Karen and Becca, but his daughter knows the truth; Charlie sets out to reach a sexual benchmark while a wealthy producer pursues Marcy."
         },
         {
-          "title": "Coach",
-          "start": "2026-12-25T08:36:27-06:00",
-          "stop": "2026-12-25T09:00:55-06:00",
-          "episode_title": "If Keith Jackson Calls, I'll Be at My Therapist's",
-          "description": "Game pressure gives Hayden a facial tic before a national telecast."
-        },
-        {
-          "title": "Cheers",
-          "start": "2026-12-25T09:00:55-06:00",
-          "stop": "2026-12-25T09:26:39-06:00",
-          "episode_title": "The Big Kiss-Off",
-          "description": "Sam and Woody wager over who can be the first to plant a three-second kiss on Rebecca."
-        },
-        {
-          "title": "Cheers",
-          "start": "2026-12-25T09:26:39-06:00",
-          "stop": "2026-12-25T09:51:42-06:00",
-          "episode_title": "Backseat Becky, Up Front",
-          "description": "A desperate Rebecca goes to extraordinary lengths for a moment alone with Evan Drake as he prepares to move to Japan."
+          "title": "Californication",
+          "start": "2026-12-25T08:51:50-06:00",
+          "stop": "2026-12-25T09:21:02-06:00",
+          "episode_title": "Monkey Business",
+          "description": "Hank Moody is notified by his attorney Abby that he will be going to trial for statutory rape. But not before Hank hands the completed F&P script to Charlie, who promptly drags him to a meeting with the Director, producer Stu Beggs and eccentric financier Zig Samitaur, setting off a chain of events that leads to Hank and Charlie having to explain why there’s a dead billionaire in the bathroom."
         },
         {
           "title": "The Three Stooges",
-          "start": "2026-12-25T09:51:42-06:00",
-          "stop": "2026-12-25T10:10:40-06:00",
-          "episode_title": "Men in Black",
-          "description": "The Stooges become doctors at a large hospital where they disrupt patients and staff alike."
+          "start": "2026-12-25T09:21:02-06:00",
+          "stop": "2026-12-25T09:38:28-06:00",
+          "episode_title": "Three Little Beers",
+          "description": "The stooges are inept deliverymen at a brewery. When they learn about a company golf tournament, they sneak onto a golf course to get some practice. They quickly proceed to bother the other golfers and destroy the course. Forced to escape in their beer truck, more havoc ensues when the load of beer barrels are spilled out down a steep hill."
         },
         {
           "title": "The Three Stooges",
-          "start": "2026-12-25T10:10:40-06:00",
-          "stop": "2026-12-25T10:30:02-06:00",
-          "episode_title": "Three Little Pigskins",
-          "description": "The Stooges are mistaken by a gangster for the \"Three Horsemen of Boulder Dam\", famous football players."
+          "start": "2026-12-25T09:38:28-06:00",
+          "stop": "2026-12-25T09:57:07-06:00",
+          "episode_title": "Ants in the Pantry",
+          "description": "The Stooges are pest exterminators who drum up business by planting vermin in a ritzy mansion where a party is going on. They are hired, but must pose as guests to work unobserved. They ruin a piano and generally make a mess of the party, but the hostess passes them off as vaudeville comedians and they are invited to join the guests on a fox hunt."
+        },
+        {
+          "title": "Spin City",
+          "start": "2026-12-25T09:57:07-06:00",
+          "stop": "2026-12-25T10:20:06-06:00",
+          "episode_title": "Not in the Line of Fire",
+          "description": "When the mayor starts to worry about becoming the object of a violent attack, a videotape showing Mike apparently leaving him in the line of \"gunfire\" damages their relationship. Meanwhile, Nikki sees Mike in an entirely different light after her viewing of the same video reveals he was trying to protect her. And, Arthur wants to propose to Nikki, but puts his relationship with her at risk by confiding in Stuart."
+        },
+        {
+          "title": "Spin City",
+          "start": "2026-12-25T10:20:06-06:00",
+          "stop": "2026-12-25T10:43:04-06:00",
+          "episode_title": "Internal Affairs",
+          "description": "Mike and Nikki struggle with taking their relationship to the next level, i.e. sex. Stacy runs a phony psychic hotline on Paul. And the rest of the staff participates in a stakeout to demonstrate the city's new police technology."
+        },
+        {
+          "title": "Home Improvement",
+          "start": "2026-12-25T10:43:04-06:00",
+          "stop": "2026-12-25T11:06:55-06:00",
+          "episode_title": "Death Begins at Forty",
+          "description": "Harry from the hardware store has a mild heart attack as Tim turns 40. Tim is worried and goes off the deep end about getting healthy. The boys give him a Tool Man figure made out of tools, and Jill gets him a ride on a jet (more power!)."
+        },
+        {
+          "title": "Home Improvement",
+          "start": "2026-12-25T11:06:55-06:00",
+          "stop": "2026-12-25T11:30:51-06:00",
+          "episode_title": "The Eyes Don't Have It",
+          "description": "When Tim and Jill find out Mark is having trouble at school, they think it is because they neglect him, but the real reason is that he needs glasses."
+        },
+        {
+          "title": "Cheers",
+          "start": "2026-12-25T11:30:51-06:00",
+          "stop": "2026-12-25T11:55:11-06:00",
+          "episode_title": "Episode 28"
         },
         {
           "title": "The King of Queens",
-          "start": "2026-12-25T10:30:02-06:00",
-          "stop": "2026-12-25T10:53:24-06:00",
-          "episode_title": "Where's Poppa?",
-          "description": "Arthur is always getting in the way of Doug and Carrie's fun so they decide to try to pawn him off on somebody for a weekend. After they can't get anyone else to do it, Doug calls his cousin Danny who he hates and gets Arthur to work at his pizza place and stay with Danny for a weekend, but then Danny wants to hang out with Doug more."
+          "start": "2026-12-25T11:55:11-06:00",
+          "stop": "2026-12-25T12:17:59-06:00",
+          "episode_title": "Like Hell",
+          "description": "When Doug doesn't get invited to his new co-worker Jared's barbecue party, he tries to understand why Jared doesn't like him. Then later, Doug arranges that he and Jared go and deliver packages together on a long route. Carrie than begins to notice that none of her co-workers like her so to get the buzz going, she gives one of her co-workers an awesome make over."
         },
         {
           "title": "The King of Queens",
-          "start": "2026-12-25T10:53:24-06:00",
-          "stop": "2026-12-25T11:16:42-06:00",
-          "episode_title": "Art House",
-          "description": "Doug is ecstatic when Arthur moves out of the basement and gets his own apartment following an argument between the two men. But Carrie is saddened by her father's move and wants Doug to ask him to return."
+          "start": "2026-12-25T12:17:59-06:00",
+          "stop": "2026-12-25T12:38:22-06:00",
+          "episode_title": "Sandwiched Out",
+          "description": "Deacon gets a sandwich named after him at Cooper's, infuriating Doug. Holly (Nicole Sullivan) announces she is moving away with her boyfriend, but Carrie is not fond of the idea and Arthur cannot seem to say good-bye."
         },
         {
-          "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb",
-          "start": "2026-12-25T11:16:42-06:00",
-          "stop": "2026-12-25T12:52:21-06:00",
-          "description": "After a rogue U.S. general orders an unauthorized nuclear attack on the Soviet Union, leaders in the War Room race to prevent global catastrophe."
-        },
-        {
-          "title": "Mystery Science Theater 3000",
-          "start": "2026-12-25T12:52:21-06:00",
-          "stop": "2026-12-25T14:30:51-06:00",
-          "episode_title": "Godzilla vs. Megalon",
-          "description": "In the theater, the crew watches as the undersea nation of Seatopia sends the gigantic Megalon to destroy the world above while Godzilla and the size-shifting robot Jet Jaguar try to stop him in \"Godzilla vs. Megalon\" (1973). Meanwhile, on the SOL, Joel and the Bots host a stereotypical morning magazine show."
+          "title": "Stripes",
+          "start": "2026-12-25T12:38:22-06:00",
+          "stop": "2026-12-25T14:42:11-06:00",
+          "description": "Hard-luck cabbie John Winger, directionless after being fired from his job and dumped by his girlfriend, enlists in the U.S. Army with his close pal, Russell Ziskey. After his barely satisfactory performance in basic training, the irreverent Winger emerges as the figurehead for a ragtag band of misfits. However, his hijinks threaten to cause an international scandal when he inadvertently commandeers a military assault vehicle behind enemy lines."
         }
       ],
       "logo": "logos/72.png"
@@ -1570,13 +1557,13 @@
       "programmes": [
         {
           "title": "1900s & Before",
-          "start": "2026-12-25T04:00:00-06:00",
-          "stop": "2026-12-25T10:00:00-06:00"
+          "start": "2026-12-25T08:00:00-06:00",
+          "stop": "2026-12-25T14:00:00-06:00"
         },
         {
           "title": "1900s & Before",
-          "start": "2026-12-25T10:00:00-06:00",
-          "stop": "2026-12-25T16:00:00-06:00"
+          "start": "2026-12-25T14:00:00-06:00",
+          "stop": "2026-12-25T20:00:00-06:00"
         }
       ],
       "logo": "logos/100.png"
@@ -1588,8 +1575,8 @@
       "programmes": [
         {
           "title": "20,000 Leagues Under the Sea",
-          "start": "2026-12-25T02:27:03-06:00",
-          "stop": "2026-12-25T17:22:35-06:00",
+          "start": "2026-12-25T07:25:51-06:00",
+          "stop": "2026-12-25T20:41:48-06:00",
           "description": "Captain Nemo has built a fantastic submarine for his mission of revenge. He has traveled over 20,000 leagues in search of Charles Denver - a man who caused the death of Princess Daaker. Seeing what he had done, Denver took the daughter to his yacht and sailed away."
         }
       ],
@@ -1683,12 +1670,6 @@
       "name": "1940s",
       "programmes": [
         {
-          "title": "A Lady Takes a Chance",
-          "start": "2026-12-25T06:30:54-06:00",
-          "stop": "2026-12-25T07:57:33-06:00",
-          "description": "Facing forty, a NYC spinster on a bus tour of the West encounters a handsome rodeo cowboy who helps her forget her unsuitable city suitors."
-        },
-        {
           "title": "Miracle on 34th Street",
           "start": "2026-12-25T07:57:33-06:00",
           "stop": "2026-12-25T09:34:51-06:00",
@@ -1711,6 +1692,12 @@
           "start": "2026-12-25T12:41:43-06:00",
           "stop": "2026-12-25T13:48:15-06:00",
           "description": "An unsuccessful sculptor saves a madman named \"The Creeper\" from drowning. Seeing an opportunity for revenge, he tricks the psycho into murdering his critics."
+        },
+        {
+          "title": "3 Godfathers",
+          "start": "2026-12-25T13:48:15-06:00",
+          "stop": "2026-12-25T15:31:04-06:00",
+          "description": "Three outlaws on the run risk their freedom and their lives to return a newborn to civilization."
         }
       ],
       "logo": "logos/104.png"
@@ -1741,7 +1728,7 @@
         {
           "title": "Ben-Hur",
           "start": "2026-12-25T13:41:44-06:00",
-          "stop": "2026-12-25T17:24:04-06:00",
+          "stop": "2026-12-25T17:24:58-06:00",
           "description": "In ancient Judea, a Jewish aristocrat opposing Roman occupation of his homeland reunites with his childhood friend, now a Roman commander — setting in motion a saga of betrayal, adventure, tragedy, revenge, and faith."
         }
       ],
@@ -1784,12 +1771,6 @@
       "number": 107,
       "name": "1970s",
       "programmes": [
-        {
-          "title": "Saturday Night Fever",
-          "start": "2026-12-25T05:52:05-06:00",
-          "stop": "2026-12-25T07:55:14-06:00",
-          "description": "Anxious about his future after high school, a 19-year-old Italian-American from Brooklyn tries to escape the harsh reality of his bleak family life by dominating the dance floor at the local disco."
-        },
         {
           "title": "The Spy Who Loved Me",
           "start": "2026-12-25T07:55:14-06:00",
@@ -1854,12 +1835,6 @@
       "number": 109,
       "name": "1990s",
       "programmes": [
-        {
-          "title": "Back to the Future Part III",
-          "start": "2026-12-25T05:51:39-06:00",
-          "stop": "2026-12-25T07:50:51-06:00",
-          "description": "Stranded in 1955, Marty McFly learns about the death of Doc Brown in 1885 and must travel back in time to save him. With no fuel readily available for the DeLorean, the two must figure how to escape the Old West before Emmett is murdered."
-        },
         {
           "title": "Jingle All the Way",
           "start": "2026-12-25T07:50:51-06:00",
@@ -1957,12 +1932,6 @@
       "name": "2020s",
       "programmes": [
         {
-          "title": "The Exorcism of Hannah Stevenson",
-          "start": "2026-12-25T06:34:06-06:00",
-          "stop": "2026-12-25T07:48:41-06:00",
-          "description": "A young couple take their first foreign holiday together. Yet, behind the couple's happy smiles lies a hidden desire. They turn to a mysterious local woman for help, but the truth of the situation is more destructive than they feared."
-        },
-        {
           "title": "Project Hail Mary",
           "start": "2026-12-25T07:48:41-06:00",
           "stop": "2026-12-25T10:25:57-06:00",
@@ -1979,6 +1948,12 @@
           "start": "2026-12-25T11:54:55-06:00",
           "stop": "2026-12-25T14:00:28-06:00",
           "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror."
+        },
+        {
+          "title": "The Dig",
+          "start": "2026-12-25T14:00:28-06:00",
+          "stop": "2026-12-25T15:54:06-06:00",
+          "description": "As WWII looms, a wealthy widow hires an amateur archaeologist to excavate the burial mounds on her estate. When they make a historic discovery, the echoes of Britain's past resonate in the face of its uncertain future‎."
         }
       ],
       "logo": "logos/112.png"
@@ -1988,251 +1963,6 @@
       "number": 1000,
       "name": "Promos",
       "programmes": [
-        {
-          "title": "Promo - 1990s",
-          "start": "2026-12-25T07:46:24-06:00",
-          "stop": "2026-12-25T07:46:42-06:00"
-        },
-        {
-          "title": "Promo - Anime TV",
-          "start": "2026-12-25T07:46:42-06:00",
-          "stop": "2026-12-25T07:47:00-06:00"
-        },
-        {
-          "title": "Promo - Gundam RTS 2",
-          "start": "2026-12-25T07:47:00-06:00",
-          "stop": "2026-12-25T07:47:18-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 1",
-          "start": "2026-12-25T07:47:18-06:00",
-          "stop": "2026-12-25T07:47:36-06:00"
-        },
-        {
-          "title": "Promo - Cosmic Era",
-          "start": "2026-12-25T07:47:36-06:00",
-          "stop": "2026-12-25T07:47:54-06:00"
-        },
-        {
-          "title": "Cross Promo - Sci-Fi",
-          "start": "2026-12-25T07:47:54-06:00",
-          "stop": "2026-12-25T07:48:12-06:00"
-        },
-        {
-          "title": "Cross Promo - Holidays",
-          "start": "2026-12-25T07:48:12-06:00",
-          "stop": "2026-12-25T07:48:30-06:00"
-        },
-        {
-          "title": "Cross Promo - Kidz!",
-          "start": "2026-12-25T07:48:30-06:00",
-          "stop": "2026-12-25T07:48:48-06:00"
-        },
-        {
-          "title": "Cross Promo - 1910s",
-          "start": "2026-12-25T07:48:48-06:00",
-          "stop": "2026-12-25T07:49:06-06:00"
-        },
-        {
-          "title": "Promo - 1980s",
-          "start": "2026-12-25T07:49:06-06:00",
-          "stop": "2026-12-25T07:49:24-06:00"
-        },
-        {
-          "title": "Cross Promo - 1990s",
-          "start": "2026-12-25T07:49:24-06:00",
-          "stop": "2026-12-25T07:49:42-06:00"
-        },
-        {
-          "title": "Cross Promo - 1950s",
-          "start": "2026-12-25T07:49:42-06:00",
-          "stop": "2026-12-25T07:50:00-06:00"
-        },
-        {
-          "title": "Cross Promo - Fright Night",
-          "start": "2026-12-25T07:50:00-06:00",
-          "stop": "2026-12-25T07:50:18-06:00"
-        },
-        {
-          "title": "Promo - 1910s",
-          "start": "2026-12-25T07:50:18-06:00",
-          "stop": "2026-12-25T07:50:36-06:00"
-        },
-        {
-          "title": "Cross Promo - Westerns",
-          "start": "2026-12-25T07:50:36-06:00",
-          "stop": "2026-12-25T07:50:54-06:00"
-        },
-        {
-          "title": "Promo - 1930s",
-          "start": "2026-12-25T07:50:54-06:00",
-          "stop": "2026-12-25T07:51:12-06:00"
-        },
-        {
-          "title": "Promo - Gundam Tower Defense 1",
-          "start": "2026-12-25T07:51:12-06:00",
-          "stop": "2026-12-25T07:51:30-06:00"
-        },
-        {
-          "title": "Promo - Universal Century",
-          "start": "2026-12-25T07:51:30-06:00",
-          "stop": "2026-12-25T07:51:49-06:00"
-        },
-        {
-          "title": "Cross Promo - 1920s",
-          "start": "2026-12-25T07:51:49-06:00",
-          "stop": "2026-12-25T07:52:07-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 2",
-          "start": "2026-12-25T07:52:07-06:00",
-          "stop": "2026-12-25T07:52:25-06:00"
-        },
-        {
-          "title": "Promo - War Room",
-          "start": "2026-12-25T07:52:25-06:00",
-          "stop": "2026-12-25T07:52:43-06:00"
-        },
-        {
-          "title": "Cross Promo - War Room",
-          "start": "2026-12-25T07:52:43-06:00",
-          "stop": "2026-12-25T07:53:01-06:00"
-        },
-        {
-          "title": "Cross Promo - 1930s",
-          "start": "2026-12-25T07:53:01-06:00",
-          "stop": "2026-12-25T07:53:19-06:00"
-        },
-        {
-          "title": "Promo - Stargate Command",
-          "start": "2026-12-25T07:53:19-06:00",
-          "stop": "2026-12-25T07:53:37-06:00"
-        },
-        {
-          "title": "Cross Promo - 1900s & Before",
-          "start": "2026-12-25T07:53:37-06:00",
-          "stop": "2026-12-25T07:53:55-06:00"
-        },
-        {
-          "title": "Promo - The Underworld",
-          "start": "2026-12-25T07:53:55-06:00",
-          "stop": "2026-12-25T07:54:13-06:00"
-        },
-        {
-          "title": "Cross Promo - 1960s",
-          "start": "2026-12-25T07:54:13-06:00",
-          "stop": "2026-12-25T07:54:31-06:00"
-        },
-        {
-          "title": "Promo - 1960s",
-          "start": "2026-12-25T07:54:31-06:00",
-          "stop": "2026-12-25T07:54:49-06:00"
-        },
-        {
-          "title": "Cross Promo - Anime Cinema",
-          "start": "2026-12-25T07:54:49-06:00",
-          "stop": "2026-12-25T07:55:07-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 1",
-          "start": "2026-12-25T07:55:07-06:00",
-          "stop": "2026-12-25T07:55:25-06:00"
-        },
-        {
-          "title": "Promo - Anime Movies",
-          "start": "2026-12-25T07:55:25-06:00",
-          "stop": "2026-12-25T07:55:43-06:00"
-        },
-        {
-          "title": "Promo - TV Shows",
-          "start": "2026-12-25T07:55:43-06:00",
-          "stop": "2026-12-25T07:56:01-06:00"
-        },
-        {
-          "title": "Cross Promo - Syndication",
-          "start": "2026-12-25T07:56:01-06:00",
-          "stop": "2026-12-25T07:56:19-06:00"
-        },
-        {
-          "title": "Cross Promo - Stargate Command",
-          "start": "2026-12-25T07:56:19-06:00",
-          "stop": "2026-12-25T07:56:37-06:00"
-        },
-        {
-          "title": "Cross Promo - Comedy",
-          "start": "2026-12-25T07:56:37-06:00",
-          "stop": "2026-12-25T07:56:55-06:00"
-        },
-        {
-          "title": "Cross Promo - Adrenaline",
-          "start": "2026-12-25T07:56:55-06:00",
-          "stop": "2026-12-25T07:57:13-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 1",
-          "start": "2026-12-25T07:57:13-06:00",
-          "stop": "2026-12-25T07:57:31-06:00"
-        },
-        {
-          "title": "Promo - 1950s",
-          "start": "2026-12-25T07:57:31-06:00",
-          "stop": "2026-12-25T07:57:49-06:00"
-        },
-        {
-          "title": "Cross Promo - 1970s",
-          "start": "2026-12-25T07:57:49-06:00",
-          "stop": "2026-12-25T07:58:07-06:00"
-        },
-        {
-          "title": "Cross Promo - 2010s",
-          "start": "2026-12-25T07:58:07-06:00",
-          "stop": "2026-12-25T07:58:25-06:00"
-        },
-        {
-          "title": "Cross Promo - Japanimation",
-          "start": "2026-12-25T07:58:25-06:00",
-          "stop": "2026-12-25T07:58:43-06:00"
-        },
-        {
-          "title": "Promo - Horror",
-          "start": "2026-12-25T07:58:43-06:00",
-          "stop": "2026-12-25T07:59:01-06:00"
-        },
-        {
-          "title": "Promo - Kidz!",
-          "start": "2026-12-25T07:59:01-06:00",
-          "stop": "2026-12-25T07:59:19-06:00"
-        },
-        {
-          "title": "Promo - Gundam Browser Shooter 2",
-          "start": "2026-12-25T07:59:19-06:00",
-          "stop": "2026-12-25T07:59:37-06:00"
-        },
-        {
-          "title": "Promo - 1970s",
-          "start": "2026-12-25T07:59:37-06:00",
-          "stop": "2026-12-25T07:59:55-06:00"
-        },
-        {
-          "title": "Cross Promo - The Movie Channel",
-          "start": "2026-12-25T07:59:55-06:00",
-          "stop": "2026-12-25T08:00:13-06:00"
-        },
-        {
-          "title": "Promo - Comedy",
-          "start": "2026-12-25T08:00:13-06:00",
-          "stop": "2026-12-25T08:00:31-06:00"
-        },
-        {
-          "title": "Cross Promo - Gundam Theater",
-          "start": "2026-12-25T08:00:31-06:00",
-          "stop": "2026-12-25T08:00:49-06:00"
-        },
-        {
-          "title": "Promo - Action",
-          "start": "2026-12-25T08:00:49-06:00",
-          "stop": "2026-12-25T08:01:07-06:00"
-        },
         {
           "title": "Promo - Monster Island",
           "start": "2026-12-25T08:01:07-06:00",
@@ -7982,6 +7712,256 @@
           "title": "Cross Promo - Fright Night",
           "start": "2026-12-25T13:46:10-06:00",
           "stop": "2026-12-25T13:46:28-06:00"
+        },
+        {
+          "title": "Cross Promo - Adrenaline",
+          "start": "2026-12-25T13:46:28-06:00",
+          "stop": "2026-12-25T13:46:46-06:00"
+        },
+        {
+          "title": "Promo - Stargate Command",
+          "start": "2026-12-25T13:46:46-06:00",
+          "stop": "2026-12-25T13:47:04-06:00"
+        },
+        {
+          "title": "Promo - Universal Century",
+          "start": "2026-12-25T13:47:04-06:00",
+          "stop": "2026-12-25T13:47:22-06:00"
+        },
+        {
+          "title": "Promo - The Underworld",
+          "start": "2026-12-25T13:47:22-06:00",
+          "stop": "2026-12-25T13:47:40-06:00"
+        },
+        {
+          "title": "Cross Promo - Westerns",
+          "start": "2026-12-25T13:47:40-06:00",
+          "stop": "2026-12-25T13:47:58-06:00"
+        },
+        {
+          "title": "Cross Promo - Tweenz",
+          "start": "2026-12-25T13:47:58-06:00",
+          "stop": "2026-12-25T13:48:16-06:00"
+        },
+        {
+          "title": "Cross Promo - Adrenaline",
+          "start": "2026-12-25T13:48:16-06:00",
+          "stop": "2026-12-25T13:48:34-06:00"
+        },
+        {
+          "title": "Cross Promo - 1950s",
+          "start": "2026-12-25T13:48:34-06:00",
+          "stop": "2026-12-25T13:48:52-06:00"
+        },
+        {
+          "title": "Promo - Universal Century",
+          "start": "2026-12-25T13:48:52-06:00",
+          "stop": "2026-12-25T13:49:10-06:00"
+        },
+        {
+          "title": "Promo - Gundam TV",
+          "start": "2026-12-25T13:49:10-06:00",
+          "stop": "2026-12-25T13:49:28-06:00"
+        },
+        {
+          "title": "Cross Promo - 1930s",
+          "start": "2026-12-25T13:49:28-06:00",
+          "stop": "2026-12-25T13:49:46-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 1",
+          "start": "2026-12-25T13:49:46-06:00",
+          "stop": "2026-12-25T13:50:05-06:00"
+        },
+        {
+          "title": "Promo - 2000s",
+          "start": "2026-12-25T13:50:05-06:00",
+          "stop": "2026-12-25T13:50:23-06:00"
+        },
+        {
+          "title": "Promo - The Underworld",
+          "start": "2026-12-25T13:50:23-06:00",
+          "stop": "2026-12-25T13:50:41-06:00"
+        },
+        {
+          "title": "Promo - The Movie Channel",
+          "start": "2026-12-25T13:50:41-06:00",
+          "stop": "2026-12-25T13:50:59-06:00"
+        },
+        {
+          "title": "Cross Promo - Sitcoms",
+          "start": "2026-12-25T13:50:59-06:00",
+          "stop": "2026-12-25T13:51:17-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 1",
+          "start": "2026-12-25T13:51:17-06:00",
+          "stop": "2026-12-25T13:51:35-06:00"
+        },
+        {
+          "title": "Cross Promo - Westerns",
+          "start": "2026-12-25T13:51:35-06:00",
+          "stop": "2026-12-25T13:51:53-06:00"
+        },
+        {
+          "title": "Promo - Action",
+          "start": "2026-12-25T13:51:53-06:00",
+          "stop": "2026-12-25T13:52:11-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 2",
+          "start": "2026-12-25T13:52:11-06:00",
+          "stop": "2026-12-25T13:52:29-06:00"
+        },
+        {
+          "title": "Promo - Squeetee.com 2",
+          "start": "2026-12-25T13:52:29-06:00",
+          "stop": "2026-12-25T13:52:47-06:00"
+        },
+        {
+          "title": "Promo - 1960s",
+          "start": "2026-12-25T13:52:47-06:00",
+          "stop": "2026-12-25T13:53:05-06:00"
+        },
+        {
+          "title": "Promo - 1940s",
+          "start": "2026-12-25T13:53:05-06:00",
+          "stop": "2026-12-25T13:53:23-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 2",
+          "start": "2026-12-25T13:53:23-06:00",
+          "stop": "2026-12-25T13:53:41-06:00"
+        },
+        {
+          "title": "Cross Promo - 2000s",
+          "start": "2026-12-25T13:53:41-06:00",
+          "stop": "2026-12-25T13:53:59-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 1",
+          "start": "2026-12-25T13:53:59-06:00",
+          "stop": "2026-12-25T13:54:17-06:00"
+        },
+        {
+          "title": "Promo - Tweenz",
+          "start": "2026-12-25T13:54:17-06:00",
+          "stop": "2026-12-25T13:54:35-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 2",
+          "start": "2026-12-25T13:54:35-06:00",
+          "stop": "2026-12-25T13:54:53-06:00"
+        },
+        {
+          "title": "Cross Promo - 1910s",
+          "start": "2026-12-25T13:54:53-06:00",
+          "stop": "2026-12-25T13:55:11-06:00"
+        },
+        {
+          "title": "Promo - Comedy",
+          "start": "2026-12-25T13:55:11-06:00",
+          "stop": "2026-12-25T13:55:29-06:00"
+        },
+        {
+          "title": "Promo - 2010s",
+          "start": "2026-12-25T13:55:29-06:00",
+          "stop": "2026-12-25T13:55:47-06:00"
+        },
+        {
+          "title": "Promo - 1990s",
+          "start": "2026-12-25T13:55:47-06:00",
+          "stop": "2026-12-25T13:56:05-06:00"
+        },
+        {
+          "title": "Cross Promo - Fright Night",
+          "start": "2026-12-25T13:56:05-06:00",
+          "stop": "2026-12-25T13:56:23-06:00"
+        },
+        {
+          "title": "Cross Promo - Gundam Theater",
+          "start": "2026-12-25T13:56:23-06:00",
+          "stop": "2026-12-25T13:56:41-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 1",
+          "start": "2026-12-25T13:56:41-06:00",
+          "stop": "2026-12-25T13:56:59-06:00"
+        },
+        {
+          "title": "Promo - Anime TV",
+          "start": "2026-12-25T13:56:59-06:00",
+          "stop": "2026-12-25T13:57:17-06:00"
+        },
+        {
+          "title": "Promo - Sitcoms",
+          "start": "2026-12-25T13:57:17-06:00",
+          "stop": "2026-12-25T13:57:35-06:00"
+        },
+        {
+          "title": "Cross Promo - Sci-Fi",
+          "start": "2026-12-25T13:57:35-06:00",
+          "stop": "2026-12-25T13:57:53-06:00"
+        },
+        {
+          "title": "Cross Promo - 1900s & Before",
+          "start": "2026-12-25T13:57:53-06:00",
+          "stop": "2026-12-25T13:58:11-06:00"
+        },
+        {
+          "title": "Promo - Monster Island",
+          "start": "2026-12-25T13:58:11-06:00",
+          "stop": "2026-12-25T13:58:29-06:00"
+        },
+        {
+          "title": "Cross Promo - Kidz!",
+          "start": "2026-12-25T13:58:29-06:00",
+          "stop": "2026-12-25T13:58:47-06:00"
+        },
+        {
+          "title": "Cross Promo - 1960s",
+          "start": "2026-12-25T13:58:47-06:00",
+          "stop": "2026-12-25T13:59:05-06:00"
+        },
+        {
+          "title": "Promo - Gundam Movies",
+          "start": "2026-12-25T13:59:05-06:00",
+          "stop": "2026-12-25T13:59:23-06:00"
+        },
+        {
+          "title": "Cross Promo - Cosmic Era",
+          "start": "2026-12-25T13:59:23-06:00",
+          "stop": "2026-12-25T13:59:41-06:00"
+        },
+        {
+          "title": "Promo - 1930s",
+          "start": "2026-12-25T13:59:41-06:00",
+          "stop": "2026-12-25T13:59:59-06:00"
+        },
+        {
+          "title": "Cross Promo - Japanimation",
+          "start": "2026-12-25T13:59:59-06:00",
+          "stop": "2026-12-25T14:00:17-06:00"
+        },
+        {
+          "title": "Promo - Anime Movies",
+          "start": "2026-12-25T14:00:17-06:00",
+          "stop": "2026-12-25T14:00:35-06:00"
+        },
+        {
+          "title": "Cross Promo - 2010s",
+          "start": "2026-12-25T14:00:35-06:00",
+          "stop": "2026-12-25T14:00:53-06:00"
+        },
+        {
+          "title": "Promo - 1900s & Before",
+          "start": "2026-12-25T14:00:53-06:00",
+          "stop": "2026-12-25T14:01:11-06:00"
+        },
+        {
+          "title": "Cross Promo - The Movie Channel",
+          "start": "2026-12-25T14:01:11-06:00",
+          "stop": "2026-12-25T14:01:29-06:00"
         }
       ],
       "logo": "logos/1000.png"
