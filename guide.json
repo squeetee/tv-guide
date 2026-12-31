@@ -1,23 +1,18 @@
 {
-  "generated_at": "2026-12-31T00:16:24.615272-06:00",
+  "generated_at": "2026-12-31T00:31:24.615035-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2026-12-31T00:16:24.615272-06:00",
-  "window_end": "2026-12-31T06:16:24.615272-06:00",
+  "window_start": "2026-12-31T00:31:24.615035-06:00",
+  "window_end": "2026-12-31T06:31:24.615035-06:00",
   "channel_count": 37,
-  "programme_count": 1465,
+  "programme_count": 1463,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
       "number": 1,
       "name": "Prevue Guide",
       "programmes": [
-        {
-          "title": "Prevue Guide",
-          "start": "2026-12-31T00:00:00-06:00",
-          "stop": "2026-12-31T00:30:00-06:00"
-        },
         {
           "title": "Prevue Guide",
           "start": "2026-12-31T00:30:00-06:00",
@@ -77,6 +72,11 @@
           "title": "Prevue Guide",
           "start": "2026-12-31T06:00:00-06:00",
           "stop": "2026-12-31T06:30:00-06:00"
+        },
+        {
+          "title": "Prevue Guide",
+          "start": "2026-12-31T06:30:00-06:00",
+          "stop": "2026-12-31T07:00:00-06:00"
         }
       ],
       "logo": "logos/1.png"
@@ -86,13 +86,6 @@
       "number": 2,
       "name": "Syndication",
       "programmes": [
-        {
-          "title": "Babylon 5",
-          "start": "2026-12-30T23:35:56-06:00",
-          "stop": "2026-12-31T00:18:48-06:00",
-          "episode_title": "The Long Night",
-          "description": "As reports that the Shadows are destroying planets too start to come in, Sheridan prepares for one final showdown with the Shadows and the Vorlons. Meanwhile on Narn, Londo makes everything ready - G'Kar's chains have been weakened and an undetectable weapon has been acquired. Tonight Cartagia must die."
-        },
         {
           "title": "Babylon 5",
           "start": "2026-12-31T00:18:48-06:00",
@@ -148,6 +141,13 @@
           "stop": "2026-12-31T06:20:21-06:00",
           "episode_title": "Night Country: Part 5",
           "description": "As Prior digs into the links between Tsalal and mining company Silver Sky, Navarro rescues Leah from a local protest that has turned violent. At a meeting with Silver Sky exec Kate McKitterick, Danvers is warned not to pursue the case any further."
+        },
+        {
+          "title": "True Detective",
+          "start": "2026-12-31T06:20:21-06:00",
+          "stop": "2026-12-31T07:36:36-06:00",
+          "episode_title": "Night Country: Part 6",
+          "description": "In the midst of a brutal storm, Danvers and Navarro find themselves stuck at Tsalal with no electricity or means of contact. As the truth about what happened to Annie and the Tsalal men unfolds, Navarro and Danvers each confront the demons from their past."
         }
       ],
       "logo": "logos/2.png"
@@ -385,6 +385,13 @@
           "stop": "2026-12-31T06:21:40-06:00",
           "episode_title": "Meeting at Terminus Cave!",
           "description": "Our heroes are visiting Terminus Cave with hopes of seeing new Pokémon, but they're not alone!"
+        },
+        {
+          "title": "Pokémon",
+          "start": "2026-12-31T06:21:40-06:00",
+          "stop": "2026-12-31T06:43:23-06:00",
+          "episode_title": "A Cellular Connection!",
+          "description": "A courageous rescue during our heroes' search for Squishy leaves one of their friends in danger!"
         }
       ],
       "logo": "logos/11.png"
@@ -394,13 +401,6 @@
       "number": 12,
       "name": "Tweenz",
       "programmes": [
-        {
-          "title": "Voltron: Legendary Defender",
-          "start": "2026-12-30T23:53:27-06:00",
-          "stop": "2026-12-31T00:18:01-06:00",
-          "episode_title": "Day Forty-Seven",
-          "description": "Pilots Kinkade and Rizavi provide a documentary-style look at both the lighthearted and stressful moments of day-to-day life on the Atlas."
-        },
         {
           "title": "Star Wars Rebels",
           "start": "2026-12-31T00:18:01-06:00",
@@ -656,13 +656,6 @@
       "programmes": [
         {
           "title": "Due South",
-          "start": "2026-12-30T23:29:12-06:00",
-          "stop": "2026-12-31T00:16:46-06:00",
-          "episode_title": "They Eat Horses, Don't They?",
-          "description": "Fraser realises that the meat in a local market is actually horsemeat and he and Ray discover a number of recent poisonings in the Chicago area."
-        },
-        {
-          "title": "Due South",
           "start": "2026-12-31T00:16:46-06:00",
           "stop": "2026-12-31T01:04:27-06:00",
           "episode_title": "Pizzas and Promises",
@@ -748,6 +741,12 @@
           "start": "2026-12-31T04:12:45-06:00",
           "stop": "2026-12-31T06:24:27-06:00",
           "description": "James Bond is sent to investigate after a fellow “00” agent is found dead with a priceless Fabergé egg. Bond follows the mystery and uncovers a smuggling scandal and a Russian General who wants to provoke a new World War."
+        },
+        {
+          "title": "Surf Ninjas",
+          "start": "2026-12-31T06:24:27-06:00",
+          "stop": "2026-12-31T07:52:16-06:00",
+          "description": "Two Asian-American \"surfer-dude\" brothers discover they are the long lost princes from a China Sea Island. Part of their inheritance includes magically-induced martial arts prowess and seeing the future. Using their new powers, they act to overthrow the island's current dictator, a despotic madman with a metal face!"
         }
       ],
       "logo": "logos/28.png"
@@ -757,13 +756,6 @@
       "number": 32,
       "name": "Japanimation",
       "programmes": [
-        {
-          "title": "Patlabor: The TV Series",
-          "start": "2026-12-30T23:51:57-06:00",
-          "stop": "2026-12-31T00:17:34-06:00",
-          "episode_title": "Red Labor Landing",
-          "description": "Noa and Asuma are sent to investigate on a terrorist who is gonna steal a red labor, a military labor."
-        },
         {
           "title": "Patlabor: The TV Series",
           "start": "2026-12-31T00:17:34-06:00",
@@ -907,6 +899,12 @@
           "start": "2026-12-31T04:17:11-06:00",
           "stop": "2026-12-31T06:18:17-06:00",
           "description": "Asuna and the gang convince Kirito to try a new game known as Ordinal Scale."
+        },
+        {
+          "title": "Knights of Sidonia: The Movie",
+          "start": "2026-12-31T06:18:17-06:00",
+          "stop": "2026-12-31T08:33:20-06:00",
+          "description": "The film is a compilation of the first season, featuring new scenes and remastered sound effects. The story follows Nagate Tanikaze, who has spent his entire life living deep beneath Sidonia’s surface. While searching for food, he ventures above ground for the first time and discovers humanity’s ongoing struggle to survive against the Gauna."
         }
       ],
       "logo": "logos/33.png"
@@ -916,13 +914,6 @@
       "number": 45,
       "name": "Mobile Suit Network",
       "programmes": [
-        {
-          "title": "Mobile Suit Gundam ZZ",
-          "start": "2026-12-30T23:58:51-06:00",
-          "stop": "2026-12-31T00:23:58-06:00",
-          "episode_title": "Little Sister!",
-          "description": "Leina is taken to Glemy Toto and held captive aboard the Endra. The now enraged Judau is confined to the Argama's mess hall, but escapes with Elle's help. The two of them launch in the Double Zeta and Gundam Mk-II to rescue Leina. But Gottn plans to use Leina as a hostage in order to defeat the Double Zeta."
-        },
         {
           "title": "Mobile Suit Gundam ZZ",
           "start": "2026-12-31T00:23:58-06:00",
@@ -1022,6 +1013,13 @@
           "stop": "2026-12-31T06:28:54-06:00",
           "episode_title": "Attack and Defense at Gibraltar",
           "description": "In space, the EFF's Bagley Team attacks a Zanscare fleet. Fuala receives a call from Pippiniden, and he tells her that the EFF is moving towards the satellite Keilas Guilie. Pippiniden says that if Fuala can stop the League Militaire at Arti Gibraltar that it will have an effect on her punishment."
+        },
+        {
+          "title": "After War Gundam X",
+          "start": "2026-12-31T06:28:54-06:00",
+          "stop": "2026-12-31T06:53:46-06:00",
+          "episode_title": "It's Almost Like I'm Dreaming",
+          "description": "Free of the hold of the Ashtaron and of the mysterious power, Garrod lands a crippling blow to the Orc submarine, forcing it to surface and withdrawal along with Olba Frost. Going back to the Freeden, he learns that Tiffa has become possessed by the mind and power of a Newtype stronger then her, they mysterious woman on the Orc ship and the former instructor to Jamil Neate. She revels to all what happened to her 15 years ago shortly before the end of the war, and the crew agree to help Jamil free her from the ship and her capsule."
         }
       ],
       "logo": "logos/45.png"
@@ -1031,12 +1029,6 @@
       "number": 46,
       "name": "Gundam Theater",
       "programmes": [
-        {
-          "title": "Mobile Suit Gundam Thunderbolt: Bandit Flower",
-          "start": "2026-12-30T22:50:28-06:00",
-          "stop": "2026-12-31T00:21:14-06:00",
-          "description": "Eight months after the One Year War, the Earth Federation attempts to secure and destroy the Psycho Zaku from the hands of a cult called South Seas Alliance."
-        },
         {
           "title": "Mobile Suit Gundam Thunderbolt: December Sky",
           "start": "2026-12-31T00:21:14-06:00",
@@ -1060,6 +1052,12 @@
           "start": "2026-12-31T04:11:31-06:00",
           "stop": "2026-12-31T06:17:55-06:00",
           "description": "In C.E.75, the fighting still continues. There are independence movements, and aggression by Blue Cosmos... In order to calm the situation, a global peace monitoring agency called COMPASS is established, with Lacus as its first president. As members of COMPASS, Kira and his comrades intervene into various regional battles. Then a newly established nation called Foundation proposes a joint operation against a Blue Cosmos stronghold."
+        },
+        {
+          "title": "Gundam Build Fighters Try: Island Wars",
+          "start": "2026-12-31T06:17:55-06:00",
+          "stop": "2026-12-31T06:53:47-06:00",
+          "description": "One year after winning the Gunpla Battle National Championships, Team Try Fighters is invited by Yajima Trading to a remote island to test the company's new battle system. Sekai and Fumina arrive on the island, only to discover that Gyanko, Shia and Minato were also invited. Yuuma declines the offer as he is assisting Mirai on a photoshoot, only to realize that he and his teammates are on the same island. Meanwhile, the Nielsen Lab experience an anomaly when their new Plavsky particles form a giant crystal and cause Gunpla on the island to go out of control. The Gunpla Fighters must band together to stop the crystal from wreaking havoc on all Gunpla Battle Systems around the world."
         }
       ],
       "logo": "logos/46.png"
@@ -1069,13 +1067,6 @@
       "number": 47,
       "name": "Universal Century",
       "programmes": [
-        {
-          "title": "Mobile Suit Zeta Gundam",
-          "start": "2026-12-30T23:54:57-06:00",
-          "stop": "2026-12-31T00:20:04-06:00",
-          "episode_title": "Rendezvous With Char",
-          "description": "The Alexandria heads for Earth while Char returns to space in a shuttle with children Shinta and Qum. Kamille and the others defend the shuttle from attack by Jerid and Yazan."
-        },
         {
           "title": "Mobile Suit Zeta Gundam",
           "start": "2026-12-31T00:20:04-06:00",
@@ -1267,13 +1258,6 @@
       "programmes": [
         {
           "title": "True Blood",
-          "start": "2026-12-30T23:21:20-06:00",
-          "stop": "2026-12-31T00:17:31-06:00",
-          "episode_title": "Sparks Fly Out",
-          "description": "Bill wins over Adele's church group with his vivid recollections from the Civil War; Sam reveals his feelings to Sookie; Jason gives vampire blood another shot with the help of Lafayette, and hurts Tara in the process."
-        },
-        {
-          "title": "True Blood",
           "start": "2026-12-31T00:17:31-06:00",
           "stop": "2026-12-31T01:10:53-06:00",
           "episode_title": "Cold Ground",
@@ -1305,12 +1289,6 @@
       "number": 62,
       "name": "Monster Island",
       "programmes": [
-        {
-          "title": "Pacific Rim: Uprising",
-          "start": "2026-12-30T22:27:21-06:00",
-          "stop": "2026-12-31T00:18:57-06:00",
-          "description": "It has been ten years since The Battle of the Breach and the oceans are still, but restless. Vindicated by the victory at the Breach, the Jaeger program has evolved into the most powerful global defense force in human history. The PPDC now calls upon the best and brightest to rise up and become the next generation of heroes when the Kaiju threat returns."
-        },
         {
           "title": "Rodan",
           "start": "2026-12-31T00:18:57-06:00",
@@ -1367,13 +1345,6 @@
       "programmes": [
         {
           "title": "Star Trek: The Next Generation",
-          "start": "2026-12-30T23:45:18-06:00",
-          "stop": "2026-12-31T00:29:08-06:00",
-          "episode_title": "Captain's Holiday",
-          "description": "After mediating a difficult trade agreement, Captain Picard is encouraged to take a much needed rest on a vacationing planet, where he's visited by a strange race from the future, in search of a dangerous weapon."
-        },
-        {
-          "title": "Star Trek: The Next Generation",
           "start": "2026-12-31T00:29:08-06:00",
           "stop": "2026-12-31T01:12:59-06:00",
           "episode_title": "Tin Man",
@@ -1412,6 +1383,13 @@
           "stop": "2026-12-31T06:30:21-06:00",
           "episode_title": "The Man Trap",
           "description": "Doctor Leonard “Bones” McCoy meets a former girlfriend when the enterprise brings supplies to a remote archaeological survey group. Still attractive to McCoy, the woman's current appearance hides a dark and deadly secret."
+        },
+        {
+          "title": "The Outpost",
+          "start": "2026-12-31T06:30:21-06:00",
+          "stop": "2026-12-31T07:13:45-06:00",
+          "episode_title": "The Blade of The Three",
+          "description": "Wythers hatches a plan to save Garret before it is too late. Gwynn responds to Tobin’s proposal. Meanwhile, Talon and Zed discover a key to great power. Lastly, Garret heads out on a dark mission."
         }
       ],
       "logo": "logos/64.png"
@@ -1609,6 +1587,13 @@
           "stop": "2026-12-31T06:20:19-06:00",
           "episode_title": "A House Divided",
           "description": "For a segment on Tool Time, Tim agrees to fix the furnace is Benny's aunt's basement, but disaster strikes when Benny fails to tell him that there are TWO gas leaks in the house. Benny soon wears out his welcome as Tim's house guest, as everyone struggles to repair the aunt's home while she is out of town."
+        },
+        {
+          "title": "Spin City",
+          "start": "2026-12-31T06:20:19-06:00",
+          "stop": "2026-12-31T06:42:52-06:00",
+          "episode_title": "The Burgers of Wrath",
+          "description": "Mike has been in Zimbabwe for three weeks, so Paul teaches Caitlin about celibacy. Stuart convinces Angie that he's a biker guy. War on unemployment forces the mayor to work at a burger joint."
         }
       ],
       "logo": "logos/72.png"
@@ -1793,6 +1778,12 @@
           "start": "2026-12-31T04:23:54-06:00",
           "stop": "2026-12-31T06:17:14-06:00",
           "description": "Professional photographer L.B. \"Jeff\" Jefferies breaks his leg while getting an action shot at an auto race. Confined to his New York apartment, he spends his time looking out of the rear window observing the neighbors. He begins to suspect that a man across the courtyard may have murdered his wife. Jeff enlists the help of his high society fashion-consultant girlfriend Lisa Fremont and his visiting nurse Stella to investigate."
+        },
+        {
+          "title": "Rio Grande",
+          "start": "2026-12-31T06:17:14-06:00",
+          "stop": "2026-12-31T08:03:04-06:00",
+          "description": "Lt. Col. Kirby Yorke is posted on the Texas frontier to defend settlers against depredations of marauding Apaches. Col. Yorke is under considerable stress by a serious shortage of troops of his command. Tension is added when Yorke's son (whom he hasn't seen in fifteen years), Trooper Jeff Yorke, is one of 18 recruits sent to the regiment."
         }
       ],
       "logo": "logos/105.png"
@@ -1834,12 +1825,6 @@
       "number": 107,
       "name": "1970s",
       "programmes": [
-        {
-          "title": "One Flew Over the Cuckoo's Nest",
-          "start": "2026-12-30T22:06:39-06:00",
-          "stop": "2026-12-31T00:21:15-06:00",
-          "description": "A petty criminal fakes insanity to serve his sentence in a mental ward rather than prison. He soon finds himself as a leader to the other patients—and an enemy to the cruel, domineering nurse who runs the ward."
-        },
         {
           "title": "Patton",
           "start": "2026-12-31T00:21:15-06:00",
@@ -2032,256 +2017,6 @@
       "number": 1000,
       "name": "Promos",
       "programmes": [
-        {
-          "title": "Cross Promo - The Movie Channel",
-          "start": "2026-12-31T00:16:23-06:00",
-          "stop": "2026-12-31T00:16:41-06:00"
-        },
-        {
-          "title": "Cross Promo - 1900s & Before",
-          "start": "2026-12-31T00:16:41-06:00",
-          "stop": "2026-12-31T00:16:59-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 2",
-          "start": "2026-12-31T00:16:59-06:00",
-          "stop": "2026-12-31T00:17:17-06:00"
-        },
-        {
-          "title": "Cross Promo - 1920s",
-          "start": "2026-12-31T00:17:17-06:00",
-          "stop": "2026-12-31T00:17:35-06:00"
-        },
-        {
-          "title": "Cross Promo - 1970s",
-          "start": "2026-12-31T00:17:35-06:00",
-          "stop": "2026-12-31T00:17:53-06:00"
-        },
-        {
-          "title": "Cross Promo - 1980s",
-          "start": "2026-12-31T00:17:53-06:00",
-          "stop": "2026-12-31T00:18:11-06:00"
-        },
-        {
-          "title": "Cross Promo - Gundam Theater",
-          "start": "2026-12-31T00:18:11-06:00",
-          "stop": "2026-12-31T00:18:29-06:00"
-        },
-        {
-          "title": "Cross Promo - Monster Island",
-          "start": "2026-12-31T00:18:29-06:00",
-          "stop": "2026-12-31T00:18:47-06:00"
-        },
-        {
-          "title": "Promo - 1940s",
-          "start": "2026-12-31T00:18:47-06:00",
-          "stop": "2026-12-31T00:19:05-06:00"
-        },
-        {
-          "title": "Cross Promo - 1950s",
-          "start": "2026-12-31T00:19:05-06:00",
-          "stop": "2026-12-31T00:19:23-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 2",
-          "start": "2026-12-31T00:19:23-06:00",
-          "stop": "2026-12-31T00:19:41-06:00"
-        },
-        {
-          "title": "Promo - 1990s",
-          "start": "2026-12-31T00:19:41-06:00",
-          "stop": "2026-12-31T00:19:59-06:00"
-        },
-        {
-          "title": "Cross Promo - Kidz!",
-          "start": "2026-12-31T00:19:59-06:00",
-          "stop": "2026-12-31T00:20:17-06:00"
-        },
-        {
-          "title": "Cross Promo - Universal Century",
-          "start": "2026-12-31T00:20:17-06:00",
-          "stop": "2026-12-31T00:20:35-06:00"
-        },
-        {
-          "title": "Promo - Cosmic Era",
-          "start": "2026-12-31T00:20:35-06:00",
-          "stop": "2026-12-31T00:20:53-06:00"
-        },
-        {
-          "title": "Promo - Gundam Browser Shooter 2",
-          "start": "2026-12-31T00:20:53-06:00",
-          "stop": "2026-12-31T00:21:11-06:00"
-        },
-        {
-          "title": "Cross Promo - Tweenz",
-          "start": "2026-12-31T00:21:11-06:00",
-          "stop": "2026-12-31T00:21:29-06:00"
-        },
-        {
-          "title": "Promo - Horror",
-          "start": "2026-12-31T00:21:29-06:00",
-          "stop": "2026-12-31T00:21:47-06:00"
-        },
-        {
-          "title": "Promo - Sitcoms",
-          "start": "2026-12-31T00:21:47-06:00",
-          "stop": "2026-12-31T00:22:05-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 2",
-          "start": "2026-12-31T00:22:05-06:00",
-          "stop": "2026-12-31T00:22:23-06:00"
-        },
-        {
-          "title": "Promo - Anime Movies",
-          "start": "2026-12-31T00:22:23-06:00",
-          "stop": "2026-12-31T00:22:41-06:00"
-        },
-        {
-          "title": "Cross Promo - 1910s",
-          "start": "2026-12-31T00:22:41-06:00",
-          "stop": "2026-12-31T00:22:59-06:00"
-        },
-        {
-          "title": "Cross Promo - 1980s",
-          "start": "2026-12-31T00:22:59-06:00",
-          "stop": "2026-12-31T00:23:17-06:00"
-        },
-        {
-          "title": "Promo - The Underworld",
-          "start": "2026-12-31T00:23:17-06:00",
-          "stop": "2026-12-31T00:23:36-06:00"
-        },
-        {
-          "title": "Cross Promo - 1990s",
-          "start": "2026-12-31T00:23:36-06:00",
-          "stop": "2026-12-31T00:23:54-06:00"
-        },
-        {
-          "title": "Cross Promo - Sitcoms",
-          "start": "2026-12-31T00:23:54-06:00",
-          "stop": "2026-12-31T00:24:12-06:00"
-        },
-        {
-          "title": "Cross Promo - Cosmic Era",
-          "start": "2026-12-31T00:24:12-06:00",
-          "stop": "2026-12-31T00:24:30-06:00"
-        },
-        {
-          "title": "Promo - Tweenz",
-          "start": "2026-12-31T00:24:30-06:00",
-          "stop": "2026-12-31T00:24:48-06:00"
-        },
-        {
-          "title": "Promo - 2010s",
-          "start": "2026-12-31T00:24:48-06:00",
-          "stop": "2026-12-31T00:25:06-06:00"
-        },
-        {
-          "title": "Cross Promo - Starfleet",
-          "start": "2026-12-31T00:25:06-06:00",
-          "stop": "2026-12-31T00:25:24-06:00"
-        },
-        {
-          "title": "Promo - 1920s",
-          "start": "2026-12-31T00:25:24-06:00",
-          "stop": "2026-12-31T00:25:42-06:00"
-        },
-        {
-          "title": "Cross Promo - 2000s",
-          "start": "2026-12-31T00:25:42-06:00",
-          "stop": "2026-12-31T00:26:00-06:00"
-        },
-        {
-          "title": "Promo - Gundam TV",
-          "start": "2026-12-31T00:26:00-06:00",
-          "stop": "2026-12-31T00:26:18-06:00"
-        },
-        {
-          "title": "Cross Promo - 2020s",
-          "start": "2026-12-31T00:26:18-06:00",
-          "stop": "2026-12-31T00:26:36-06:00"
-        },
-        {
-          "title": "Cross Promo - Holidays",
-          "start": "2026-12-31T00:26:36-06:00",
-          "stop": "2026-12-31T00:26:54-06:00"
-        },
-        {
-          "title": "Cross Promo - 1970s",
-          "start": "2026-12-31T00:26:54-06:00",
-          "stop": "2026-12-31T00:27:12-06:00"
-        },
-        {
-          "title": "Cross Promo - Gundam Theater",
-          "start": "2026-12-31T00:27:12-06:00",
-          "stop": "2026-12-31T00:27:30-06:00"
-        },
-        {
-          "title": "Promo - 1960s",
-          "start": "2026-12-31T00:27:30-06:00",
-          "stop": "2026-12-31T00:27:48-06:00"
-        },
-        {
-          "title": "Promo - 1970s",
-          "start": "2026-12-31T00:27:48-06:00",
-          "stop": "2026-12-31T00:28:06-06:00"
-        },
-        {
-          "title": "Cross Promo - Mobile Suit Network",
-          "start": "2026-12-31T00:28:06-06:00",
-          "stop": "2026-12-31T00:28:24-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 1",
-          "start": "2026-12-31T00:28:24-06:00",
-          "stop": "2026-12-31T00:28:42-06:00"
-        },
-        {
-          "title": "Cross Promo - 1930s",
-          "start": "2026-12-31T00:28:42-06:00",
-          "stop": "2026-12-31T00:29:00-06:00"
-        },
-        {
-          "title": "Cross Promo - 1960s",
-          "start": "2026-12-31T00:29:00-06:00",
-          "stop": "2026-12-31T00:29:18-06:00"
-        },
-        {
-          "title": "Cross Promo - Fright Night",
-          "start": "2026-12-31T00:29:18-06:00",
-          "stop": "2026-12-31T00:29:36-06:00"
-        },
-        {
-          "title": "Cross Promo - 1940s",
-          "start": "2026-12-31T00:29:36-06:00",
-          "stop": "2026-12-31T00:29:54-06:00"
-        },
-        {
-          "title": "Cross Promo - The Underworld",
-          "start": "2026-12-31T00:29:54-06:00",
-          "stop": "2026-12-31T00:30:12-06:00"
-        },
-        {
-          "title": "Promo - Stargate Command",
-          "start": "2026-12-31T00:30:12-06:00",
-          "stop": "2026-12-31T00:30:30-06:00"
-        },
-        {
-          "title": "Cross Promo - 2010s",
-          "start": "2026-12-31T00:30:30-06:00",
-          "stop": "2026-12-31T00:30:48-06:00"
-        },
-        {
-          "title": "Cross Promo - Monster Island",
-          "start": "2026-12-31T00:30:48-06:00",
-          "stop": "2026-12-31T00:31:06-06:00"
-        },
-        {
-          "title": "Promo - Starfleet",
-          "start": "2026-12-31T00:31:06-06:00",
-          "stop": "2026-12-31T00:31:24-06:00"
-        },
         {
           "title": "Promo - TV Shows",
           "start": "2026-12-31T00:31:24-06:00",
@@ -8026,6 +7761,256 @@
           "title": "Promo - 2020s",
           "start": "2026-12-31T06:16:09-06:00",
           "stop": "2026-12-31T06:16:27-06:00"
+        },
+        {
+          "title": "Promo - 1940s",
+          "start": "2026-12-31T06:16:27-06:00",
+          "stop": "2026-12-31T06:16:45-06:00"
+        },
+        {
+          "title": "Cross Promo - Sitcoms",
+          "start": "2026-12-31T06:16:45-06:00",
+          "stop": "2026-12-31T06:17:03-06:00"
+        },
+        {
+          "title": "Promo - Sitcoms",
+          "start": "2026-12-31T06:17:03-06:00",
+          "stop": "2026-12-31T06:17:21-06:00"
+        },
+        {
+          "title": "Promo - Monster Island",
+          "start": "2026-12-31T06:17:21-06:00",
+          "stop": "2026-12-31T06:17:39-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 1",
+          "start": "2026-12-31T06:17:39-06:00",
+          "stop": "2026-12-31T06:17:57-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 1",
+          "start": "2026-12-31T06:17:57-06:00",
+          "stop": "2026-12-31T06:18:15-06:00"
+        },
+        {
+          "title": "Cross Promo - 1980s",
+          "start": "2026-12-31T06:18:15-06:00",
+          "stop": "2026-12-31T06:18:33-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 1",
+          "start": "2026-12-31T06:18:33-06:00",
+          "stop": "2026-12-31T06:18:51-06:00"
+        },
+        {
+          "title": "Cross Promo - Tweenz",
+          "start": "2026-12-31T06:18:51-06:00",
+          "stop": "2026-12-31T06:19:09-06:00"
+        },
+        {
+          "title": "Promo - 1960s",
+          "start": "2026-12-31T06:19:09-06:00",
+          "stop": "2026-12-31T06:19:27-06:00"
+        },
+        {
+          "title": "Promo - Stargate Command",
+          "start": "2026-12-31T06:19:27-06:00",
+          "stop": "2026-12-31T06:19:45-06:00"
+        },
+        {
+          "title": "Cross Promo - 1940s",
+          "start": "2026-12-31T06:19:45-06:00",
+          "stop": "2026-12-31T06:20:03-06:00"
+        },
+        {
+          "title": "Cross Promo - Anime Cinema",
+          "start": "2026-12-31T06:20:03-06:00",
+          "stop": "2026-12-31T06:20:21-06:00"
+        },
+        {
+          "title": "Cross Promo - 1920s",
+          "start": "2026-12-31T06:20:21-06:00",
+          "stop": "2026-12-31T06:20:39-06:00"
+        },
+        {
+          "title": "Cross Promo - 1930s",
+          "start": "2026-12-31T06:20:39-06:00",
+          "stop": "2026-12-31T06:20:58-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 1",
+          "start": "2026-12-31T06:20:58-06:00",
+          "stop": "2026-12-31T06:21:16-06:00"
+        },
+        {
+          "title": "Promo - Sci-Fi",
+          "start": "2026-12-31T06:21:16-06:00",
+          "stop": "2026-12-31T06:21:34-06:00"
+        },
+        {
+          "title": "Cross Promo - Stargate Command",
+          "start": "2026-12-31T06:21:34-06:00",
+          "stop": "2026-12-31T06:21:52-06:00"
+        },
+        {
+          "title": "Promo - Action",
+          "start": "2026-12-31T06:21:52-06:00",
+          "stop": "2026-12-31T06:22:10-06:00"
+        },
+        {
+          "title": "Cross Promo - 1950s",
+          "start": "2026-12-31T06:22:10-06:00",
+          "stop": "2026-12-31T06:22:28-06:00"
+        },
+        {
+          "title": "Promo - TV Shows",
+          "start": "2026-12-31T06:22:28-06:00",
+          "stop": "2026-12-31T06:22:46-06:00"
+        },
+        {
+          "title": "Promo - Tweenz",
+          "start": "2026-12-31T06:22:46-06:00",
+          "stop": "2026-12-31T06:23:04-06:00"
+        },
+        {
+          "title": "Promo - Universal Century",
+          "start": "2026-12-31T06:23:04-06:00",
+          "stop": "2026-12-31T06:23:22-06:00"
+        },
+        {
+          "title": "Cross Promo - Westerns",
+          "start": "2026-12-31T06:23:22-06:00",
+          "stop": "2026-12-31T06:23:40-06:00"
+        },
+        {
+          "title": "Cross Promo - Cosmic Era",
+          "start": "2026-12-31T06:23:40-06:00",
+          "stop": "2026-12-31T06:23:58-06:00"
+        },
+        {
+          "title": "Cross Promo - Syndication",
+          "start": "2026-12-31T06:23:58-06:00",
+          "stop": "2026-12-31T06:24:16-06:00"
+        },
+        {
+          "title": "Promo - 1990s",
+          "start": "2026-12-31T06:24:16-06:00",
+          "stop": "2026-12-31T06:24:34-06:00"
+        },
+        {
+          "title": "Promo - 1980s",
+          "start": "2026-12-31T06:24:34-06:00",
+          "stop": "2026-12-31T06:24:52-06:00"
+        },
+        {
+          "title": "Cross Promo - Mobile Suit Network",
+          "start": "2026-12-31T06:24:52-06:00",
+          "stop": "2026-12-31T06:25:10-06:00"
+        },
+        {
+          "title": "Cross Promo - 2010s",
+          "start": "2026-12-31T06:25:10-06:00",
+          "stop": "2026-12-31T06:25:28-06:00"
+        },
+        {
+          "title": "Promo - 1920s",
+          "start": "2026-12-31T06:25:28-06:00",
+          "stop": "2026-12-31T06:25:46-06:00"
+        },
+        {
+          "title": "Cross Promo - Monster Island",
+          "start": "2026-12-31T06:25:46-06:00",
+          "stop": "2026-12-31T06:26:04-06:00"
+        },
+        {
+          "title": "Promo - Holidays",
+          "start": "2026-12-31T06:26:04-06:00",
+          "stop": "2026-12-31T06:26:22-06:00"
+        },
+        {
+          "title": "Promo - Anime Movies",
+          "start": "2026-12-31T06:26:22-06:00",
+          "stop": "2026-12-31T06:26:40-06:00"
+        },
+        {
+          "title": "Cross Promo - War Room",
+          "start": "2026-12-31T06:26:40-06:00",
+          "stop": "2026-12-31T06:26:58-06:00"
+        },
+        {
+          "title": "Promo - Comedy",
+          "start": "2026-12-31T06:26:58-06:00",
+          "stop": "2026-12-31T06:27:16-06:00"
+        },
+        {
+          "title": "Promo - 1900s & Before",
+          "start": "2026-12-31T06:27:16-06:00",
+          "stop": "2026-12-31T06:27:34-06:00"
+        },
+        {
+          "title": "Cross Promo - Holidays",
+          "start": "2026-12-31T06:27:34-06:00",
+          "stop": "2026-12-31T06:27:52-06:00"
+        },
+        {
+          "title": "Promo - The Movie Channel",
+          "start": "2026-12-31T06:27:52-06:00",
+          "stop": "2026-12-31T06:28:10-06:00"
+        },
+        {
+          "title": "Promo - Comedy",
+          "start": "2026-12-31T06:28:10-06:00",
+          "stop": "2026-12-31T06:28:28-06:00"
+        },
+        {
+          "title": "Cross Promo - 2020s",
+          "start": "2026-12-31T06:28:28-06:00",
+          "stop": "2026-12-31T06:28:46-06:00"
+        },
+        {
+          "title": "Cross Promo - Mobile Suit Network",
+          "start": "2026-12-31T06:28:46-06:00",
+          "stop": "2026-12-31T06:29:04-06:00"
+        },
+        {
+          "title": "Promo - Sitcoms",
+          "start": "2026-12-31T06:29:04-06:00",
+          "stop": "2026-12-31T06:29:22-06:00"
+        },
+        {
+          "title": "Promo - Kidz!",
+          "start": "2026-12-31T06:29:22-06:00",
+          "stop": "2026-12-31T06:29:40-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 1",
+          "start": "2026-12-31T06:29:40-06:00",
+          "stop": "2026-12-31T06:29:58-06:00"
+        },
+        {
+          "title": "Promo - 2010s",
+          "start": "2026-12-31T06:29:58-06:00",
+          "stop": "2026-12-31T06:30:16-06:00"
+        },
+        {
+          "title": "Promo - 2020s",
+          "start": "2026-12-31T06:30:16-06:00",
+          "stop": "2026-12-31T06:30:34-06:00"
+        },
+        {
+          "title": "Cross Promo - 1910s",
+          "start": "2026-12-31T06:30:34-06:00",
+          "stop": "2026-12-31T06:30:52-06:00"
+        },
+        {
+          "title": "Cross Promo - Sitcoms",
+          "start": "2026-12-31T06:30:52-06:00",
+          "stop": "2026-12-31T06:31:10-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 2",
+          "start": "2026-12-31T06:31:10-06:00",
+          "stop": "2026-12-31T06:31:28-06:00"
         }
       ],
       "logo": "logos/1000.png"
