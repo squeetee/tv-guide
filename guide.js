@@ -1,23 +1,18 @@
 window.GUIDE_DATA = {
-  "generated_at": "2027-01-01T04:46:24.334120-06:00",
+  "generated_at": "2027-01-01T05:01:24.498264-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2027-01-01T04:46:24.334120-06:00",
-  "window_end": "2027-01-01T10:46:24.334120-06:00",
+  "window_start": "2027-01-01T05:01:24.498264-06:00",
+  "window_end": "2027-01-01T11:01:24.498264-06:00",
   "channel_count": 37,
-  "programme_count": 1471,
+  "programme_count": 1479,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
       "number": 1,
       "name": "Prevue Guide",
       "programmes": [
-        {
-          "title": "Prevue Guide",
-          "start": "2027-01-01T04:30:00-06:00",
-          "stop": "2027-01-01T05:00:00-06:00"
-        },
         {
           "title": "Prevue Guide",
           "start": "2027-01-01T05:00:00-06:00",
@@ -77,6 +72,11 @@ window.GUIDE_DATA = {
           "title": "Prevue Guide",
           "start": "2027-01-01T10:30:00-06:00",
           "stop": "2027-01-01T11:00:00-06:00"
+        },
+        {
+          "title": "Prevue Guide",
+          "start": "2027-01-01T11:00:00-06:00",
+          "stop": "2027-01-01T11:30:00-06:00"
         }
       ],
       "logo": "logos/1.png"
@@ -88,73 +88,73 @@ window.GUIDE_DATA = {
       "programmes": [
         {
           "title": "Babylon 5",
-          "start": "2027-01-01T04:20:26-06:00",
-          "stop": "2027-01-01T05:03:17-06:00",
-          "episode_title": "A Late Delivery from Avalon",
-          "description": "A mysterious man comes to Babylon 5 dressed in chainmail and armed with a sword. His name? King Arthur - Son of Uther Pendragon, come to help when he is needed most."
+          "start": "2027-01-01T04:19:56-06:00",
+          "stop": "2027-01-01T05:02:51-06:00",
+          "episode_title": "Shadow Dancing",
+          "description": "With the Shadows' next target known, a massive counterattack is prepared. Ivanova and Marcus scout ahead in the White Star, while the fleet stands by in hyperspace. At the same time, Franklin finally has to face his problems as he lies fatally wounded in Downbelow."
         },
         {
           "title": "Babylon 5",
-          "start": "2027-01-01T05:03:17-06:00",
-          "stop": "2027-01-01T05:46:09-06:00",
-          "episode_title": "Ship of Tears",
-          "description": "Bester comes to Babylon 5, this time seeking help against a common enemy - the Shadows. Meanwhile, G'Kar demands to be included in the War Council."
+          "start": "2027-01-01T05:02:51-06:00",
+          "stop": "2027-01-01T05:45:43-06:00",
+          "episode_title": "Z'ha'dum",
+          "description": "After his supposedly dead wife Anna turns up very much alive on Babylon 5, Sheridan travels with her to the Shadows' homeworld Z'ha'dum. Secrets are revealed and Kosh's warning that he will die haunts Sheridan."
         },
         {
-          "title": "Mission: Impossible",
-          "start": "2027-01-01T05:46:09-06:00",
-          "stop": "2027-01-01T06:35:27-06:00",
-          "episode_title": "Old Man Out (2)",
-          "description": "When the IMF's original scheme to free an elderly cardinal from an \"inescapable\" prison in a fictional Eastern European country goes awry, the team must concoct a new plan to get him out of solitary confinement."
+          "title": "House",
+          "start": "2027-01-01T05:45:43-06:00",
+          "stop": "2027-01-01T06:30:32-06:00",
+          "episode_title": "Son of Coma Guy",
+          "description": "House decides to awaken a comatose patient so he can question the man regarding the family history of his son, who may have a genetic condition and the father is the only living relative. Meanwhile, Wilson confronts House about the stolen prescription pad as Tritter approaches Cameron, Chase, and Foreman in an attempt to divide the team and reveal their loyalties."
         },
         {
-          "title": "Mission: Impossible",
-          "start": "2027-01-01T06:35:27-06:00",
-          "stop": "2027-01-01T07:24:12-06:00",
-          "episode_title": "Odds on Evil",
-          "description": "A prince, the absolute ruler of a principality, has $1.5 million which he plans to use for arms to wage war on a neighboring, oil-rich country. Briggs devises a scheme that involves breaking the bank of the prince's casino. First, the IMF will utilize a computer to take $200,000 at roulette. That will provide the stake the IMF needs to take the prince at a high-stakes game of baccarat."
+          "title": "House",
+          "start": "2027-01-01T06:30:32-06:00",
+          "stop": "2027-01-01T07:15:18-06:00",
+          "episode_title": "Whac-A-Mole",
+          "description": "An 18-year-old teenager is brought to the hospital after having a heart attack. House reviews the boy's file and believes he has the diagnosis. He then turns the case into a game by sealing his opinion in an envelope and challenging Cameron, Foreman, and Chase to guess House's diagnosis on their own. Meanwhile, Tritter's actions against Wilson continue to strain the oncologist's relationship with House and destroy his ability to practice medicine."
         },
         {
-          "title": "Cheers",
-          "start": "2027-01-01T07:24:12-06:00",
-          "stop": "2027-01-01T07:50:14-06:00",
-          "episode_title": "The Groom Wore Clearasil",
-          "description": "Sam accidentally convinces Carla's son Anthony to get married, Cliff is convinced that he's grown a potato that looks like Richard Nixon, and Diane blows her opportunity to get a part-time position at the university."
+          "title": "The Rockford Files",
+          "start": "2027-01-01T07:15:18-06:00",
+          "stop": "2027-01-01T08:06:01-06:00",
+          "episode_title": "The Trees, the Bees and T.T. Flowers: Part 2",
+          "description": "Jim helps a friend of Rocky's who's being forced off his property."
         },
         {
-          "title": "Cheers",
-          "start": "2027-01-01T07:50:14-06:00",
-          "stop": "2027-01-01T08:15:56-06:00",
-          "episode_title": "Diane's Nightmare",
-          "description": "Diane spends a dark and stormy night worrying that Andy Schroeder has escaped and is out to kill her."
+          "title": "The Rockford Files",
+          "start": "2027-01-01T08:06:01-06:00",
+          "stop": "2027-01-01T08:55:54-06:00",
+          "episode_title": "The Becker Connection",
+          "description": "Rockford's newest case is to clear his friend Dennis Becker, who is suspected of selling drugs to deal with his financial problems."
         },
         {
-          "title": "Sanctuary",
-          "start": "2027-01-01T08:15:56-06:00",
-          "stop": "2027-01-01T09:02:11-06:00",
-          "episode_title": "Normandy",
-          "description": "Flashback to June 1944, members of The Five are recruited for a mission to Normandy, ahead of the landings. The Reich is using a powerful abnormal to power a weapon, and the Allies can't land until the weapon is neutralised."
+          "title": "The X-Files",
+          "start": "2027-01-01T08:55:54-06:00",
+          "stop": "2027-01-01T09:41:36-06:00",
+          "episode_title": "Talitha Cumi (1)",
+          "description": "After his mother suffers a stroke under strange circumstances, Mulder searches for a strange, benevolent alien man that possesses miraculous healing powers. With the help from Mr. X, he learns about the involvement of the Cigarette-Smoking Man and uncovers some secrets kept by his parents."
         },
         {
-          "title": "Sanctuary",
-          "start": "2027-01-01T09:02:11-06:00",
-          "stop": "2027-01-01T09:48:29-06:00",
-          "episode_title": "Carentan",
-          "description": "A colleague vanishes amid unexplained disappearances in Normandy, France, where Magnus and her team run into a military blockade during their investigation"
+          "title": "The X-Files",
+          "start": "2027-01-01T09:41:36-06:00",
+          "stop": "2027-01-01T10:26:27-06:00",
+          "episode_title": "Herrenvolk (2)",
+          "description": "With his mother on a deathbed and the alien bounty hunter in pursuit, Mulder decides to put Jeremiah Smith, the alien healer, in mortal danger for a chance to finally uncover the whole truth behind the alien conspiracy. Meanwhile, the Syndicate suspects that they have a traitor in their midst and set up a trap."
         },
         {
-          "title": "Stargate Atlantis",
-          "start": "2027-01-01T09:48:29-06:00",
-          "stop": "2027-01-01T10:31:11-06:00",
-          "episode_title": "Irresistible",
-          "description": "Sheppard's team meets an obnoxious man who is adored by all thanks to a secret that he carries -- and who has an unexpected effect on them."
+          "title": "The King of Queens",
+          "start": "2027-01-01T10:26:27-06:00",
+          "stop": "2027-01-01T10:49:59-06:00",
+          "episode_title": "Hi Def-Jam",
+          "description": "Doug delivers a package to a mom and sees that she has an HDTV. With the Superbowl coming up, he can't stand looking at his own TV. Doug later finds out that Carrie's boss has HDTV. He asks her if she will invite her boss to Doug's poker game so he can try to watch the Superbowl at her boss' place."
         },
         {
-          "title": "Stargate Atlantis",
-          "start": "2027-01-01T10:31:11-06:00",
-          "stop": "2027-01-01T11:13:53-06:00",
-          "episode_title": "Sateda",
-          "description": "Ronon Dex is captured by the Wraith and returned to his homeworld, where he is haunted by his past as he is forced to once again become their prey."
+          "title": "The King of Queens",
+          "start": "2027-01-01T10:49:59-06:00",
+          "stop": "2027-01-01T11:13:27-06:00",
+          "episode_title": "Paint Misbehavin'",
+          "description": "After Carrie tells Doug that it's okay for him to find other women attractive, he asks her to tell him which men she finds attractive. Among others, she says she finds Deacon good looking, which causes Doug to become jealous. Doug complains about it to Deacon, who brags about it to his wife, Kelly. Deacon's paintball birthday party turns into a jealous war."
         }
       ],
       "logo": "logos/2.png"
@@ -165,28 +165,34 @@ window.GUIDE_DATA = {
       "name": "The Movie Channel",
       "programmes": [
         {
-          "title": "Star Wars: Episode III - Revenge of the Sith",
-          "start": "2027-01-01T02:38:07-06:00",
-          "stop": "2027-01-01T04:59:07-06:00",
-          "description": "As the Clone Wars nears its end, Obi-Wan Kenobi pursues a new threat, while Anakin Skywalker is lured by Chancellor Palpatine into a sinister plot for galactic domination."
+          "title": "Naked Gun 33 1/3: The Final Insult",
+          "start": "2027-01-01T04:27:07-06:00",
+          "stop": "2027-01-01T05:50:38-06:00",
+          "description": "Frank Drebin is persuaded out of retirement to go undercover in a state prison. There he has to find out what top terrorist, Rocco, has planned for when he escapes. Adding to his problems, Frank's wife, Jane, is desperate for a baby."
         },
         {
-          "title": "Star Trek",
-          "start": "2027-01-01T04:59:07-06:00",
-          "stop": "2027-01-01T07:06:51-06:00",
-          "description": "The brash James T. Kirk tries to live up to his father's legacy with Mr. Spock keeping him in check as a vengeful Romulan from the future creates black holes to destroy the Federation one planet at a time."
+          "title": "The Man Who Shot Liberty Valance",
+          "start": "2027-01-01T05:50:38-06:00",
+          "stop": "2027-01-01T07:49:48-06:00",
+          "description": "Questions arise when Senator Stoddard attends the funeral of a local man named Tom Doniphon in a small Western town. Flashing back, we learn Doniphon saved Stoddard, then a lawyer, when he was roughed up by a crew of outlaws terrorizing the town, led by Liberty Valance. As the territory's safety hung in the balance, Doniphon and Stoddard, two of the only people standing up to him, proved to be very important, but different, foes to Valance."
         },
         {
-          "title": "The High and the Mighty",
-          "start": "2027-01-01T07:06:51-06:00",
-          "stop": "2027-01-01T09:35:07-06:00",
-          "description": "On a flight from Hawaii to California, the engine dies on the plane Dan is flying. As he prepares for a crash landing, the passengers reassess their lives. The template for disaster movies with an Oscar-winning score and a cast list that reads like a who's who of 1950s film."
+          "title": "Pinocchio: Unstrung",
+          "start": "2027-01-01T07:49:48-06:00",
+          "stop": "2027-01-01T09:12:53-06:00",
+          "description": "We follow James as his grandfather, Geppetto, introduces him to a seemingly magical doll to become best friends. However, unaware of Pinocchio's naive nature, as James introduces him to the world it results in the doll going on a crusade to eliminate all things \"bad.\""
         },
         {
-          "title": "Jack Frost",
-          "start": "2027-01-01T09:35:07-06:00",
-          "stop": "2027-01-01T11:05:31-06:00",
-          "description": "Serial killer is genetically mutated in car wreck on the way to his execution. After which, he becomes a murdering snowman hell-bent on revenge for the sheriff who caught him."
+          "title": "The Million Dollar Duck",
+          "start": "2027-01-01T09:12:53-06:00",
+          "stop": "2027-01-01T10:42:26-06:00",
+          "description": "To save it from being put to death, Professor Albert Dooley takes home a dumb duck from the research laboratory, which accidentally was exposed to X-rays. At home he discovers that it now lays golden eggs. Since he's broke all the time, his family welcomes this new source of income greatly, and tries to keep it secret. But their greedy neighbors become suspicious."
+        },
+        {
+          "title": "GoodFellas",
+          "start": "2027-01-01T10:42:26-06:00",
+          "stop": "2027-01-01T13:08:40-06:00",
+          "description": "Henry Hill recounts his life in the mob, from his teenage years to his eventual downfall. Immersed in organized crime, he experiences wealth, power, and violence alongside friends Jimmy Conway and Tommy DeVito. The film blends crime, drama, and dark humor, exploring loyalty, ambition, betrayal, and the consequences of criminal life. Themes of family, morality, and the fleeting nature of power underpin the story."
         }
       ],
       "logo": "logos/3.png"
@@ -197,88 +203,109 @@ window.GUIDE_DATA = {
       "name": "Sitcoms",
       "programmes": [
         {
-          "title": "MacGyver",
-          "start": "2027-01-01T04:40:08-06:00",
-          "stop": "2027-01-01T05:28:28-06:00",
-          "episode_title": "Fire and Ice",
-          "description": "An insurance investigator friend of MacGyver's is killed by a diamond thief with diplomatic immunity. Nikki Carpenter, the friend's sister, is teamed up with Macgyver against his wishes to get the diplomat deported."
+          "title": "Cheers",
+          "start": "2027-01-01T04:57:05-06:00",
+          "stop": "2027-01-01T05:22:04-06:00",
+          "episode_title": "The Stork Brings a Crane",
+          "description": "Lilith spoils Rebecca's elaborately planned celebration of Cheers' 100th anniversary by going into labor."
         },
         {
-          "title": "MacGyver",
-          "start": "2027-01-01T05:28:28-06:00",
-          "stop": "2027-01-01T06:16:15-06:00",
-          "episode_title": "GX-1",
-          "description": "Mac and Nikki race to recover equipment from a downed experimental plane before the Soviets, who are using a psychic to guide them to the wreckage."
+          "title": "Coupling",
+          "start": "2027-01-01T05:22:04-06:00",
+          "stop": "2027-01-01T05:51:59-06:00",
+          "episode_title": "The Man with Two Legs",
+          "description": "Jeff finally gets to speak to Chrissy, the woman on the train whose leg he has been fancying for days, and tells her that he only has one leg, a lie which becomes ever harder to undo. Meanwhile, Sally is dating a \"surgeon\" called David, and Jeff wonders whether it would be easier."
         },
         {
-          "title": "Home Improvement",
-          "start": "2027-01-01T06:16:15-06:00",
-          "stop": "2027-01-01T06:40:44-06:00",
-          "episode_title": "To Build or Not to Build",
-          "description": "Mother's Day is approaching and Tim wants to prove to Jill that he and the boys can actually buy something from the heart. Tim presents Binford products that clear drains and toilet clogs; surprisingly, there is no catastrophe. Tim demonstrates how to pour a concrete foundation."
-        },
-        {
-          "title": "Home Improvement",
-          "start": "2027-01-01T06:40:44-06:00",
-          "stop": "2027-01-01T07:05:11-06:00",
-          "episode_title": "Birth of a Hot Rod",
-          "description": "Tim's project hot rod is finally in the stage where he can see if it starts up. It doesn't. Tim takes a break. Jill wants him to fix a doorknob, the burner on the stove, the gas line and the ice dispenser. Tim keeps postponing them all because of the hot rod."
+          "title": "Coupling",
+          "start": "2027-01-01T05:51:59-06:00",
+          "stop": "2027-01-01T06:22:05-06:00",
+          "episode_title": "My Dinner in Hell",
+          "description": "After watching an embarrassing program on TV with Susan, Steve bumps into his dream celebrity, Mariella Frostrup, in the bar, but it is not the dream encounter he might like, as she pours her drink down his trousers. Jane and Sally's attempt to make friends with her get him into more trouble as he then has to have dinner with Susan's liberal-minded parents, which turns into a nightmare as misunderstandings multiply."
         },
         {
           "title": "The King of Queens",
-          "start": "2027-01-01T07:05:11-06:00",
-          "stop": "2027-01-01T07:27:44-06:00",
-          "episode_title": "Oxy Moron",
-          "description": "When Doug's first instinct is to use an oxygen mask - released accidentally during a plane landing - for himself instead of allowing Carrie to use it, she is upset, and he tries to prove that he would be willing to risk his life to save her. Spence looks for a new place to live when his rent is raised again and is surprised when Danny doesn't want to live with him."
+          "start": "2027-01-01T06:22:05-06:00",
+          "stop": "2027-01-01T06:45:37-06:00",
+          "episode_title": "Ovary Action",
+          "description": "It's Christmas and Carrie gets another negative pregnancy test. So Doug and her go to a fertility doctor and they find out the reason they are having trouble is because Carrie only has one ovary working. The doctor also tells them that they have a few fertile days coming so they should get going. The only problem is Doug's parents are coming to visit for the holiday."
         },
         {
           "title": "The King of Queens",
-          "start": "2027-01-01T07:27:44-06:00",
-          "stop": "2027-01-01T07:51:16-06:00",
-          "episode_title": "Depo Man",
-          "description": "Carrie's boss requests her to get Doug to be an expert witness in a court case, however, Carrie feels unsure on how he will do. Spence and Danny have a house warming party to celebrate their moving in together. Danny meets Holly, and he wants to ask to take her out on a date, but Spence asserts that he shouldn't."
+          "start": "2027-01-01T06:45:37-06:00",
+          "stop": "2027-01-01T07:09:09-06:00",
+          "episode_title": "Food Fight",
+          "description": "Carrie gets jealous when Spence's new girlfriend, Becky, recruits Doug to test her homework for the Culinary Institute."
         },
         {
-          "title": "MacGyver",
-          "start": "2027-01-01T07:51:16-06:00",
-          "stop": "2027-01-01T08:39:19-06:00",
-          "episode_title": "To Be a Man",
-          "description": "In Afghanistan, wounded and hunted by the Soviets, MacGyver is given refuge by an Afghan woman and her son. But they are themselves at the mercy of an Afghan thug, who will kill MacGyver if he finds him at his woman."
+          "title": "Entourage",
+          "start": "2027-01-01T07:09:09-06:00",
+          "stop": "2027-01-01T07:37:36-06:00",
+          "episode_title": "Gotta Look Up to Get Down",
+          "description": "Vince gets a taste of the fashion world when he agrees to do a Dolce \u0026 Gabbana photo shoot with a gorgeous supermodel. Ari pays his respects at a funeral while he tries to work a deal for Vince."
         },
         {
-          "title": "MacGyver",
-          "start": "2027-01-01T08:39:19-06:00",
-          "stop": "2027-01-01T09:26:27-06:00",
-          "episode_title": "Ugly Duckling",
-          "description": "A 15-year-old genius accidentally hacks into a defective missile guidance system and attracts the attention of both the FBI and some black marketeers, who think that she may fix it for them. It's up to MacGyver to save her from being kidnapped by either side."
+          "title": "Entourage",
+          "start": "2027-01-01T07:37:36-06:00",
+          "stop": "2027-01-01T08:02:12-06:00",
+          "episode_title": "First Class Jerk",
+          "description": "Turtle meets Jamie-Lynn Sigler on a plane. Turtle and Jamie-Lynn Sigler make out on the plane and the guys don't believe him. Ari learns that Amanda Daniels is trying to take over the studio head job if Ari doesn't take it. Ari eventually gets Dana Gordon to take over as head of the studio."
         },
         {
-          "title": "Cheers",
-          "start": "2027-01-01T09:26:27-06:00",
-          "stop": "2027-01-01T09:51:53-06:00",
-          "episode_title": "Dance, Diane, Dance",
-          "description": "Frasier's effort to lighten a dance instructor's harsh criticism of Diane's efforts backfires when she decides to audition for the Boston Ballet."
+          "title": "The IT Crowd",
+          "start": "2027-01-01T08:02:12-06:00",
+          "stop": "2027-01-01T08:26:46-06:00",
+          "episode_title": "The Final Countdown",
+          "description": "Moss ends up becoming a celebrity after he beats all the records on a popular daytime quiz show. Roy tries to explain to an old mate after being mistaken for a window cleaner. Jen finds herself pre-occupied with Douglas' secret head of department meetings."
         },
         {
-          "title": "Cheers",
-          "start": "2027-01-01T09:51:53-06:00",
-          "stop": "2027-01-01T10:17:38-06:00",
-          "episode_title": "Chambers vs. Malone",
-          "description": "Sam proposes to Diane again and ends up charged with assault and battery when she turns him down again."
-        },
-        {
-          "title": "Coach",
-          "start": "2027-01-01T10:17:38-06:00",
-          "stop": "2027-01-01T10:41:52-06:00",
-          "episode_title": "I Hate Barbara",
-          "description": "Hayden regrets his honesty when he tells Christine he hates her friend."
+          "title": "The IT Crowd",
+          "start": "2027-01-01T08:26:46-06:00",
+          "stop": "2027-01-01T08:50:46-06:00",
+          "episode_title": "Something Happened",
+          "description": "Douglas falls under the spell of a crazy mystic, and Jen falls under the spell of a geeky keyboard player. Moss finds it all most entertaining and worthy of popcorn. Meanwhile, Roy is forced to sue his masseur for sexual harassment."
         },
         {
           "title": "Coach",
-          "start": "2027-01-01T10:41:52-06:00",
-          "stop": "2027-01-01T11:06:10-06:00",
-          "episode_title": "Loonstruck",
-          "description": "The call of the loon forebodes more than Hayden expected when he agrees to speak at Burleigh's Fraternal Order of the Loon."
+          "start": "2027-01-01T08:50:46-06:00",
+          "stop": "2027-01-01T09:15:42-06:00",
+          "episode_title": "Dauber's Got a Girl",
+          "description": "Hayden feuds with the girls' basketball coach, Dauber's new flame."
+        },
+        {
+          "title": "Coach",
+          "start": "2027-01-01T09:15:42-06:00",
+          "stop": "2027-01-01T09:40:15-06:00",
+          "episode_title": "Bring Me the Head of Stuart Rosebrock (1)",
+          "description": "Hayden unwittingly splits Kelly and Stuart when he reluctantly accepts a dinner invitation and enjoys the floor show supplied by the bickering couple."
+        },
+        {
+          "title": "Spin City",
+          "start": "2027-01-01T09:40:15-06:00",
+          "stop": "2027-01-01T10:03:13-06:00",
+          "episode_title": "Klumageddon (1)",
+          "description": "Mike is tested when Nikki is out sick and the mayor hires his ex, Heidi Klum, to help publicize the new animal rights campaign. Meanwhile, the mayor and Paul try to inject some humor into their press conferences. When Mike accidentally tells Nikki that even though Heidi came onto him, he had feelings for her and still turned her down, she walks out."
+        },
+        {
+          "title": "Spin City",
+          "start": "2027-01-01T10:03:13-06:00",
+          "stop": "2027-01-01T10:26:12-06:00",
+          "episode_title": "Klumageddon (2)",
+          "description": "Mike's well-meant discretion and Nikkis's jealous spying lead to her wrongly assuming he cheats on her with Heidi, hence she dumps him 'first' and everyone is miserable until the truth comes out. James outclasses Paul in giving Stacey innocent, yet erotic massages. Seeing Heidi reward kindness to animals, Stuart first pretends to be rags's owner, then offers the mutt to her, but Carter finds their trail."
+        },
+        {
+          "title": "Cheers",
+          "start": "2027-01-01T10:26:12-06:00",
+          "stop": "2027-01-01T10:51:04-06:00",
+          "episode_title": "The Improbable Dream (1)",
+          "description": "Just as Rebecca fears for her sanity because of the erotic dreams she's been having about Sam, multi-millionaire Robin Colcord sweeps her off her feet."
+        },
+        {
+          "title": "Cheers",
+          "start": "2027-01-01T10:51:04-06:00",
+          "stop": "2027-01-01T11:16:03-06:00",
+          "episode_title": "The Improbable Dream (2)",
+          "description": "Just as Rebecca fears for her sanity because of the erotic dreams she's been having about Sam, she's swept off her feet by multi-millionaire Robin Colcord."
         }
       ],
       "logo": "logos/5.png"
@@ -289,109 +316,88 @@ window.GUIDE_DATA = {
       "name": "Kidz!",
       "programmes": [
         {
-          "title": "Pokémon",
-          "start": "2027-01-01T04:30:16-06:00",
-          "stop": "2027-01-01T04:52:29-06:00",
-          "episode_title": "The Bonds of Mega Evolution!",
-          "description": "Korrina and Lucario are on Pomace Mountain with our heroes, where they learn more about Mega Evolution in a most unexpected way!"
+          "title": "The Nightmare Before Christmas",
+          "start": "2027-01-01T04:12:28-06:00",
+          "stop": "2027-01-01T05:26:27-06:00",
+          "description": "Jack Skellington, the pumpkin king of Halloween Town, is bored with doing the same thing every year for Halloween. One day he stumbles into Christmas Town, and is so taken with the idea of Christmas that he tries to get the resident bats, ghouls, and goblins of Halloween Town to help him put on Christmas instead of Halloween -- but alas, they can't get it quite right."
         },
         {
           "title": "Looney Tunes",
-          "start": "2027-01-01T04:52:29-06:00",
-          "stop": "2027-01-01T05:00:35-06:00",
-          "episode_title": "Episode 11"
+          "start": "2027-01-01T05:26:27-06:00",
+          "stop": "2027-01-01T05:35:38-06:00",
+          "episode_title": "Episode 10"
         },
         {
           "title": "Looney Tunes",
-          "start": "2027-01-01T05:00:35-06:00",
-          "stop": "2027-01-01T05:07:53-06:00",
-          "episode_title": "Episode 12"
+          "start": "2027-01-01T05:35:38-06:00",
+          "stop": "2027-01-01T05:43:34-06:00",
+          "episode_title": "Episode 1"
         },
         {
           "title": "Pokémon",
-          "start": "2027-01-01T05:07:53-06:00",
-          "stop": "2027-01-01T05:30:00-06:00",
-          "episode_title": "Throwing in the Noctowl",
-          "description": "Ash and friends are on a plane back to Olivine City when they get caught in a terrible storm that also sweeps up Team Rocket's balloon! They'll have to work together to land safely...but can they manage it?"
+          "start": "2027-01-01T05:43:34-06:00",
+          "stop": "2027-01-01T06:05:50-06:00",
+          "episode_title": "Ash Versus the Champion!",
+          "description": "As our heroes prepare to leave Nimbasa City, they bump into Ash's rival Trip, who introduces them to someone they had only dreamed of meeting!"
         },
         {
           "title": "Pokémon",
-          "start": "2027-01-01T05:30:00-06:00",
-          "stop": "2027-01-01T05:52:24-06:00",
-          "episode_title": "Nerves of Steelix!",
-          "description": "After several interruptions, including yet another Team Rocket scheme, Ash's battle against Jasmine at the Olivine Gym is finally getting under way!"
-        },
-        {
-          "title": "Pokémon Chronicles",
-          "start": "2027-01-01T05:52:24-06:00",
-          "stop": "2027-01-01T06:13:02-06:00",
-          "episode_title": "Episode 19"
-        },
-        {
-          "title": "Pokémon Chronicles",
-          "start": "2027-01-01T06:13:02-06:00",
-          "stop": "2027-01-01T06:33:52-06:00",
-          "episode_title": "Episode 20"
+          "start": "2027-01-01T06:05:50-06:00",
+          "stop": "2027-01-01T06:28:06-06:00",
+          "episode_title": "A Maractus Musical!",
+          "description": "On their way to Driftveil City, our heroes meet an enterprising young man with three dedicated friends and a dream!"
         },
         {
           "title": "Pokémon",
-          "start": "2027-01-01T06:33:52-06:00",
-          "stop": "2027-01-01T06:56:08-06:00",
-          "episode_title": "An Amazing Aerial Battle!",
-          "description": "Not only is the Mistralton City Gym Jet Badge on the line, but the Gym Leader's method of battling as well!"
+          "start": "2027-01-01T06:28:06-06:00",
+          "stop": "2027-01-01T06:50:10-06:00",
+          "episode_title": "Machoke, Machoke Man!",
+          "description": "After receiving the medicine in Cianwood City, our heroes soon discover the Gym Leader training hard with his Machoke. It's only a matter of time before Ash decides to go toe to toe with Chuck's Fighting-type Pokémon!"
         },
         {
           "title": "Pokémon",
-          "start": "2027-01-01T06:56:08-06:00",
-          "stop": "2027-01-01T07:18:24-06:00",
-          "episode_title": "Climbing the Tower of Success!",
-          "description": "After reuniting with two old friends, our heroes prepare to participate in a competition that takes making a wish to a higher level!"
+          "start": "2027-01-01T06:50:10-06:00",
+          "stop": "2027-01-01T07:12:35-06:00",
+          "episode_title": "Around the Whirlpool",
+          "description": "In a scuffle with Team Rocket, Ash and friends are thrown from the ship bearing them to the Whirl Islands! Can they escape the powerful whirlpools that threaten to drag them down?"
         },
         {
-          "title": "Bedknobs and Broomsticks",
-          "start": "2027-01-01T07:18:24-06:00",
-          "stop": "2027-01-01T09:10:21-06:00",
-          "description": "An apprentice witch, three kids, and a cynical magician conman search for the missing component to a magic spell to be used in the defense of Britain in World War II."
-        },
-        {
-          "title": "Pokémon",
-          "start": "2027-01-01T09:10:21-06:00",
-          "stop": "2027-01-01T09:32:44-06:00",
-          "episode_title": "A Fan with a Plan",
-          "description": "May prepares to enter her first contest open only to ribbon holders, but remains confident despite seeing the contest favorite and his powerful Masquerain."
+          "title": "Snow White and the Seven Dwarfs",
+          "start": "2027-01-01T07:12:35-06:00",
+          "stop": "2027-01-01T08:37:01-06:00",
+          "description": "A beautiful girl, Snow White, takes refuge in the forest in the house of seven dwarfs to hide from her stepmother, the wicked Queen. The Queen is jealous because she wants to be known as \"the fairest in the land,\" and Snow White's beauty surpasses her own."
         },
         {
           "title": "Pokémon",
-          "start": "2027-01-01T09:32:44-06:00",
-          "stop": "2027-01-01T09:55:07-06:00",
-          "episode_title": "Cruisin' for a Losin?",
-          "description": "May decides to use Bulbasaur in the Rubello Town Contest. Will its lack of experience cost her a ribbon?"
+          "start": "2027-01-01T08:37:01-06:00",
+          "stop": "2027-01-01T09:00:37-06:00",
+          "episode_title": "Tanks a Lot!",
+          "description": "Team Rocket's most recent super vehicle, the Arbotank, is their ticket to world domination."
+        },
+        {
+          "title": "Pokémon",
+          "start": "2027-01-01T09:00:37-06:00",
+          "stop": "2027-01-01T09:24:11-06:00",
+          "episode_title": "Charizard's Burning Ambitions",
+          "description": "On their travels, Ash, Misty and Brock, meets a trainer that take them to the Charizific Valley, a place where wild Charizards battle each other to become stronger. Ash's Charizard realize that he isn't so unbeatable as he once though and want to stay and become stronger, but the wild Charizards refuse to take him in before he can prove his strength."
+        },
+        {
+          "title": "Herbie Rides Again",
+          "start": "2027-01-01T09:24:11-06:00",
+          "stop": "2027-01-01T10:49:58-06:00",
+          "description": "The living Volkswagen Beetle helps an old lady protect her home from a corrupt developer."
         },
         {
           "title": "Looney Tunes",
-          "start": "2027-01-01T09:55:07-06:00",
-          "stop": "2027-01-01T10:03:17-06:00",
-          "episode_title": "Episode 2"
+          "start": "2027-01-01T10:49:58-06:00",
+          "stop": "2027-01-01T10:57:47-06:00",
+          "episode_title": "Episode 14"
         },
         {
           "title": "Looney Tunes",
-          "start": "2027-01-01T10:03:17-06:00",
-          "stop": "2027-01-01T10:11:13-06:00",
-          "episode_title": "Episode 3"
-        },
-        {
-          "title": "Pokémon",
-          "start": "2027-01-01T10:11:13-06:00",
-          "stop": "2027-01-01T10:34:54-06:00",
-          "episode_title": "Hypno's Naptime",
-          "description": "Satoshi and his friends arrive at a town where many of the town's children are disappearing. They discover that a Sleeper, a hypnotic Pokémon is responsible. Adults in the town have come to help their insomnia by being put to sleep by Sleeper. However there is a side effect, making the children think they are different Pokémon and run away and put real Pokémon to sleep."
-        },
-        {
-          "title": "Pokémon",
-          "start": "2027-01-01T10:34:54-06:00",
-          "stop": "2027-01-01T10:58:35-06:00",
-          "episode_title": "Pokémon Fashion Flash",
-          "description": "The Rocket-Dan plans a scheme to steal many Pokémon by opening a grooming shop. Satoshi and his friends meet Yuki, a famous Pokémon breeder. In the end, Takeshi gains a Rokon when Yuki tells him to look after it as she goes off to learn more about Pokémon breeding."
+          "start": "2027-01-01T10:57:47-06:00",
+          "stop": "2027-01-01T11:05:58-06:00",
+          "episode_title": "Episode 15"
         }
       ],
       "logo": "logos/11.png"
@@ -402,108 +408,151 @@ window.GUIDE_DATA = {
       "name": "Tweenz",
       "programmes": [
         {
-          "title": "Beast Wars: Transformers",
-          "start": "2027-01-01T04:40:31-06:00",
-          "stop": "2027-01-01T05:03:21-06:00",
-          "episode_title": "Coming of the Fuzors (1)",
-          "description": "A new breed of transformer, robots with two animals mixed together when in beast form."
-        },
-        {
-          "title": "Adventure Time",
-          "start": "2027-01-01T05:03:21-06:00",
-          "stop": "2027-01-01T05:16:12-06:00",
-          "episode_title": "The Duke",
-          "description": "In \"The Duke\", Finn and Jake accidentally turns Princess Bubblegum green and bald, and faces a moral quandary - admit to the crime or allow the Duke of Nuts to take the fall. In \"Donny\", Finn and Jake try to reform a bullying ogre, but realize that their good deed has unexpected consequences."
-        },
-        {
-          "title": "Adventure Time",
-          "start": "2027-01-01T05:16:12-06:00",
-          "stop": "2027-01-01T05:29:05-06:00",
-          "episode_title": "Freak City",
-          "description": "After being transformed into a foot, Finn joins forces with a band of misfits to make things right."
-        },
-        {
-          "title": "Surf Ninjas",
-          "start": "2027-01-01T05:29:05-06:00",
-          "stop": "2027-01-01T06:56:54-06:00",
-          "description": "Two Asian-American \"surfer-dude\" brothers discover they are the long lost princes from a China Sea Island. Part of their inheritance includes magically-induced martial arts prowess and seeing the future. Using their new powers, they act to overthrow the island's current dictator, a despotic madman with a metal face!"
-        },
-        {
-          "title": "Adventure Time",
-          "start": "2027-01-01T06:56:54-06:00",
-          "stop": "2027-01-01T07:09:34-06:00",
-          "episode_title": "Belly of the Beast",
-          "description": "In order to cure the stomach ache of a giant, Finn and Jake must break up a party happening in his belly."
-        },
-        {
-          "title": "Adventure Time",
-          "start": "2027-01-01T07:09:34-06:00",
-          "stop": "2027-01-01T07:22:16-06:00",
-          "episode_title": "The Limit",
-          "description": "On a mission to save soldiers of the Hot Dog Princess, Finn and Jake go inside a massive maze where wishes can be granted and where Jake's stretching powers are pushed to their limits."
-        },
-        {
-          "title": "Scooby-Doo! Mystery Incorporated",
-          "start": "2027-01-01T07:22:16-06:00",
-          "stop": "2027-01-01T07:45:57-06:00",
-          "episode_title": "The Night the Clown Cried",
-          "description": "Mystery Inc. has disbanded. Crystal Cove is attacked by a Man-Baby called Crybaby Clown. Mayor Nettles is approached by a mysterious figure who gives her the files on Mystery Inc. while stating that she has to get Mystery Inc. back together."
-        },
-        {
-          "title": "Scooby-Doo! Mystery Incorporated",
-          "start": "2027-01-01T07:45:57-06:00",
-          "stop": "2027-01-01T08:09:33-06:00",
-          "episode_title": "The House of the Nightmare Witch",
-          "description": "Velma and Hot Dog Water go to Russia on a mission for Mr E, and bring back an old house which springs legs and runs rampage over town. Meanwhile the gang are looking to replace Daphne and Velma suggests Hot Dog Water."
-        },
-        {
-          "title": "Star Wars: The Clone Wars",
-          "start": "2027-01-01T08:09:33-06:00",
-          "stop": "2027-01-01T08:33:03-06:00",
-          "episode_title": "Cloak of Darkness",
-          "description": "Ahsoka and Jedi Master Luminara escort the captured notorious Separatist leader Nute Gunray to Coruscant so he can stand trial for his crimes. However, they are unaware that Count Dooku has sent his assassin, Asajj Ventress, to free their captive. With the help of Senate Commandos, the Jedi have to thwart Ventress's efforts to free their prisoner, despite the traitorous plans of Senate Guard Captain Argyus."
-        },
-        {
-          "title": "Star Wars: The Clone Wars",
-          "start": "2027-01-01T08:33:03-06:00",
-          "stop": "2027-01-01T08:57:25-06:00",
-          "episode_title": "Lair of Grievous",
-          "description": "Kit Fisto is on the trail of the recently escaped Nute Gunray and joins up with his former Padawan Nahdar Vebb on the remote planet of Vassek. Unknown to them, they are entering the lair of General Grievous, who is being tested in his abilities by Count Dooku after a series of disappointments in battle."
-        },
-        {
           "title": "Batman: The Animated Series",
-          "start": "2027-01-01T08:57:25-06:00",
-          "stop": "2027-01-01T09:20:44-06:00",
-          "episode_title": "What Is Reality?",
-          "description": "To prove that he has a superior mind, the Riddler lures Batman into a contest inside a virtual reality computer game."
+          "start": "2027-01-01T04:38:34-06:00",
+          "stop": "2027-01-01T05:01:51-06:00",
+          "episode_title": "The Worry Men",
+          "description": "Wealthy socialite Veronica Vreeland returns from Central America bringing tiny handmade dolls for all her friends—but the dolls are controlled by the Mad Hatter."
         },
         {
-          "title": "Batman: The Animated Series",
-          "start": "2027-01-01T09:20:44-06:00",
-          "stop": "2027-01-01T09:44:00-06:00",
-          "episode_title": "The Laughing Fish",
-          "description": "The Joker becomes enraged when the Gotham copyright office rejects his demand for a copyright for his grinning Joker fish."
+          "title": "Adventure Time",
+          "start": "2027-01-01T05:01:51-06:00",
+          "stop": "2027-01-01T05:14:30-06:00",
+          "episode_title": "All the Little People",
+          "description": "Finn receives a bag full of miniature versions of his friends."
+        },
+        {
+          "title": "Adventure Time",
+          "start": "2027-01-01T05:14:30-06:00",
+          "stop": "2027-01-01T05:27:11-06:00",
+          "episode_title": "Jake the Dad",
+          "description": "Jake's a daddy, but being a father and keeping his rainicorn pups from killing themselves or each other is a lot harder than he imagined."
         },
         {
           "title": "Star Wars: The Clone Wars",
-          "start": "2027-01-01T09:44:00-06:00",
-          "stop": "2027-01-01T10:07:14-06:00",
-          "episode_title": "Sacrifice",
-          "description": "After many grueling trials, Yoda next travels to the ancient Sith home world of Moraband, where he must face an ancient evil determined to rule the galaxy."
+          "start": "2027-01-01T05:27:11-06:00",
+          "stop": "2027-01-01T05:50:19-06:00",
+          "episode_title": "The Box",
+          "description": "The disguised Obi-Wan accompanies Cad Bane and Moralo Eval to Serenno, where they enlist in a brutal competition with other bounty hunters from around the galaxy to determine who will participate in a plot to kidnap the Chancellor."
         },
         {
           "title": "Star Wars: The Clone Wars",
-          "start": "2027-01-01T10:07:14-06:00",
-          "stop": "2027-01-01T10:32:00-06:00",
-          "episode_title": "The Bad Batch",
-          "description": "The clones look to uncover the source of the Separatists' strategies...and bring in an elite squad called the Bad Batch."
+          "start": "2027-01-01T05:50:19-06:00",
+          "stop": "2027-01-01T06:13:13-06:00",
+          "episode_title": "Crisis on Naboo",
+          "description": "The Chancellor travels to Naboo to preside over a public ceremony, guarded by Jedi Knights. Dooku and his bounty hunters -- including an undercover Obi-Wan Kenobi -- launch their kidnapping plot."
         },
         {
           "title": "The Three Stooges",
-          "start": "2027-01-01T10:32:00-06:00",
-          "stop": "2027-01-01T10:49:30-06:00",
-          "episode_title": "We Want Our Mummy",
-          "description": "The stooges go to Egypt in search of the mummy of king Rootin-Tootin for which a museum will pay a $5000 prize. They wind up in the mummy's tomb where they are harassed by some bad guys after the same objective. The villains, who have kidnapped a professor from the museum, want the jewels buried inside the mummy. When Curly accidentally destroys the mummy, Moe and Larry wrap him in bandages to fool the bad guys. They manage to rescue the professor and retrieve the real mummy of Rootin-Tootin who turns out to have been a midget"
+          "start": "2027-01-01T06:13:13-06:00",
+          "stop": "2027-01-01T06:31:24-06:00",
+          "episode_title": "Movie Maniacs",
+          "description": "The Stooges arrive in Hollywood hoping to make it in the movie business (\"There must be a couple a hundred guys in Hollywood who don't know anything about making movies, three more ain't gonna make any difference\".) They sneak into a movie studio where they are mistaken for three new executives who were due to arrive. After taking over production of a movie, causing the director and cast to walk off, Moe takes over as director, with Larry and Curley as the leading man and lady. When the real executives send a telegram explaining why they haven't arrived, the Stooges must leave on the run."
+        },
+        {
+          "title": "The Three Stooges",
+          "start": "2027-01-01T06:31:24-06:00",
+          "stop": "2027-01-01T06:50:46-06:00",
+          "episode_title": "Half Shot Shooters",
+          "description": "The stooges are discharged from the army after WW I, and promptly administer some revenge to their mean sergeant. Years later they wind up in the army again, and of course the same sergeant is their superior. The sergeant plays various tricks on them, and when the stooges go crazy with a cannon, blowing up a house, a bridge, and a smoke stack, and the Admiral's flagship, he blows them up."
+        },
+        {
+          "title": "Adventure Time",
+          "start": "2027-01-01T06:50:46-06:00",
+          "stop": "2027-01-01T07:14:17-06:00",
+          "episode_title": "The More You Moe, The Moe You Know (1)",
+          "description": "On BMO's birthday, Moe comes to visit and give BMO a special birthday mission. But while BMO is away, Moe begins to overstay his welcome at the tree house."
+        },
+        {
+          "title": "Adventure Time",
+          "start": "2027-01-01T07:14:17-06:00",
+          "stop": "2027-01-01T07:26:19-06:00",
+          "episode_title": "Summer Showers",
+          "description": "Viola tries to get a part in LSP's play, but gets made into LSP's personal assistant instead."
+        },
+        {
+          "title": "The Three Stooges",
+          "start": "2027-01-01T07:26:19-06:00",
+          "stop": "2027-01-01T07:44:51-06:00",
+          "episode_title": "Beer Barrel Polecats",
+          "description": "The stooges make a whole batch of homemade beer, but get tossed in jail when Curly sells some to a cop. Their minor indiscretion turns into a forty year sentence when a keg of beer Curly has hidden under his coat explodes while the boys are being photographed. In prison the stooges get into more trouble with the warden and wind on the rockpile when they try to escape. Released as old men with long gray beards, the first thing Curly wants is a bottle of beer."
+        },
+        {
+          "title": "The Three Stooges",
+          "start": "2027-01-01T07:44:51-06:00",
+          "stop": "2027-01-01T08:03:10-06:00",
+          "episode_title": "A Bird in the Head",
+          "description": "The stooges are working as paperhangers in the home of Professor Panzer, a mad scientist looking for a brain to use in his experiments. The professor wants to put a human brain into a gorilla but has trouble finding a brain small enough, which leads him to select Curly (for obvious reasons) as the perfect donor. The stooges manage to foil the madman with the help of the Gorilla who befriends Curly."
+        },
+        {
+          "title": "Beast Wars: Transformers",
+          "start": "2027-01-01T08:03:10-06:00",
+          "stop": "2027-01-01T08:25:50-06:00",
+          "episode_title": "Call of the Wild",
+          "description": "The Predacons steal the Maximals' rectifier-coil, leaving the Axalon without Energon shielding. Forced to remain in beastmode, the Maximals' mentality becomes closer and closer to that of their organic counterparts."
+        },
+        {
+          "title": "Beast Wars: Transformers",
+          "start": "2027-01-01T08:25:50-06:00",
+          "stop": "2027-01-01T08:48:30-06:00",
+          "episode_title": "Dark Voyage",
+          "description": "Four of the Maximals are caught in an energon explosion, damaging their optical sensors. Effectively blind, the Maximals must use their beast senses to help them find their way back to base. If they don't get back fast, they'll die from energon contamination."
+        },
+        {
+          "title": "Adventure Time",
+          "start": "2027-01-01T08:48:30-06:00",
+          "stop": "2027-01-01T09:01:09-06:00",
+          "episode_title": "It Came from the Nightosphere",
+          "description": "Marceline's evil father goes on a soul-sucking rampage after Finn and Marceline accidentally release him from the Nightosphere."
+        },
+        {
+          "title": "Adventure Time",
+          "start": "2027-01-01T09:01:09-06:00",
+          "stop": "2027-01-01T09:13:49-06:00",
+          "episode_title": "The Eyes",
+          "description": "Finn and Jake try to rid themselves of a weird horse that creeps them out."
+        },
+        {
+          "title": "Star Wars: The Clone Wars",
+          "start": "2027-01-01T09:13:49-06:00",
+          "stop": "2027-01-01T09:38:14-06:00",
+          "episode_title": "A Distant Echo",
+          "description": "Anakin Skywalker, Rex and the Bad Batch make a shocking discovery in Shako Minor."
+        },
+        {
+          "title": "Star Wars: The Clone Wars",
+          "start": "2027-01-01T09:38:14-06:00",
+          "stop": "2027-01-01T09:57:31-06:00",
+          "episode_title": "On the Wings of Keeradaks",
+          "description": "After their escape, Anakin Skywalker and the clones defend a local village."
+        },
+        {
+          "title": "Adventure Time",
+          "start": "2027-01-01T09:57:31-06:00",
+          "stop": "2027-01-01T10:10:12-06:00",
+          "episode_title": "The Pods",
+          "description": "Finn and Jake discover a box containing three beans. Planting them causes three pods to grow. Two of them are good and one is evil, but which is which?"
+        },
+        {
+          "title": "Adventure Time",
+          "start": "2027-01-01T10:10:12-06:00",
+          "stop": "2027-01-01T10:22:53-06:00",
+          "episode_title": "The Silent King",
+          "description": "After defeating a evil king of goblins, Finn finds himself crowned as their new king. Unfortunately, he's unable to do anything for them due to the rules of the previous king including defending the goblins from the previous king."
+        },
+        {
+          "title": "Robotech",
+          "start": "2027-01-01T10:22:53-06:00",
+          "stop": "2027-01-01T10:47:31-06:00",
+          "episode_title": "The Hunters",
+          "description": "Rolf Emerson leads the Tactical Armored Space Corp into battle with the Robotech Masters. A new Robotech device, born in the convoluted mind of Corporal Louie Nichols, is pirated by the Military Police for use as a tactical weapon! Resentment is cast aside, as the anticipation of the battle begins to affect the 15th Squad of the Tactical Armored Corp."
+        },
+        {
+          "title": "Robotech",
+          "start": "2027-01-01T10:47:31-06:00",
+          "stop": "2027-01-01T11:12:15-06:00",
+          "episode_title": "Mind Games",
+          "description": "A battle rages between the Robotech Masters and the entire interstellar fleet of the United Earth Government! It is a crucial battle, which could decide the fate of the two civilizations. Utilizing advanced weaponry, and fighting with renewed vigor, the stage is set for a battle royale."
         }
       ],
       "logo": "logos/12.png"
@@ -514,34 +563,34 @@ window.GUIDE_DATA = {
       "name": "Holidays",
       "programmes": [
         {
-          "title": "The Santa Clause 2",
-          "start": "2027-01-01T03:34:41-06:00",
-          "stop": "2027-01-01T05:15:42-06:00",
-          "description": "Better watch out! The big guy in red is coming to town once again. This time, Scott Calvin -- also known as Santa Claus -- finds out there's an obscure clause in his contract requiring him to take on a wife. He has to leave the North Pole to fulfill his obligations, or else he'll be forced to give up his Yuletide gig."
+          "title": "Four Christmases",
+          "start": "2027-01-01T04:42:24-06:00",
+          "stop": "2027-01-01T06:11:51-06:00",
+          "description": "Brad and Kate have made something of an art form out of avoiding their families during the holidays, but this year their foolproof plan is about go bust -- big time. Stuck at the city airport after all departing flights are canceled, the couple is embarrassed to see their ruse exposed to the world by an overzealous television reporter. Now, Brad and Kate are left with precious little choice other than to swallow their pride and suffer the rounds."
         },
         {
-          "title": "Melody Time",
-          "start": "2027-01-01T05:15:42-06:00",
-          "stop": "2027-01-01T06:28:57-06:00",
-          "description": "In the grand tradition of Disney's great musical classics, Melody Time features seven timeless stories, each enhanced with high-spirited music and unforgettable characters. You'll be sure to tap your toes and clap your hands in this witty feast for the eyes and ears."
+          "title": "Winnie the Pooh: A Very Merry Pooh Year",
+          "start": "2027-01-01T06:11:51-06:00",
+          "stop": "2027-01-01T07:13:56-06:00",
+          "description": "It's Christmastime in the Hundred Acre Wood and all of the gang is getting ready with presents and decorations. The gang makes a list of what they want for Christmas and send it to Santa Claus - except that Pooh forgot to ask for something. So he heads out to retrieve the letter and get it to Santa by Christmas...which happens to be tomorrow!"
         },
         {
-          "title": "Miracle on 34th Street",
-          "start": "2027-01-01T06:28:57-06:00",
-          "stop": "2027-01-01T08:06:16-06:00",
-          "description": "After a divorced New York mother hires a nice old man to play Santa Claus at Macy's, she is startled by his claim to be the genuine article. When his sanity is questioned, a lawyer defends him in court by arguing that he's not mistaken."
+          "title": "White Christmas",
+          "start": "2027-01-01T07:13:56-06:00",
+          "stop": "2027-01-01T09:14:52-06:00",
+          "description": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act."
         },
         {
-          "title": "A Christmas Carol",
-          "start": "2027-01-01T08:06:16-06:00",
-          "stop": "2027-01-01T09:42:59-06:00",
-          "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
+          "title": "The Year Without a Santa Claus",
+          "start": "2027-01-01T09:14:52-06:00",
+          "stop": "2027-01-01T10:06:23-06:00",
+          "description": "Feeling forgotten by the children of the world, old St. Nick decides to skip his gift-giving journey and take a vacation. Mrs. Claus and two spunky little elves, Jingle and Jangle, set out to see to where all the season's cheer has disappeared. Aided by a magical snowfall, they reawaken the spirit of Christmas in children's hearts and put Santa back in action."
         },
         {
-          "title": "A Christmas Story",
-          "start": "2027-01-01T09:42:59-06:00",
-          "stop": "2027-01-01T11:17:10-06:00",
-          "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift."
+          "title": "Winnie the Pooh: Seasons of Giving",
+          "start": "2027-01-01T10:06:23-06:00",
+          "stop": "2027-01-01T11:07:59-06:00",
+          "description": "A collection of Winnie the Pooh's memorable holiday adventures, as Winnie, Piglet, and Tigger set out to find the right ingredients for Winter, Rabbit learns how to manage a complicated Thanksgiving dinner, and everyone gets a special visit from a new friend. Featuring a number of delightful songs for singing along, this movie is sure to become a favorite holiday classic."
         }
       ],
       "logo": "logos/22.png"
@@ -553,64 +602,73 @@ window.GUIDE_DATA = {
       "programmes": [
         {
           "title": "Maverick",
-          "start": "2027-01-01T04:32:54-06:00",
-          "stop": "2027-01-01T05:22:31-06:00",
-          "episode_title": "The Misfortune Teller",
-          "description": "Arriving in a town for the first time, Bret finds himself accused of swindling the town folk and killing its mayor. And his only chance of escaping the noose appears to rest with a scheming Melanie Blake and a superstitious lawyer new to the town."
+          "start": "2027-01-01T04:25:48-06:00",
+          "stop": "2027-01-01T05:15:20-06:00",
+          "episode_title": "Destination Devil's Flat",
+          "description": "Freeloading a train ride to Denver, Bart makes it as far as Crenshaw where he meets an old friend. When he finds how he figures prominently in her plans to take a lot of gold to Devil's Flats, he may wish he should have stayed on that train."
         },
         {
           "title": "Maverick",
-          "start": "2027-01-01T05:22:31-06:00",
-          "stop": "2027-01-01T06:12:12-06:00",
-          "episode_title": "Greenbacks, Unlimited",
-          "description": "Foursquare Farley has discovered a unique way of obtaining a bank loan - a secret tunnel to the Bank of Denver's vault. But with a safe cracker planning to break into the vault, Foursquare and Bret fear that the tunnel will be discovered and Foursquare blamed for the impending robbery. The result is a cat-and-mouse game of now you see it, now you don't."
+          "start": "2027-01-01T05:15:20-06:00",
+          "stop": "2027-01-01T06:04:57-06:00",
+          "episode_title": "A State of Siege",
+          "description": "Finding himself delayed in New Mexico, Bart decides to visit a recent acquaintance at a nearby hacienda. However, the hospitality he expected quickly turns dangerous when the hacienda is placed under siege by a group of other landowners who claim they have been double-crossed in a treasonous plot."
         },
         {
           "title": "The Lone Ranger (1949)",
-          "start": "2027-01-01T06:12:12-06:00",
-          "stop": "2027-01-01T06:36:07-06:00",
-          "episode_title": "Buried Treasure",
-          "description": "Flint Foster breaks from jail and heads for his brothers homestead. A cat mouse game develops when it is realized a large sum of money is hidden somewhere in the house and Flint cant find it."
+          "start": "2027-01-01T06:04:57-06:00",
+          "stop": "2027-01-01T06:28:33-06:00",
+          "episode_title": "Outlaws in Grease Paint",
+          "description": "Actors Lavinia and Dewitt Faversham are behind many robberies throughout the West, but when they arrive in Cedar Springs they might have met their match."
+        },
+        {
+          "title": "Deadwood",
+          "start": "2027-01-01T06:28:33-06:00",
+          "stop": "2027-01-01T07:18:48-06:00",
+          "episode_title": "The Catbird Seat",
+          "description": "Another attack is made at Hearst's behest, Harry and Bullock travel to Sturgis for campaigning, and there's unrest in Langrishe's troupe."
+        },
+        {
+          "title": "Deadwood",
+          "start": "2027-01-01T07:18:48-06:00",
+          "stop": "2027-01-01T08:09:27-06:00",
+          "episode_title": "Tell Him Something Pretty",
+          "description": "Election day arrives, Hearst has his revenge, Sol and Trixie have it out, and Tolliver releases rage at his impotence."
         },
         {
           "title": "The Lone Ranger (1949)",
-          "start": "2027-01-01T06:36:07-06:00",
-          "stop": "2027-01-01T06:59:55-06:00",
-          "episode_title": "Troubled Waters",
-          "description": "The Lone Ranger and Tonto arrive at a ranch looking for water and discover the owner is being attacked by unknown people, they have run his cattle off and poisoned his water supplies. The Lone Ranger goes on a quest to find who is behind the trouble and help the rancher get back on his feet."
-        },
-        {
-          "title": "Overland Stage Raiders",
-          "start": "2027-01-01T06:59:55-06:00",
-          "stop": "2027-01-01T07:54:42-06:00",
-          "description": "With the stage being held up regularly, the Mesquiteers decide an airplane would be better so they get the ranchers to sell their cattle and invest in the new airline. But when a gold shipment goes out, the stage line owner has his men hijack the plane. The pilot discharges the gas causing a forced landing and the Mesquiteers must now find the missing plane and recover the gold."
-        },
-        {
-          "title": "The Searchers",
-          "start": "2027-01-01T07:54:42-06:00",
-          "stop": "2027-01-01T09:54:24-06:00",
-          "description": "An American Civil War veteran embarks on a years-long journey to rescue his niece from the Comanches after the rest of his brother's family is massacred in a raid on their Texas farm."
+          "start": "2027-01-01T08:09:27-06:00",
+          "stop": "2027-01-01T08:33:03-06:00",
+          "episode_title": "Enfield Rifle",
+          "description": "Mr Vale, the local Indian agent at Fort Manning gets word an Army pay shipment is arriving the next day. He alerts the local Indians and arranges for them to steal the money and use it to buy guns. The Lone Ranger must stop Vale and the Indians if he wishes to avoid a full blown Indian War."
         },
         {
           "title": "The Lone Ranger (1949)",
-          "start": "2027-01-01T09:54:24-06:00",
-          "stop": "2027-01-01T10:18:14-06:00",
-          "episode_title": "Black Gold",
-          "description": "The Lone Ranger encounters a geologist who while injured has mentioned the existence of oil in farmland around the town of Franklin. He becomes aware of a number of confidence men working the town trying to get the land very cheap."
-        },
-        {
-          "title": "The Lone Ranger (1949)",
-          "start": "2027-01-01T10:18:14-06:00",
-          "stop": "2027-01-01T10:42:03-06:00",
-          "episode_title": "The Durango Kid",
-          "description": "The Durango Kid has broken out of jail and has sworn to take revenge on the judge who put him in jail."
+          "start": "2027-01-01T08:33:03-06:00",
+          "stop": "2027-01-01T08:56:45-06:00",
+          "episode_title": "The School Story",
+          "description": "The town of Rugged Gap has raised money for a new school. Tonto is wrongly accused of stealing the money when a group of men disguised as Indians steal the funds. The Lone Ranger is outraged at the theft and realizes he needs to clear Tonto's name."
         },
         {
           "title": "Justified",
-          "start": "2027-01-01T10:42:03-06:00",
-          "stop": "2027-01-01T11:25:38-06:00",
-          "episode_title": "Collateral",
-          "description": "Raylan and Boyd’s paths cross as they search for Ava in the mountains. Markham recruits an unlikely ally to his cause."
+          "start": "2027-01-01T08:56:45-06:00",
+          "stop": "2027-01-01T09:47:44-06:00",
+          "episode_title": "Restitution",
+          "description": "The Mexican cartel catches up with Boyd and demands payback for the dead bodies, Ava goes on the offensive after being accused of snitching, and Wendy faces a hard choice after she learns that Kendal will be tried as an adult."
+        },
+        {
+          "title": "Justified",
+          "start": "2027-01-01T09:47:44-06:00",
+          "stop": "2027-01-01T10:39:11-06:00",
+          "episode_title": "Fate's Right Hand",
+          "description": "Raylan guides Ava through the process of informing on Boyd and tries to turn Boyd's old ally Dewey Crowe against him as well, all while Boyd works to pull off a daring heist right under Raylan's nose."
+        },
+        {
+          "title": "Maverick",
+          "start": "2027-01-01T10:39:11-06:00",
+          "stop": "2027-01-01T11:27:09-06:00",
+          "episode_title": "Cruise of the Cynthia B.",
+          "description": "Bret is one of the seven owners of a Riverboat who start down the Mississippi for Memphis to sell the broken-down craft, but soon in a deadly game of 10 Little Indians one owner after another is found mysteriously dead. It becomes apparent that if the boat does reach Memphis, it's almost certain it will have but one owner."
         }
       ],
       "logo": "logos/25.png"
@@ -621,29 +679,30 @@ window.GUIDE_DATA = {
       "name": "War Room",
       "programmes": [
         {
+          "title": "American Sniper",
+          "start": "2027-01-01T04:27:08-06:00",
+          "stop": "2027-01-01T06:40:42-06:00",
+          "description": "Navy S.E.A.L. sniper Chris Kyle's pinpoint accuracy saves countless lives on the battlefield and turns him into a legend. Back home with his family after four tours of duty, however, Chris finds that it is the war he can't leave behind."
+        },
+        {
+          "title": "Saving Private Ryan",
+          "start": "2027-01-01T06:40:42-06:00",
+          "stop": "2027-01-01T09:29:57-06:00",
+          "description": "As U.S. troops storm the beaches of Normandy, three brothers lie dead on the battlefield, with a fourth trapped behind enemy lines. Ranger captain John Miller and seven men are tasked with penetrating German-held territory and bringing the boy home."
+        },
+        {
           "title": "Battle 360",
-          "start": "2027-01-01T04:33:22-06:00",
-          "stop": "2027-01-01T05:28:48-06:00",
-          "episode_title": "D-Day in the Pacific",
-          "description": "Japan elects to commit their fleet to defend Saipan against an American task force of fourteen aircraft carriers. At this point the American forces have numerical superiority and can continue the attack on Saipan and divide their fleet to engage the Japanese fleet."
+          "start": "2027-01-01T09:29:57-06:00",
+          "stop": "2027-01-01T10:25:21-06:00",
+          "episode_title": "Jaws of the Enemy",
+          "description": "The Solomon Islands campaign and the beginning of the battle for Guadalcanal. Enterprise also receives a baptism of fire in the Battle of the Eastern Solomons."
         },
         {
-          "title": "Black Hawk Down",
-          "start": "2027-01-01T05:28:48-06:00",
-          "stop": "2027-01-01T07:54:01-06:00",
-          "description": "The story of one hundred and sixty elite U.S. soldiers who dropped into Mogadishu in October 1993 to capture two top lieutenants of a renegade warlord, but found themselves in a desperate battle with a large force of heavily armed Somalis."
-        },
-        {
-          "title": "They Were Expendable",
-          "start": "2027-01-01T07:54:01-06:00",
-          "stop": "2027-01-01T10:09:27-06:00",
-          "description": "After a demonstration of new PT boats, Navy brass are still unconvinced of their viability in combat, leaving Lt. \"Rusty\" Ryan frustrated. After the attack on Pearl Harbor, however, Ryan and his buddy Lt. Brickley are told they can finally take their squadron into battle. The PT boats quickly prove their worth, successfully shooting down Japanese planes, relaying messages between islands, and picking off a multitude of enemy ships."
-        },
-        {
-          "title": "In Harm's Way",
-          "start": "2027-01-01T10:09:27-06:00",
-          "stop": "2027-01-01T13:04:19-06:00",
-          "description": "Naval captain Rock Torrey is relieved of command after his ship is damaged due to a Japanese submarine, following the attack on Pearl Harbor. Promoted to rear admiral later on, he gets a second chance to prove himself against the Japanese."
+          "title": "Battle 360",
+          "start": "2027-01-01T10:25:21-06:00",
+          "stop": "2027-01-01T11:20:45-06:00",
+          "episode_title": "Bloody Santa Cruz",
+          "description": "The Japanese Guadalcanal invasion fleet engages Task Force 61 spearheaded by the Enterprise and Hornet. For the American forces it is a defensive battle as wave after wave of Japanese planes bombard the American carriers and eventually destroy the Hornet. But the attack decimates Japan's dwindling core of experienced pilots and two American dive bombers manage to find and destroy a Japanese aircraft carrier."
         }
       ],
       "logo": "logos/26.png"
@@ -655,59 +714,52 @@ window.GUIDE_DATA = {
       "programmes": [
         {
           "title": "Diagnosis Murder",
-          "start": "2027-01-01T04:23:16-06:00",
-          "stop": "2027-01-01T05:09:25-06:00",
-          "episode_title": "Looks Can Kill",
-          "description": "Dr. Sloan investigates a plastic surgeon when an actress's death apparently results from an infection contracted during surgery."
-        },
-        {
-          "title": "The Rockford Files",
-          "start": "2027-01-01T05:09:25-06:00",
-          "stop": "2027-01-01T06:01:19-06:00",
-          "episode_title": "Never Send a Boy King to Do a Man's Job: Part 2",
-          "description": "The con continues and proves successful when one of the fellow con-artists appears to make of with the check."
-        },
-        {
-          "title": "The Rockford Files",
-          "start": "2027-01-01T06:01:19-06:00",
-          "stop": "2027-01-01T06:52:49-06:00",
-          "episode_title": "A Different Drummer",
-          "description": "While in hospital after a car accident, Jim stumbles across a black market for vital organs."
-        },
-        {
-          "title": "True Detective",
-          "start": "2027-01-01T06:52:49-06:00",
-          "stop": "2027-01-01T07:56:48-06:00",
-          "episode_title": "Night Country: Part 5",
-          "description": "As Prior digs into the links between Tsalal and mining company Silver Sky, Navarro rescues Leah from a local protest that has turned violent. At a meeting with Silver Sky exec Kate McKitterick, Danvers is warned not to pursue the case any further."
-        },
-        {
-          "title": "True Detective",
-          "start": "2027-01-01T07:56:48-06:00",
-          "stop": "2027-01-01T09:13:03-06:00",
-          "episode_title": "Night Country: Part 6",
-          "description": "In the midst of a brutal storm, Danvers and Navarro find themselves stuck at Tsalal with no electricity or means of contact. As the truth about what happened to Annie and the Tsalal men unfolds, Navarro and Danvers each confront the demons from their past."
-        },
-        {
-          "title": "Tulsa King",
-          "start": "2027-01-01T09:13:03-06:00",
-          "stop": "2027-01-01T09:56:22-06:00",
-          "episode_title": "Warr Acres",
-          "description": "Stacy makes a decision that has serious consequences. Dwight and Armand dispose of evidence, and Bodhi proposes a new plan. Tina contemplates her future."
-        },
-        {
-          "title": "Tulsa King",
-          "start": "2027-01-01T09:56:22-06:00",
-          "stop": "2027-01-01T10:33:03-06:00",
-          "episode_title": "Adobe Walls",
-          "description": "Dwight and Bodhi lay out the casino plan for Jimmy. As pressure increases, Dwight, Mitch, and Tyson assemble their team. Stacy confronts Waltrip."
+          "start": "2027-01-01T05:01:17-06:00",
+          "stop": "2027-01-01T05:46:41-06:00",
+          "episode_title": "By Reason of Insanity",
+          "description": "Dr. Mark Sloan tries to save one of his former students, a schizophrenic, from a murder charge, but is challenged by the man's seemingly incoherent babbling."
         },
         {
           "title": "Ray Donovan",
-          "start": "2027-01-01T10:33:03-06:00",
-          "stop": "2027-01-01T11:25:20-06:00",
-          "episode_title": "Abby",
-          "description": "Ray begins court-ordered anger management after a family tragedy sparks a bar fight. Mickey, Bunchy and Daryll prepare for Terry and Maureen's wedding. Bridget looks up a mysterious acquaintance in New York. Conor, away from home for the first time, grows accustomed to military school. Meanwhile, Sam Winslow, a powerful new employer, comes into Ray's life."
+          "start": "2027-01-01T05:46:41-06:00",
+          "stop": "2027-01-01T06:46:17-06:00",
+          "episode_title": "Girl with Guitar",
+          "description": "Ray is in recovery mode in the aftermath of the shootout. Meanwhile, Bunchy and Teresa face impending parenthood as Abby receives a diagnosis that threatens to upend her family. In hiding, Mickey plots a heist."
+        },
+        {
+          "title": "Ray Donovan",
+          "start": "2027-01-01T06:46:17-06:00",
+          "stop": "2027-01-01T07:40:56-06:00",
+          "episode_title": "Marisol",
+          "description": "Ray helps Hector handle a person from his past who risks unearthing a secret that could ruin his career. As Bunchy attempts to please a very pregnant Teresa, Abby offers him a lesson in marital compromise. Meanwhile, an act of petty larceny leads to a renewed sense of purpose for Terry - and Detective Muncie uses evidence against the Donovans to force Ray's hand."
+        },
+        {
+          "title": "Deadwood",
+          "start": "2027-01-01T07:40:56-06:00",
+          "stop": "2027-01-01T08:31:11-06:00",
+          "episode_title": "The Catbird Seat",
+          "description": "Another attack is made at Hearst's behest, Harry and Bullock travel to Sturgis for campaigning, and there's unrest in Langrishe's troupe."
+        },
+        {
+          "title": "Deadwood",
+          "start": "2027-01-01T08:31:11-06:00",
+          "stop": "2027-01-01T09:21:50-06:00",
+          "episode_title": "Tell Him Something Pretty",
+          "description": "Election day arrives, Hearst has his revenge, Sol and Trixie have it out, and Tolliver releases rage at his impotence."
+        },
+        {
+          "title": "The Rockford Files",
+          "start": "2027-01-01T09:21:50-06:00",
+          "stop": "2027-01-01T10:12:43-06:00",
+          "episode_title": "Nice Guys Finish Dead",
+          "description": "The special guest of a P.I. convention dinner is found murdered in the restroom, and Jim unhappily finds himself once more having to team up with flawless Lance White (Tom Selleck), while accident prone Freddie Beamer tags along."
+        },
+        {
+          "title": "The Rockford Files",
+          "start": "2027-01-01T10:12:43-06:00",
+          "stop": "2027-01-01T11:02:46-06:00",
+          "episode_title": "The Hawaiian Headache",
+          "description": "Jim is tricked into believing he's won a trip to Hawaii, when it really turns out to be doing a favor for an old army pal in the CIA."
         }
       ],
       "logo": "logos/27.png"
@@ -718,42 +770,28 @@ window.GUIDE_DATA = {
       "name": "Adrenaline",
       "programmes": [
         {
-          "title": "Battle Los Angeles",
-          "start": "2027-01-01T03:16:37-06:00",
-          "stop": "2027-01-01T05:13:42-06:00",
-          "description": "When once distant UFOs become a terrifying threat and an alien invasion force begins attacking Earths major costal and riverside cities, a U.S Marine staff sergeant and his team are sent into battle only to find they must take it upon themselves to defeat an unknown enemy and protect what remains of Los Angeles."
+          "title": "RoboCop 2",
+          "start": "2027-01-01T05:00:28-06:00",
+          "stop": "2027-01-01T06:58:11-06:00",
+          "description": "In bankrupt Detroit, RoboCop battles a fanatical drug lord pushing a synthetic narcotic called Nuke while OCP engineers a monstrous successor unit using the cult leader's transplanted brain."
         },
         {
-          "title": "Island in the Sky",
-          "start": "2027-01-01T05:13:42-06:00",
-          "stop": "2027-01-01T07:04:15-06:00",
-          "description": "A C-47 transport plane, named the Corsair, makes a forced landing in the frozen wastes of Quebec, and the plane's pilot, Captain Dooley, must keep his men alive in deadly conditions while waiting for rescue."
+          "title": "Jaws",
+          "start": "2027-01-01T06:58:11-06:00",
+          "stop": "2027-01-01T09:02:59-06:00",
+          "description": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again."
         },
         {
-          "title": "I Am Legend",
-          "start": "2027-01-01T07:04:15-06:00",
-          "stop": "2027-01-01T08:49:04-06:00",
-          "description": "Robert Neville is a scientist who was unable to stop the spread of the terrible virus that was incurable and man-made. Immune, Neville is now the last human survivor in what is left of New York City and perhaps the world. For three years, Neville has faithfully sent out daily radio messages, desperate to find any other survivors who might be out there. But he is not alone."
+          "title": "Quantum of Solace",
+          "start": "2027-01-01T09:02:59-06:00",
+          "stop": "2027-01-01T10:50:08-06:00",
+          "description": "Betrayed by Vesper, the woman he loved, 007 fights the urge to make his latest mission personal. Pursuing his determination to uncover the truth, Bond and M interrogate Mr. White, who reveals that the organization that blackmailed Vesper is far more complex and dangerous than anyone had imagined."
         },
         {
-          "title": "Mission: Impossible",
-          "start": "2027-01-01T08:49:04-06:00",
-          "stop": "2027-01-01T09:40:53-06:00",
-          "episode_title": "Bag Woman",
-          "description": "Murphy's Law catches up with the IMF: Casey's handcuffed to a suitcase full of TNT meant to kill her and a politician on the take, and Barney is wounded when his cover is blown. Phelps must quickly improvise a scenario that will give him Casey's location."
-        },
-        {
-          "title": "Mission: Impossible",
-          "start": "2027-01-01T09:40:53-06:00",
-          "stop": "2027-01-01T10:32:44-06:00",
-          "episode_title": "Double Dead",
-          "description": "The IMF is charged with discouraging the mob's expansion plans. But Murphy's Law makes another unexpected appearance and Willy is captured. Now Jim has to improvise a plan that includes rescuing Willy. Never has Jim so confused his adversaries, but will that make them predictable or just create more chaos?"
-        },
-        {
-          "title": "Star Trek II: The Wrath of Khan",
-          "start": "2027-01-01T10:32:44-06:00",
-          "stop": "2027-01-01T12:26:39-06:00",
-          "description": "With the assistance of the Enterprise crew, Admiral Kirk must stop an old nemesis, Khan Noonien Singh, from using the life-generating Genesis Device as the ultimate weapon."
+          "title": "Ant-Man and the Wasp",
+          "start": "2027-01-01T10:50:08-06:00",
+          "stop": "2027-01-01T12:49:08-06:00",
+          "description": "As Scott Lang balances being both a superhero and a father, Hope van Dyne and Dr. Hank Pym present an urgent new mission that finds the Ant-Man fighting alongside The Wasp to uncover secrets from their past."
         }
       ],
       "logo": "logos/28.png"
@@ -764,123 +802,116 @@ window.GUIDE_DATA = {
       "name": "Japanimation",
       "programmes": [
         {
-          "title": "Hunter x Hunter",
-          "start": "2027-01-01T04:29:47-06:00",
-          "stop": "2027-01-01T04:54:27-06:00",
-          "episode_title": "Taking Stock x And x Taking Action",
-          "description": "The time has come for Gon and his friends to infiltrate the palace and confront the Royal Guard, who are making preparations for the upcoming selection. As his concerns about Komugi increase, the king starts questioning his own existence and purpose."
-        },
-        {
-          "title": "Hunter x Hunter",
-          "start": "2027-01-01T04:54:27-06:00",
-          "stop": "2027-01-01T05:19:08-06:00",
-          "episode_title": "Confusion x And x Expectation",
-          "description": "The selection is at hand, but the king starts isolating himself from his servants, including the Royal Guard. Meanwhile, Gon's party is about to break into the palace."
+          "title": "Pokémon",
+          "start": "2027-01-01T04:48:56-06:00",
+          "stop": "2027-01-01T05:11:33-06:00",
+          "episode_title": "Rhapsody in Drew (3)",
+          "description": "May is up against Harley in the second round of the Grand Festival! Can she triumph over his treacherous tactics?"
         },
         {
           "title": "Pokémon",
-          "start": "2027-01-01T05:19:08-06:00",
-          "stop": "2027-01-01T05:41:31-06:00",
-          "episode_title": "Unfair-Weather Friends",
-          "description": "A meteorological station is under attack by both Teams Aqua and Magma, who hope to capture the powerful Pokémon, Castform, which is able to control the weather at will. To make matters worse, when Ash and friends arrive at the station, they bring Team Rocket hot on their tail. Can a handful of young Pokémon trainers and this mysterious new Pokémon possibly prove to be a match for three powerful crime syndicates?"
+          "start": "2027-01-01T05:11:33-06:00",
+          "stop": "2027-01-01T05:34:10-06:00",
+          "episode_title": "Island Time",
+          "description": "When our heroes win free tickets to Ever Grande City for the Hoenn League Championships, they're delighted-until it becomes clear this is another of Team Rocket's schemes!"
+        },
+        {
+          "title": "Dragon Ball Z",
+          "start": "2027-01-01T05:34:10-06:00",
+          "stop": "2027-01-01T05:59:16-06:00",
+          "episode_title": "Return to Other World",
+          "description": "While Trunks and Goten continue their quest to perfect the Fusion Technique, Gohan seeks to master the Z-Sword. Back on Earth, an encounter with a blind boy reveals that there is another side to the belligerent Buu!"
+        },
+        {
+          "title": "Dragon Ball Z",
+          "start": "2027-01-01T05:59:16-06:00",
+          "stop": "2027-01-01T06:24:21-06:00",
+          "episode_title": "Out from the Broken Sword",
+          "description": "When Gohan’s intense training breaks the legendary Z-Sword, all hope seems lost until Old Kai emerges and from the legendary weapon. Who is this aged fellow, and does he really have the incredible power he claims to possess?"
         },
         {
           "title": "Pokémon",
-          "start": "2027-01-01T05:41:31-06:00",
-          "stop": "2027-01-01T06:03:54-06:00",
-          "episode_title": "Who's Flying Now?",
-          "description": "Ash and friends meet up with the beautiful gym leader, Winona, at the Feather Carnival."
-        },
-        {
-          "title": "Dragon Ball Super",
-          "start": "2027-01-01T06:03:54-06:00",
-          "stop": "2027-01-01T06:27:55-06:00",
-          "episode_title": "Combat Matches Are a Go! The Captain Is Someone Stronger Than Goku",
-          "description": "Beerus and Champa decided to hold a tournament between their universes to settle who gets to use the Super Dragon Balls."
-        },
-        {
-          "title": "Dragon Ball Super",
-          "start": "2027-01-01T06:27:55-06:00",
-          "stop": "2027-01-01T06:51:57-06:00",
-          "episode_title": "A Run-Through For the Competition! Who Are the Last Two Members?",
-          "description": "Goku and Vegeta go find the two remaining members for Team Universe 7."
-        },
-        {
-          "title": "InuYasha",
-          "start": "2027-01-01T06:51:57-06:00",
-          "stop": "2027-01-01T07:13:56-06:00",
-          "episode_title": "Kagome's Voice and Kikyo's Kiss",
-          "description": "Kikyo paralyzes Kagome. Inuyasha appears before her. Kikyo has been gathering the souls of dead girls. She vents her grudge against Inuyasha. Inuyasha reveals that he has never forgotten her. When Inuyasha kisses Kikyo, Kikyo tries to drag him to hell. But Inuyasha hears Kagome's voice and regains consciousness."
-        },
-        {
-          "title": "InuYasha",
-          "start": "2027-01-01T07:13:56-06:00",
-          "stop": "2027-01-01T07:35:55-06:00",
-          "episode_title": "Enter Sango, the Demon Slayer",
-          "description": "Sango, a demon slayer, is invited to Hitomi Castle along with her father, the leader of the demon slayers, and her younger brother, Kohaku. But it is a trap. Meanwhile, the undefended village is attacked by a horde of demons and annihilated. Naraku takes the Shikon Jewel shards that they had been gathering and leaves."
+          "start": "2027-01-01T06:24:21-06:00",
+          "stop": "2027-01-01T06:46:39-06:00",
+          "episode_title": "Movie Time! Zorua in 'The Legend of the Pokémon Knight'!",
+          "description": "On their way to Nimbasa City, a discussion about favorite movies and movie actors leads our heroes to a memorable encounter with a budding filmmaker and his amazing partner, Zorua!"
         },
         {
           "title": "Pokémon",
-          "start": "2027-01-01T07:35:55-06:00",
-          "stop": "2027-01-01T07:58:07-06:00",
-          "episode_title": "Trials and Adulations!",
-          "description": "Continuing toward Snowpoint City, our heroes come across a fierce Aggron who provides Dawn and Mamoswine with a chance to learn and grow together."
+          "start": "2027-01-01T06:46:39-06:00",
+          "stop": "2027-01-01T07:08:57-06:00",
+          "episode_title": "Reunion Battles In Nimbasa!",
+          "description": "The day of the Nimbasa Town Pokémon Battle Tournament is here for our heroes, and it's a happy meeting of lots of old friends as well!"
+        },
+        {
+          "title": "Neon Genesis Evangelion",
+          "start": "2027-01-01T07:08:57-06:00",
+          "stop": "2027-01-01T07:33:14-06:00",
+          "episode_title": "Those Women Longed for the Touch of Others' Lips, and Thus Invited Their Kisses.",
+          "description": "It seems like it's an important day for nearly everyone at NERV. Misato and Ritsuko are going to a wedding; Shinji and Gendo are visiting Yui's grave; Asuka has a date. However, important things will spring from these seemingly mundane events."
+        },
+        {
+          "title": "Neon Genesis Evangelion",
+          "start": "2027-01-01T07:33:14-06:00",
+          "stop": "2027-01-01T07:57:31-06:00",
+          "episode_title": "Splitting of the Breast",
+          "description": "A bizarre Angel possessing a spherical shadow in the air and a Dirac sea-type body on the ground absorbs Shinji and EVA-01. While NERV searches for a means of destroying the Angel--even if that means killing Shinji as well--Shinji languishes inside the entry plug, pondering his role as a pilot and his relationship with the people in his life."
+        },
+        {
+          "title": "Cross Ange: Rondo of Angels and Dragons",
+          "start": "2027-01-01T07:57:31-06:00",
+          "stop": "2027-01-01T08:22:07-06:00",
+          "episode_title": "Tuner of Time",
+          "description": "Ange is ambushed and captured by the Diamond Rose Knights. She soon finds herself face-to-face with Embryo, where she learns of his plans and how far he's willing to go."
+        },
+        {
+          "title": "Cross Ange: Rondo of Angels and Dragons",
+          "start": "2027-01-01T08:22:07-06:00",
+          "stop": "2027-01-01T08:46:43-06:00",
+          "episode_title": "God's Proposal",
+          "description": "Embryo fails to win over Ange, and his plans for Aura and the two Earths is revealed. Can the remaining Arzenal soldiers shake their troubles and regroup?"
+        },
+        {
+          "title": "Attack on Titan",
+          "start": "2027-01-01T08:46:43-06:00",
+          "stop": "2027-01-01T09:11:49-06:00",
+          "episode_title": "Children",
+          "description": "When their group finally flees, Ymir wonders whether she should lie or stay true to herself, even if it means ruining the lives and future of those she cares about."
+        },
+        {
+          "title": "Attack on Titan",
+          "start": "2027-01-01T09:11:49-06:00",
+          "stop": "2027-01-01T09:36:55-06:00",
+          "episode_title": "Charge",
+          "description": "The pursuit begins as the Recon Corps battles their way to Eren. But as the Scouts start to take numerous casualties, Erwin executes a risky strategy."
         },
         {
           "title": "Pokémon",
-          "start": "2027-01-01T07:58:07-06:00",
-          "stop": "2027-01-01T08:20:20-06:00",
-          "episode_title": "The Mysterious Creatures, Pocket Monsters!",
-          "description": "The friends travel toward Snowpoint City."
+          "start": "2027-01-01T09:36:55-06:00",
+          "stop": "2027-01-01T09:58:38-06:00",
+          "episode_title": "Facing the Grand Design!",
+          "description": "The entire world is in danger, and an unlikely group of long time foes must join forces to save it!"
         },
         {
-          "title": "Zoids: New Century",
-          "start": "2027-01-01T08:20:20-06:00",
-          "stop": "2027-01-01T08:42:37-06:00",
-          "episode_title": "High Speed Battle: Transforming Into Zero Jager",
-          "description": "When the Champ Team hires Jack Cisco to defeat the Blitz Team, it's up to Bit to unlock the Liger's first transformation unit. Will they succeed, or will the Lightning Siax just have to much speed to be defeated?"
+          "title": "Pokémon",
+          "start": "2027-01-01T09:58:38-06:00",
+          "stop": "2027-01-01T10:20:21-06:00",
+          "episode_title": "A Slippery Encounter!",
+          "description": "A chance encounter with a Pokémon in need leads our heroes into an unexpected adventure!"
         },
         {
-          "title": "Zoids: New Century",
-          "start": "2027-01-01T08:42:37-06:00",
-          "stop": "2027-01-01T09:04:54-06:00",
-          "episode_title": "The Dark Giant: The Invincible Elephander",
-          "description": "The Back Draft Group decides to once again attack the Blitz Team with a new unknown zoid: The Elephandor, but what exactly is the Ultimate X zoid that the Back Draft group is looking for?"
+          "title": "Dolls' Frontline",
+          "start": "2027-01-01T10:20:21-06:00",
+          "stop": "2027-01-01T10:45:57-06:00",
+          "episode_title": "COMET 01",
+          "description": "Squad Negev is assigned to help find the missing AR15. But they're cut off by Sangvis and trapped."
         },
         {
-          "title": "Samurai Champloo",
-          "start": "2027-01-01T09:04:54-06:00",
-          "stop": "2027-01-01T09:29:10-06:00",
-          "episode_title": "Artistic Anarchy",
-          "description": "An unknown artist hires Fuu for a private modeling session, but his passion for painting turns out to be a front for a human trafficking ring. Will Mugen crack the case in time to save Fuu from a life of slavery?"
-        },
-        {
-          "title": "Samurai Champloo",
-          "start": "2027-01-01T09:29:10-06:00",
-          "stop": "2027-01-01T09:53:25-06:00",
-          "episode_title": "Stranger Searching",
-          "description": "Mugen and Jin loses their weapons and their appetites - in an rice-eating contest, and the only way to get them back is by posing as tour guides for a mysterious European with a penchant for man love!"
-        },
-        {
-          "title": "86 EIGHTY-SIX",
-          "start": "2027-01-01T09:53:25-06:00",
-          "stop": "2027-01-01T10:18:00-06:00",
-          "episode_title": "It's Too Late",
-          "description": "The members of Spearhead are given a brief respite from the war. But is it alright for them to enjoy themselves when so many have fallen?"
-        },
-        {
-          "title": "86 EIGHTY-SIX",
-          "start": "2027-01-01T10:18:00-06:00",
-          "stop": "2027-01-01T10:42:44-06:00",
-          "episode_title": "Glad to Be Here",
-          "description": "The crew of Spearhead find themselves back on the battlefield, as the tide of the war turns against the Federacy."
-        },
-        {
-          "title": "Last Exile",
-          "start": "2027-01-01T10:42:44-06:00",
-          "stop": "2027-01-01T11:08:00-06:00",
-          "episode_title": "First Move",
-          "description": "Claus and Lavie are childhood friends whose fathers were also friends who died attempting to cross the \"Grand Rapids.\" Not long after that happened Claus's mother passed away, and the two kids teach themselves how to fly their inherited \"Vanship,\" doing various courier jobs for income. While still quite young they become a master flying team and take a job that embroils them in an epic war for dominance of the planet."
+          "title": "Dolls' Frontline",
+          "start": "2027-01-01T10:45:57-06:00",
+          "stop": "2027-01-01T11:11:31-06:00",
+          "episode_title": "COMET 02",
+          "description": "As the Sangvis Mastermind throws hordes of T-Dolls at Griffin in an attempt to capture M4A1, AR15 prepares herself to make one last sacrifice for her friends."
         }
       ],
       "logo": "logos/32.png"
@@ -891,40 +922,34 @@ window.GUIDE_DATA = {
       "name": "Anime Cinema",
       "programmes": [
         {
-          "title": "Your Name.",
-          "start": "2027-01-01T03:08:34-06:00",
-          "stop": "2027-01-01T04:56:03-06:00",
-          "description": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other."
+          "title": "Yu Yu Hakusho: The Movie - The Golden Seal",
+          "start": "2027-01-01T04:53:11-06:00",
+          "stop": "2027-01-01T05:19:46-06:00",
+          "description": "While vacationing, Koenma is kidnapped by a pair of demons known as Koashura and Garuga, who demand the possession of Lord Enma's coveted \"Golden Seal\". Botan finds Yusuke Urameshi and Kazuma Kuwabara on their summer vacation as well, and asks for their assistance in Koenma's rescue."
         },
         {
-          "title": "Gurren Lagann The Movie: Childhood's End",
-          "start": "2027-01-01T04:56:03-06:00",
-          "stop": "2027-01-01T06:49:02-06:00",
-          "description": "Simon and Kamina, brothers in arms, take upon themselves to venture beyond the borders of their world, reality and imagination. Venturing further and further into a hidden truth that has kept humanity prisoners for millennia."
+          "title": "Psycho-Pass: Providence",
+          "start": "2027-01-01T05:19:46-06:00",
+          "stop": "2027-01-01T07:20:49-06:00",
+          "description": "While attending a meeting as a Chief Inspector of the Public Security Bureau, Akane Tsunemori received a report that an incident had occurred on a foreign vessel, and this was the beginning of a big and unexpected case."
         },
         {
-          "title": "Wicked City",
-          "start": "2027-01-01T06:49:02-06:00",
-          "stop": "2027-01-01T08:12:12-06:00",
-          "description": "A peace treaty between the Earth and the Black World, a parallel universe of demons, is coming to an end. Two cops, Taki, a human male, and Maki, a female demon, are assigned to protect a diplomat who will help secure another treaty. A radical group of demons from the Black World are out to assassinate the diplomat and prevent the treaty; only the bond that forms between the two cops can save the Earth from destruction."
+          "title": "Pokémon 4Ever",
+          "start": "2027-01-01T07:20:49-06:00",
+          "stop": "2027-01-01T08:37:58-06:00",
+          "description": "In order to escape a greedy Pokémon hunter, Celebi must use the last of its energy to travel through time to the present day. Celebi brings along Sammy, a boy who had been trying to protect it. Along with Ash, Pikachu, and the rest of the gang, Sammy and Celebi must encounter an enemy far more advanced than the hunter, with the fate of the forest hanging in the balance."
         },
         {
-          "title": "Vampire Hunter D",
-          "start": "2027-01-01T08:12:12-06:00",
-          "stop": "2027-01-01T09:35:04-06:00",
-          "description": "A young girl requests the help of a vampire hunter to kill the vampire who has bitten her, and thus prevent her from becoming a vampire herself."
+          "title": "Appleseed XIII: Ouranos",
+          "start": "2027-01-01T08:37:58-06:00",
+          "stop": "2027-01-01T10:03:14-06:00",
+          "description": "The action continues in the second Appleseed XIII movie that cuts the anime series down to what you want most: bullets, explosions, and total mayhem! When terrorists begin assassinating bioroids, Deunan might be the only person able to protect the future."
         },
         {
-          "title": "Psycho-Pass: Sinners of the System - Case.2 First Guardian",
-          "start": "2027-01-01T09:35:04-06:00",
-          "stop": "2027-01-01T10:35:32-06:00",
-          "description": "2112; the summer before Akane Tsunemori was assigned to Criminal Investigation Department. Teppei Sugo, an accomplished pilot of the Defense Army, joins the military operation in Okinawa. Three months later, an unmanned combat drone opens fire on the Ministry of Defense in Tokyo. Enforcer Tomomi Masaoka is dispatched to Sugo's military base to investigate the truth behind this case."
-        },
-        {
-          "title": "Kizumonogatari Part 3: Reiketsu",
-          "start": "2027-01-01T10:35:32-06:00",
-          "stop": "2027-01-01T11:58:37-06:00",
-          "description": "With help from Meme Oshino, the apparition specialist, Koyomi defeats the three powerful vampire hunters: Dramaturgy, Episode and Guillotinecutter. Koyomi takes back all the limbs of Kiss-shot Acerola-orion Heart-under-blade in order to become a human again."
+          "title": "Scarlet",
+          "start": "2027-01-01T10:03:14-06:00",
+          "stop": "2027-01-01T11:55:26-06:00",
+          "description": "A medieval princess on a quest to avenge her father's death awakens in a realm between life and death, where she encounters an idealistic young man from the present day who shows her the possibility of a future free of bitterness and rage."
         }
       ],
       "logo": "logos/33.png"
@@ -935,84 +960,86 @@ window.GUIDE_DATA = {
       "name": "Mobile Suit Network",
       "programmes": [
         {
-          "title": "Mobile Suit Gundam Wing",
-          "start": "2027-01-01T04:42:05-06:00",
-          "stop": "2027-01-01T05:54:14-06:00",
-          "episode_title": "Operation Meteor I: Odd Numbers",
-          "description": "Feature-length episode recapping events from the Gundam Wing TV series from the point of view of Heero, Trowa and Wufei. The episode also features brief amounts of new footage of the characters after the events of the TV series."
+          "title": "SD Gundam Sangokuden Brave Battle Warriors",
+          "start": "2027-01-01T04:58:19-06:00",
+          "stop": "2027-01-01T05:11:10-06:00",
+          "episode_title": "Little Conqueror of Jiang Dong"
         },
         {
-          "title": "Mobile Suit Gundam Wing",
-          "start": "2027-01-01T05:54:14-06:00",
-          "stop": "2027-01-01T07:10:12-06:00",
-          "episode_title": "Operation Meteor I: Even Numbers",
-          "description": "Feature-length episode recapping events from the Gundam Wing TV series from the point of view of Duo and Quatre. The episode also features brief amounts of new footage of the characters after the events of the TV series."
+          "title": "SD Gundam Sangokuden Brave Battle Warriors",
+          "start": "2027-01-01T05:11:10-06:00",
+          "stop": "2027-01-01T05:24:01-06:00",
+          "episode_title": "Emperor Declared"
         },
         {
-          "title": "Gundam Build Fighters",
-          "start": "2027-01-01T07:10:12-06:00",
-          "stop": "2027-01-01T07:35:14-06:00",
-          "episode_title": "Wings of Imagination",
-          "description": "China completes her Gunpla Beargguy III (San), and when a painting of it wins the grand prize at the local art exhibit, her rival Caroline Yajima issues her a Gunpla challenge."
+          "title": "Mobile Suit Gundam: Iron-Blooded Orphans",
+          "start": "2027-01-01T05:24:01-06:00",
+          "stop": "2027-01-01T05:49:24-06:00",
+          "episode_title": "Whaling",
+          "description": "Tekkadan has made contact with Turbines, which runs Teiwaz's transport division. But they find themselves clashing with Turbines over their group's origins and property."
         },
         {
-          "title": "Gundam Build Fighters",
-          "start": "2027-01-01T07:35:14-06:00",
-          "stop": "2027-01-01T08:00:15-06:00",
-          "episode_title": "The World Tournament Begins",
-          "description": "As the 7th Gunpla Battle World Championships begins in Shizuoka, the Gunpla community is in shock when news spreads of reigning champion Carlos Kaiser's defeat at the hands of Aila. Meanwhile, Sei meets the other Gunpla Fighters at the opening party while Reiji encounters Aila at the nearby mall."
+          "title": "Mobile Suit Gundam: Iron-Blooded Orphans",
+          "start": "2027-01-01T05:49:24-06:00",
+          "stop": "2027-01-01T06:14:47-06:00",
+          "episode_title": "The Form of Closeness",
+          "description": "Having demonstrated Tekkadan's strength and legitimacy to Naze, the leader of Turbines, Orga and the others renew their negotiations with Teiwaz. Meanwhile Atra visits Turbines's warship, bringing the frustrated Kudelia with her."
         },
         {
-          "title": "Mobile Suit Gundam 00",
-          "start": "2027-01-01T08:00:15-06:00",
-          "stop": "2027-01-01T08:25:25-06:00",
-          "episode_title": "In the Midst of Scattered Light",
-          "description": "A crisis is unfolding, but the Ptolemaios 2, which has not yet been fully repaired, is unable to break the deadlock. The wounded Setsuna returns to battle despite his injuries, asking Saji to help him save countless innocent lives."
+          "title": "Mobile Suit Gundam SEED",
+          "start": "2027-01-01T06:14:47-06:00",
+          "stop": "2027-01-01T06:39:33-06:00",
+          "episode_title": "Divine Thunder",
+          "description": "Kira and the Archangel make their way to Orb, where Lord Uzumi welcomes them and asks that they decide for themselves why they are fighting. The Panama mass driver is destroyed by ZAFT in retaliation for the blow they took at Alaska. Meanwhile, Erica Simmons presents a reconstructed Strike for the Archangel crew's use."
         },
         {
-          "title": "Mobile Suit Gundam 00",
-          "start": "2027-01-01T08:25:25-06:00",
-          "stop": "2027-01-01T08:50:35-06:00",
-          "episode_title": "Mixed Feelings",
-          "description": "Four months after the destruction of the Africa Tower, Celestial Being faces relentless A-Laws attacks. Tieria urges the crew to take back Veda, so Sumeragi formulates a plan to capture an Innovator, beginning as the A-Laws attack again."
+          "title": "Mobile Suit Gundam SEED",
+          "start": "2027-01-01T06:39:33-06:00",
+          "stop": "2027-01-01T07:04:19-06:00",
+          "episode_title": "Decisive Fire",
+          "description": "To get a hold of Orb's mass driver, the Earth Alliance demands Orb to concede with them or be attacked for siding with ZAFT. Murrue decides the Archangel will support Orb and its crew members are discharged if they no longer wish to fight. Muruta Azrael, leader of Blue Cosmos, attacks Orb with three new mobile suits, the Forbidden, Raider, and Calamity. When Kira starts to have trouble with them, Athrun in the Justice arrives to help."
         },
         {
-          "title": "Mobile Suit SD Gundam",
-          "start": "2027-01-01T08:50:35-06:00",
-          "stop": "2027-01-01T09:07:27-06:00",
-          "episode_title": "Musha, Knight, Command - SD Gundam Scramble"
+          "title": "Mobile Suit Victory Gundam",
+          "start": "2027-01-01T07:04:19-06:00",
+          "stop": "2027-01-01T07:29:16-06:00",
+          "episode_title": "The Search for Shakti",
+          "description": "Shakti, Suzy, Karlmann, and Flanders are rescued by the Zanscare battleship Kelias Guilie. Cronicle conducts a DNA test on Shakti and it is revealed that she is his niece and the daughter of Zanscare's leader, Queen Maria. Meanwhile, Uso, with help from Odelo, Warren, and the kids from the Hiland, sneak out of the Reinforce with a Victory Gundam and Marbet's Zoloat, piloted by Tomache, to find Shakti and the others. The search party is intercepted by two BESPA mobile suits and a battle breaks out after Odelo fires on one of the suits. The search party is saved when the Shrike Team arrives and drives back the enemy mobile suits."
         },
         {
-          "title": "Mobile Suit SD Gundam",
-          "start": "2027-01-01T09:07:27-06:00",
-          "stop": "2027-01-01T09:22:29-06:00",
-          "episode_title": "The Tale of the SD Warring States: World Peace Chapter"
-        },
-        {
-          "title": "Mobile Suit Gundam AGE",
-          "start": "2027-01-01T09:22:29-06:00",
-          "stop": "2027-01-01T09:47:38-06:00",
-          "episode_title": "The Door to the New World",
-          "description": "Asemu and Kio's escape from the Vagans is halted by Ezelcant, piloting the recently completed Gundam Legilis and they find themselves surrounded by the enemy until the Bisidian pirates join the fight to assist them. During their fight, Ezelcant reveals to Kio the true nature of his master plan, the \"Project Eden\"."
+          "title": "Mobile Suit Victory Gundam",
+          "start": "2027-01-01T07:29:16-06:00",
+          "stop": "2027-01-01T07:54:12-06:00",
+          "episode_title": "The Eve Before Battle",
+          "description": "The League Militaire and Earth Federation forces prepare the Hiland's microwave system in the hope of taking down the Kelias Guilie and its fleet."
         },
         {
           "title": "Mobile Suit Gundam AGE",
-          "start": "2027-01-01T09:47:38-06:00",
-          "stop": "2027-01-01T10:12:48-06:00",
-          "episode_title": "Kio's Decision: Together with the Gundam",
-          "description": "After a brief reunion with his family, Kio takes part in a mission to recapture the Federation Lunar base from the Vagans while determined to follow his will to protect everyone, regardless of side, piloting the AGE System's ultimate creation, the Gundam AGE-FX."
+          "start": "2027-01-01T07:54:12-06:00",
+          "stop": "2027-01-01T09:06:50-06:00",
+          "episode_title": "Memory of Eden - Part 1",
+          "description": "(Kidou Senshi Gundam AGE: Memory of Eden, 機動戦士ガンダムAGE MEMORY OF EDEN) is a project to recompile the Second generation of the television series to better illustrate the trials associated with the characters of that of Asemu Asuno and Zeheart Galette in relation to their friendship and their ultimate adversarial relationship as foes on the battlefield."
         },
         {
-          "title": "SD Gundam Force",
-          "start": "2027-01-01T10:12:48-06:00",
-          "stop": "2027-01-01T10:37:10-06:00",
-          "episode_title": "Episode 31"
+          "title": "Mobile Suit Gundam AGE",
+          "start": "2027-01-01T09:06:50-06:00",
+          "stop": "2027-01-01T10:25:42-06:00",
+          "episode_title": "Memory of Eden - Part 2",
+          "description": "Gundam Age Memory of Eden retells the Gundam Age TV story of how the Vagan plan to take over Earth in a war with the Federation."
         },
         {
-          "title": "SD Gundam Force",
-          "start": "2027-01-01T10:37:10-06:00",
-          "stop": "2027-01-01T11:01:29-06:00",
-          "episode_title": "Episode 32"
+          "title": "After War Gundam X",
+          "start": "2027-01-01T10:25:42-06:00",
+          "stop": "2027-01-01T10:50:33-06:00",
+          "episode_title": "I Bid You Farewell",
+          "description": "As the war rages in Asia, other battles are taking place in other places in the world. Ennil El returns home to Saints Island to find it captured by the New UNE and her fiance Miles Goodman executed along with every public official on the island and their families. Angered, she turns to her friend Lumark Kaoto for a new mobile suit."
+        },
+        {
+          "title": "After War Gundam X",
+          "start": "2027-01-01T10:50:33-06:00",
+          "stop": "2027-01-01T11:15:26-06:00",
+          "episode_title": "Is Shooting My Only Option?",
+          "description": "While staying with Yurina Sonohara in a part of Estard occupied by the New UNE, Roybea discovers that she is part of a Resistance force that is fighting against the New UNE to regain independence. As he has breakfast with her the leader, Tessa Tain, of the group comes to visit and ask him to join with them in their fight, and uses his skills as a Gundam pilot to fight for independence. When Roybea refuses, the resistance leader pulls a gun on him, but is stopped by Yurina."
         }
       ],
       "logo": "logos/45.png"
@@ -1023,34 +1050,52 @@ window.GUIDE_DATA = {
       "name": "Gundam Theater",
       "programmes": [
         {
-          "title": "Mobile Suit Zeta Gundam - A New Translation II: Lovers",
-          "start": "2027-01-01T03:45:47-06:00",
-          "stop": "2027-01-01T05:24:18-06:00",
-          "description": "Camille falls in love with the unstable enemy pilot Four Murasame and tries to save her from the destructive influence of the Psycho Gundam."
-        },
-        {
-          "title": "Mobile Suit Gundam: Char's Counterattack",
-          "start": "2027-01-01T05:24:18-06:00",
-          "stop": "2027-01-01T07:25:05-06:00",
-          "description": "Amuro and Char, two best mobile suit (robotic weapons) pilots who fought together against Titans after the Zeon's independence war, must face each other in a fateful duel where the Neo Zeon, led by Char, attempts to drop a gigantic asteroid and its nuclear weapons to Earth in order to cause Nuclear Winter to wipe out the Earth inhabitants."
-        },
-        {
-          "title": "Mobile Suit Gundam: Twilight AXIS Remain of the Red",
-          "start": "2027-01-01T07:25:05-06:00",
-          "stop": "2027-01-01T07:52:34-06:00",
-          "description": "Set months after the events of Mobile Suit Gundam Unicorn, the story focuses on two former Principality of Zeon Remnants, Former Weapons Developer Arlette Almage and Former Test Pilot Danton Hyleg. Both of them are hired by the Earth Federation Forces research team to investigate the remains of the asteroid base Axis. But upon their arrival, they encounter a Cyber Newtype, Quentin Fermo, who pilots the mysterious mobile suit, the RX-78AN-01 Gundam AN-01. Tristan attacks them for unknown reasons."
-        },
-        {
-          "title": "Mobile Suit Gundam GQuuuuuuX -Beginning-",
-          "start": "2027-01-01T07:52:34-06:00",
-          "stop": "2027-01-01T09:14:30-06:00",
-          "description": "In a war between Zeon and Earth Federation, a stolen prototype Gundam vanishes. Years later, a girl with mysterious abilities finds herself piloting a new Gundam in underground mech battles while searching for answers about her powers."
-        },
-        {
           "title": "G-Saviour",
-          "start": "2027-01-01T09:14:30-06:00",
-          "stop": "2027-01-01T10:48:08-06:00",
+          "start": "2027-01-01T04:07:56-06:00",
+          "stop": "2027-01-01T05:41:34-06:00",
           "description": "It's the year UC 0223. With the Earth Federation collapsed, a new govenment has risen: The Congress of Settlement Nations (CONSENT). This new government tries to cover up the discovery of a new enzyme that could change humankind by feeding millions of who are starving to death. However, a rebel group led by Mark Curran tries to prevent this from happening. Their only hope is their new secret weapon: The G-Saviour (Gundam Saviour)."
+        },
+        {
+          "title": "Mobile Suit Gundam - 30th Anniversary Documentary",
+          "start": "2027-01-01T05:41:34-06:00",
+          "stop": "2027-01-01T05:44:41-06:00",
+          "description": "Documentary Blu-ray release from the \"Mobile Suit Gundam\" series commemorating the 30th Anniversary of the anime."
+        },
+        {
+          "title": "The Impression of First Gundam",
+          "start": "2027-01-01T05:44:41-06:00",
+          "stop": "2027-01-01T06:14:37-06:00",
+          "description": "Selected scenes from Kidou Senshi Gundam re-edited for three giant projection screens to give the widescreen feel to the original 4:3 aspect footage. Also computer synchronized to sweeping lights and lasers to simulate space battles."
+        },
+        {
+          "title": "Mobile Suit Gundam 00 The Movie: -A Wakening of the Trailblazer-",
+          "start": "2027-01-01T06:14:37-06:00",
+          "stop": "2027-01-01T08:16:14-06:00",
+          "description": "Humanity battles aliens to stop the destruction of Earth and to achieve an everlasting peace."
+        },
+        {
+          "title": "Mobile Suit Gundam: Iron-Blooded Orphans - Urdr-Hunt: Path of the Little Challenger",
+          "start": "2027-01-01T08:16:14-06:00",
+          "stop": "2027-01-01T09:20:40-06:00",
+          "description": "In P.D.323, Gjallarhorn's intervention in Arbrau led to mobile suit conflict. Mars' Tekkadan youth resolved it. On Venus, now a penal colony, Wistario Afam learns of this as a girl appears offering to guide him in the Urz Hunt race."
+        },
+        {
+          "title": "Mobile Suit Zeta Gundam - A New Translation I: Heirs to the Stars",
+          "start": "2027-01-01T09:20:40-06:00",
+          "stop": "2027-01-01T10:56:00-06:00",
+          "description": "Ten years after the One Year War, Camille Bidan becomes involved in the conflict against the Titans as the pilot of Zeta Gundam."
+        },
+        {
+          "title": "All That Gundam",
+          "start": "2027-01-01T10:56:00-06:00",
+          "stop": "2027-01-01T10:58:00-06:00",
+          "description": "An animated short created for Gundam's 10th anniversary event. One minute in length, it shows some of the popular Gundam models of the first 10 years of the franchise in action. The clip also served as a promotional video for the next Gundam series to be released as it ends with the announcement \"War in the Pocket is coming soon\"."
+        },
+        {
+          "title": "Mobile Suit Gundam: The 08th MS Team - Miller's Report",
+          "start": "2027-01-01T10:58:00-06:00",
+          "stop": "2027-01-01T11:08:14-06:00",
+          "description": "In a future war, a young battle robot pilot suspected of being a spy must face court martial. Meanwhile, the home village of a friend of his is threatened by enemy forces."
         }
       ],
       "logo": "logos/46.png"
@@ -1174,13 +1219,6 @@ window.GUIDE_DATA = {
       "programmes": [
         {
           "title": "Mobile Suit Gundam SEED Destiny",
-          "start": "2027-01-01T04:25:59-06:00",
-          "stop": "2027-01-01T04:50:45-06:00",
-          "episode_title": "The Soldier's Life",
-          "description": "The Minerva lands at ZAFT's Mahamul base, receiving details of its next assignment."
-        },
-        {
-          "title": "Mobile Suit Gundam SEED Destiny",
           "start": "2027-01-01T04:50:45-06:00",
           "stop": "2027-01-01T05:15:32-06:00",
           "episode_title": "Attack the Lohengrin!",
@@ -1293,42 +1331,42 @@ window.GUIDE_DATA = {
       "name": "Fright Night",
       "programmes": [
         {
-          "title": "Leviticus",
-          "start": "2027-01-01T04:00:35-06:00",
-          "stop": "2027-01-01T05:29:38-06:00",
-          "description": "After his father dies, teenager Naim moves with his mother, Arlene, to a devoutly evangelical town in rural Victoria, where he begins a secret romance with local boy Ryan. When the relationship comes to light, the boys are sent to a \"deliverance healer\" for a ritual meant to cure them of their desires. The ritual unleashes an unseen entity that hunts them by taking the shape of the person each victim wants most."
+          "title": "Slaw",
+          "start": "2027-01-01T04:22:27-06:00",
+          "stop": "2027-01-01T05:45:58-06:00",
+          "description": "Two \"foodie\" brothers kidnap and torture those who ruin their \"dining experience\"."
         },
         {
-          "title": "Return of the Killer Shrews",
-          "start": "2027-01-01T05:29:38-06:00",
-          "stop": "2027-01-01T06:54:23-06:00",
-          "description": "Fifty-three years after being attacked by large killer shrews on a remote island and surviving, Captain Thorne Sherman is hired by a reality TV crew to return to the same island. The large killer shrews attack the TV crew in a short time."
-        },
-        {
-          "title": "House of Horrors: Gates of Hell",
-          "start": "2027-01-01T06:54:23-06:00",
-          "stop": "2027-01-01T08:26:03-06:00",
-          "description": "An ancient resurrected evil is loose at Western New York's largest and most terrifying haunted attraction: the House of Horrors. It's goal- to forever open the gates of Hell on Earth."
+          "title": "Red Woods",
+          "start": "2027-01-01T05:45:58-06:00",
+          "stop": "2027-01-01T07:21:28-06:00",
+          "description": "A group of urbex enthusiasts travel to the backwoods of Appalachia to capture footage of abandoned houses, when they unwittingly become the subjects of a much darker video - made by a different kind of \"enthusiast\"."
         },
         {
           "title": "True Blood",
-          "start": "2027-01-01T08:26:03-06:00",
-          "stop": "2027-01-01T09:19:02-06:00",
-          "episode_title": "Who Are You, Really?",
-          "description": "A group flees the Authority compound in the wake of Bill's reincarnation; Sam, Luna and Emma evade guards; Alcide learns about the packmaster job; Andy parents newborn human-faerie hybrids; Governor Truman Burrell vows open season on vampires."
+          "start": "2027-01-01T07:21:28-06:00",
+          "stop": "2027-01-01T08:15:39-06:00",
+          "episode_title": "Frenzy",
+          "description": "With the crisis in Bon Temps careening out of control, Bill seeks out the advice of Sophie-Anne, the Vampire Queen of Louisiana, but must exercise patience before she gives him critical information. Meanwhile, Sookie and Lafayette find that protecting Tara from herself is more difficult than they anticipated; a desperate Sam turns to an unlikely source for assistance; and Jessica tests Hoyt’s allegiance to Maxine."
         },
         {
           "title": "True Blood",
-          "start": "2027-01-01T09:19:02-06:00",
-          "stop": "2027-01-01T10:11:25-06:00",
-          "episode_title": "The Sun",
-          "description": "Jason and Sookie meet a long-lost relative; Tara is victimized by a new government weapon; Eric attempts to thwart the governor's anti-vampire initiatives; Sookie is drawn to a stranger; Alcide and Martha confront Sam about Emma's future."
+          "start": "2027-01-01T08:15:39-06:00",
+          "stop": "2027-01-01T09:14:06-06:00",
+          "episode_title": "Beyond Here Lies Nothin'",
+          "description": "Bon Temps reaches a fever pitch as Maryann prepares for her ultimate bestial sacrifice, conscripting Sookie to be Maid of Honor at the bloody nuptials. Meanwhile, Sophie-Anne warns Eric to keep the lid on Bill's inquisitiveness; Jason leads Andy into the heroic abyss; and Hoyt struggles with Maxine's endless stream of insults. Deliberating on what may be his final move to save Sookie and the town, Sam places his trust, and his life, in a most unlikely ally"
         },
         {
-          "title": "Terror Squad",
-          "start": "2027-01-01T10:11:25-06:00",
-          "stop": "2027-01-01T11:45:16-06:00",
-          "description": "Libyan terrorists attack a nuclear power plant. Pursued by police the terrorists flee in an exciting chase sequence and end up taking a high school class as hostage. The lead terrorists then have to negotiate with a tough as nails police chief."
+          "title": "Pro-Life",
+          "start": "2027-01-01T09:14:06-06:00",
+          "stop": "2027-01-01T10:12:09-06:00",
+          "description": "Angelique, a traumatized fifteen year old, is taken to an abortion clinic to end her pregnancy. However, her deeply religious father and three brothers are out to make sure the baby lives."
+        },
+        {
+          "title": "Stupid Games",
+          "start": "2027-01-01T10:12:09-06:00",
+          "stop": "2027-01-01T11:39:46-06:00",
+          "description": "A girl's discreet attempt to assess her one night stand and his friends takes a deadly turn when she and her roommates host a dinner party where they unknowingly unleash a malevolent force."
         }
       ],
       "logo": "logos/56.png"
@@ -1340,34 +1378,55 @@ window.GUIDE_DATA = {
       "programmes": [
         {
           "title": "Godzilla vs. Biollante",
-          "start": "2027-01-01T04:42:39-06:00",
-          "stop": "2027-01-01T06:28:04-06:00",
+          "start": "2027-01-01T03:27:40-06:00",
+          "stop": "2027-01-01T05:13:05-06:00",
           "description": "A grief-stricken scientist accidentally creates a monstrous hybrid called Biollante through gene splicing experiments while attempting to revive his late daughter. Godzilla soon escapes from his volcanic prison and ends up on a collision course with this mutant creature which shares his DNA."
         },
         {
-          "title": "Tremors",
-          "start": "2027-01-01T06:28:04-06:00",
-          "stop": "2027-01-01T08:04:35-06:00",
-          "description": "A small town gradually becomes aware of a strange creature which picks off people one by one. But what is this creature, and where is it? At the same time, a seismologist is working in the area, she detects _tremors_. The creature lives underground, and can 'pop up' without warning. Trapped in their town, the town-folk have no escape."
-        },
-        {
-          "title": "Godzilla vs. Mechagodzilla",
-          "start": "2027-01-01T08:04:35-06:00",
-          "stop": "2027-01-01T09:29:44-06:00",
-          "description": "Aliens intend to take over the planet and, just in case Godzilla tries to interfere, have built a mechanical version of him to put an end to his interference. The Earth humans summon the legendary King Shîsâ to assist Godzilla in the battle."
+          "title": "Ultraman",
+          "start": "2027-01-01T05:13:05-06:00",
+          "stop": "2027-01-01T05:39:17-06:00",
+          "episode_title": "Oil S.O.S.",
+          "description": "An enormous starfish monster that feeds on petroleum products is preying upon oil tankers in Tokyo Bay. Before long, it sets its sights on bigger game: a massive oil storage facility in the port. Only the Science Patrol and Ultraman have the power to stop it before Japan's energy supplies are cut off!"
         },
         {
           "title": "Ultraman",
-          "start": "2027-01-01T09:29:44-06:00",
-          "stop": "2027-01-01T09:55:55-06:00",
-          "episode_title": "The Little Hero",
-          "description": "When Pigmon, the cute human-sized monster thought to have been killed in Episode 8, inexplicably re-appears in the toy section of a department store, the Science Patrol learns that a giant creature with the ability to resurrect monsters has appeared in Japan."
+          "start": "2027-01-01T05:39:17-06:00",
+          "stop": "2027-01-01T06:05:28-06:00",
+          "episode_title": "The Pearl Oyster Protection Directive",
+          "description": "A strange creature with the face of a frog and the body of a whale is attacking pearl farms on the Japanese coastline. When napalm bombs and electrical nets fail to stop the rampage, Ultraman comes to the rescue!"
         },
         {
           "title": "Godzilla vs. King Ghidorah",
-          "start": "2027-01-01T09:55:55-06:00",
-          "stop": "2027-01-01T11:39:36-06:00",
+          "start": "2027-01-01T06:05:28-06:00",
+          "stop": "2027-01-01T07:49:09-06:00",
           "description": "The Futurians, time-travelers from the 23rd century, arrive in Japan to warn them of the nation's destruction under Godzilla. They offer to help erase Godzilla from history by preventing his creation. With Godzilla seemingly gone, a new monster emerges as the Futurians' true intentions are revealed."
+        },
+        {
+          "title": "Godzilla vs. Megalon",
+          "start": "2027-01-01T07:49:09-06:00",
+          "stop": "2027-01-01T09:11:33-06:00",
+          "description": "Inventor Goro Ibuki creates a humanoid robot named Jet Jaguar. It is soon seized by an undersea race of people called the Seatopians. Using Jet Jaguar as a guide, the Seatopians send Megalon as vengeance for the nuclear tests that have devastated their society."
+        },
+        {
+          "title": "Ultraman",
+          "start": "2027-01-01T09:11:33-06:00",
+          "stop": "2027-01-01T09:37:44-06:00",
+          "episode_title": "The Forbidden Words",
+          "description": "Hayata and the other Science Patrol members are trapped by the malevolent alien invader Mefilas, who proceeds to briefly turn Fuji into a giant monster herself before resurrecting doppelgangers of Ultraman's previous enemies Baltan Alien, the Kemurian, and Zarab Alien."
+        },
+        {
+          "title": "Ultraman",
+          "start": "2027-01-01T09:37:44-06:00",
+          "stop": "2027-01-01T10:03:56-06:00",
+          "episode_title": "Gift From the Sky",
+          "description": "When the Science Patrol investigates a strange meteor fallen to Earth, they realize it's actually a super-heavy giant monster that proves impervious to their attacks. After trying a variety of techniques to subdue the creature without success, it's up to Ultraman to step in and save the day."
+        },
+        {
+          "title": "Gamera: The Guardian of the Universe",
+          "start": "2027-01-01T10:03:56-06:00",
+          "stop": "2027-01-01T11:40:11-06:00",
+          "description": "An ornithologist investigates reports of a monstrous new species of bird just as a teenage girl is gifted an amulet found on mysterious atoll. As the creatures begin to attack, an ancient guardian with a bond to the girl emerges."
         }
       ],
       "logo": "logos/62.png"
@@ -1378,66 +1437,67 @@ window.GUIDE_DATA = {
       "name": "Sci-Fi",
       "programmes": [
         {
-          "title": "Doctor Who",
-          "start": "2027-01-01T03:39:31-06:00",
-          "stop": "2027-01-01T05:06:10-06:00",
-          "description": "The newly-regenerated Doctor takes on the Master on the turn of the millennium, 31 December 1999."
+          "title": "Star Trek: Deep Space Nine",
+          "start": "2027-01-01T04:38:04-06:00",
+          "stop": "2027-01-01T05:24:27-06:00",
+          "episode_title": "Past Tense (1)",
+          "description": "Stardate: 48481.2. Sisko, Bashir and Dax are accidentally sent to San Francisco in the 21st century due to a transporter malfunction, and must figure out how to get back without changing the time line."
         },
         {
-          "title": "Travelers (2016)",
-          "start": "2027-01-01T05:06:10-06:00",
-          "stop": "2027-01-01T05:52:21-06:00",
-          "episode_title": "Ave Machina",
-          "description": "Grant MacLaren and his team find themselves in FBI custody with no means of escape, while a mysterious new traveler reveals secrets to his psychiatrist."
+          "title": "Star Trek: Deep Space Nine",
+          "start": "2027-01-01T05:24:27-06:00",
+          "stop": "2027-01-01T06:10:50-06:00",
+          "episode_title": "Past Tense (2)",
+          "description": "Stardate: 48481.2. Sisko is forced to take the place of a key historical figure on Earth in 2024 in order to preserve the timeline."
         },
         {
-          "title": "Travelers (2016)",
-          "start": "2027-01-01T05:52:21-06:00",
-          "stop": "2027-01-01T06:38:49-06:00",
-          "episode_title": "Protocol 4",
-          "description": "Philip makes an unexpected connection, Marcy helps David cope with his trauma, and MacLaren discovers a shocking truth that Kathryn has been hiding from him."
+          "title": "Star Trek: Enterprise",
+          "start": "2027-01-01T06:10:50-06:00",
+          "stop": "2027-01-01T06:52:21-06:00",
+          "episode_title": "The Crossing",
+          "description": "Noncorporeal aliens possess the bodies of the Enterprise crew."
         },
         {
-          "title": "Warehouse 13",
-          "start": "2027-01-01T06:38:49-06:00",
-          "stop": "2027-01-01T07:22:55-06:00",
-          "episode_title": "Insatiable",
-          "description": "Ithaca, New York, calls the team's attention when a frosty-breathed, flesh-craving zombie attacks an amorous couple. After capturing it, and immobilizing a second zombie accosting brothers at a frat house, Pete gets bitten, but it's Myka who contracts the zombie-like conditions, leading Artie to reassess their plight. Claudia, meanwhile, bumps into a Warehouse artifact that forewarns her of Death's approach."
+          "title": "Star Trek: Enterprise",
+          "start": "2027-01-01T06:52:21-06:00",
+          "stop": "2027-01-01T07:33:54-06:00",
+          "episode_title": "Judgment",
+          "description": "In a Klingon tribunal, Archer stands accused of aiding fugitives of the Empire and faces death if found guilty."
         },
         {
-          "title": "Warehouse 13",
-          "start": "2027-01-01T07:22:55-06:00",
-          "stop": "2027-01-01T08:07:03-06:00",
-          "episode_title": "Emily Lake (1)",
-          "description": "As Sykes begins his end game, the agents discover that Helena is still alive... and teaching high school literature. Meanwhile, Jane reveals the full extent of her plan but one agent will lose their life carrying it out."
+          "title": "Babylon 5",
+          "start": "2027-01-01T07:33:54-06:00",
+          "stop": "2027-01-01T08:16:55-06:00",
+          "episode_title": "Born to the Purple",
+          "description": "When it comes to political manipulation, Londo Mollari knows where the skeletons are buried: his \"purple files\" hold scandalous secrets about Centauri's royal families. But when it comes to love, even wily Londo may fall victim to a plan to seduce those hush-hush tales from him."
+        },
+        {
+          "title": "Babylon 5",
+          "start": "2027-01-01T08:16:55-06:00",
+          "stop": "2027-01-01T08:59:51-06:00",
+          "episode_title": "Infection",
+          "description": "Dr. Franklin gets a visit from an old friend and former mentor, xenoarchaeologist Dr. Vance Hendricks who wants Franklin's help to analyze some organic artifacts he found on a dead world. But the artifacts seem to have a will of their own and start to manipulate Hendricks' assistant."
+        },
+        {
+          "title": "Star Trek",
+          "start": "2027-01-01T08:59:51-06:00",
+          "stop": "2027-01-01T09:51:14-06:00",
+          "episode_title": "All Our Yesterdays",
+          "description": "Kirk, Spock and McCoy are trapped in two parts of another planet's past - a world threatened with destruction when its sun goes supernova."
+        },
+        {
+          "title": "Star Trek",
+          "start": "2027-01-01T09:51:14-06:00",
+          "stop": "2027-01-01T10:42:51-06:00",
+          "episode_title": "Turnabout Intruder",
+          "description": "The Enterprise is in danger when Janice Lester, one of Kirk's former lovers, steals his body."
         },
         {
           "title": "The X-Files",
-          "start": "2027-01-01T08:07:03-06:00",
-          "stop": "2027-01-01T08:52:03-06:00",
-          "episode_title": "Medusa",
-          "description": "Scully and Doggett must race against the clock to investigate and fight off a contagion lurking in the subway tunnels of Boston."
-        },
-        {
-          "title": "The X-Files",
-          "start": "2027-01-01T08:52:03-06:00",
-          "stop": "2027-01-01T09:37:14-06:00",
-          "episode_title": "Per Manum",
-          "description": "When Scully and Doggett are contacted by a man who claims his wife was murdered shortly after giving birth to an alien baby, Scully digs deeper into reports of alien fertilization on humans, and she begins to question her own pregnancy and its conception."
-        },
-        {
-          "title": "Battlestar Galactica (2003)",
-          "start": "2027-01-01T09:37:14-06:00",
-          "stop": "2027-01-01T10:20:07-06:00",
-          "episode_title": "The Captain's Hand",
-          "description": "Apollo assists in the search for a missing Raptor team as the new commander of the Pegasus grows increasingly unstable."
-        },
-        {
-          "title": "Battlestar Galactica (2003)",
-          "start": "2027-01-01T10:20:07-06:00",
-          "stop": "2027-01-01T11:02:33-06:00",
-          "episode_title": "Downloaded",
-          "description": "After Boomer's consciousness is downloaded into a new body following her death, she struggles with her new life on Cylon-occupied Caprica. Number Six is asked to help Boomer adjust to her new role in Cylon society."
+          "start": "2027-01-01T10:42:51-06:00",
+          "stop": "2027-01-01T11:28:30-06:00",
+          "episode_title": "Memento Mori",
+          "description": "Scully's recent failing health is revealed to be an inoperable cancer in her skull, which appears to be common among abductees and she attempts to come to terms with her condition. Meanwhile, Mulder and the Lone Gunmen break into a high-security research lab to find the cure that could save her life."
         }
       ],
       "logo": "logos/64.png"
@@ -1449,66 +1509,66 @@ window.GUIDE_DATA = {
       "programmes": [
         {
           "title": "Stargate SG-1",
-          "start": "2027-01-01T04:23:15-06:00",
-          "stop": "2027-01-01T05:06:07-06:00",
-          "episode_title": "Zero Hour",
-          "description": "General O'Neill tries to settle into his new job, but faces never-ending crises - including the capture of SG-1 by the Goa'uld."
-        },
-        {
-          "title": "Stargate Atlantis",
-          "start": "2027-01-01T05:06:07-06:00",
-          "stop": "2027-01-01T05:48:55-06:00",
-          "episode_title": "Suspicion",
-          "description": "After a series of run-ins with the Wraith, the team begins to suspect their Athosian allies of having a spy in their midst."
-        },
-        {
-          "title": "Stargate Atlantis",
-          "start": "2027-01-01T05:48:55-06:00",
-          "stop": "2027-01-01T06:31:42-06:00",
-          "episode_title": "Childhood's End",
-          "description": "Sheppard and the team visit a world where no one is over 24 years old -- because of a ritual suicide practice they believe keeps the Wraith at bay."
+          "start": "2027-01-01T04:59:29-06:00",
+          "stop": "2027-01-01T05:42:34-06:00",
+          "episode_title": "Unnatural Selection (2)",
+          "description": "The team is called into battle unexpectedly when the Asgard homeworld is overrun by Replicators -- which have evolved into a startling new form."
         },
         {
           "title": "Stargate SG-1",
-          "start": "2027-01-01T06:31:42-06:00",
-          "stop": "2027-01-01T07:14:51-06:00",
-          "episode_title": "Fragile Balance",
-          "description": "A teenage boy shows up at the SGC claiming to be Jack O'Neill. He recalls a dream in which an Asgard was studying him. They determine that they must find this Asgard to fix what has been done to Jack."
+          "start": "2027-01-01T05:42:34-06:00",
+          "stop": "2027-01-01T06:27:40-06:00",
+          "episode_title": "Enigma",
+          "description": "The SG-1 team rescues a group of advanced humans from a planet near destruction, and must find a new home for the refugees before the Pentagon gets their hands on them."
         },
         {
           "title": "Stargate SG-1",
-          "start": "2027-01-01T07:14:51-06:00",
-          "stop": "2027-01-01T07:57:59-06:00",
-          "episode_title": "Orpheus",
-          "description": "In a firefight with Jaffa, Teal'c takes a staff blast to the gut. Without his symbiote, he cannot regenerate as he once did. Daniel feels that he cannot remember something important, so he goes searching through the logs for any sign of his lost knowledge. Teal'c expresses his feelings that the Tretonin has made him weak."
-        },
-        {
-          "title": "Stargate Universe",
-          "start": "2027-01-01T07:57:59-06:00",
-          "stop": "2027-01-01T08:41:08-06:00",
-          "episode_title": "Intervention (3)",
-          "description": "Everett and the crew continue their efforts to save Destiny while holding off the Lucian Alliance invaders."
-        },
-        {
-          "title": "Stargate Universe",
-          "start": "2027-01-01T08:41:08-06:00",
-          "stop": "2027-01-01T09:24:25-06:00",
-          "episode_title": "Aftermath",
-          "description": "Desperate for food and water, Rush directs the ship to a planet that has been locked out of Destiny's controls. Young and Wray clash over what to do with the Alliance prisoners."
+          "start": "2027-01-01T06:27:40-06:00",
+          "stop": "2027-01-01T07:12:46-06:00",
+          "episode_title": "Solitudes",
+          "description": "Colonel O'Neill and Captain Carter are separated from Jackson and Teal'c during a Stargate journey, and are trapped on a desolate ice world with no way of escape."
         },
         {
           "title": "Stargate Atlantis",
-          "start": "2027-01-01T09:24:25-06:00",
-          "stop": "2027-01-01T10:08:51-06:00",
-          "episode_title": "Sunday",
-          "description": "The team tries to relax during a mandatory day off, until an explosion leaves three people dead -- and reveals that one scientist is a walking time bomb."
+          "start": "2027-01-01T07:12:46-06:00",
+          "stop": "2027-01-01T07:55:25-06:00",
+          "episode_title": "Broken Ties",
+          "description": "Ronon Dex is captured by Tyre, who wants to hand him to the Wraith in order to maintain his role in their circle. However, when the deal turns sour, and Tyre is left for dead, the Atlantis expedition persuade him to take back their friend. Meanwhile, The Wraith turn Ronon into a Wraith worshipper."
         },
         {
           "title": "Stargate Atlantis",
-          "start": "2027-01-01T10:08:51-06:00",
-          "stop": "2027-01-01T10:53:18-06:00",
-          "episode_title": "Submersion",
-          "description": "The team discovers an Ancient drilling station deep beneath the surface of the ocean, only to find that a Wraith queen is still alive there."
+          "start": "2027-01-01T07:55:25-06:00",
+          "stop": "2027-01-01T08:38:06-06:00",
+          "episode_title": "The Daedalus Variations",
+          "description": "The Atlantis expedition mysteriously finds the Daedalus, abandoned and drifting in space. When Lt. Colonel John Sheppard's team come to investigate, the ship mysteriously disappears. They soon discover that the ship is actually an alternate Daedalus from a Alternate reality, and the team must find a way back to their Universe or risk being stranded forever in an unfamiliar reality."
+        },
+        {
+          "title": "Stargate SG-1",
+          "start": "2027-01-01T08:38:06-06:00",
+          "stop": "2027-01-01T09:20:52-06:00",
+          "episode_title": "Crusade",
+          "description": "Vala Mal Doran makes contact with Stargate Command from the Ori home galaxy, and tells the story of her life undercover in a village of followers building the Ori's invasion fleet."
+        },
+        {
+          "title": "Stargate SG-1",
+          "start": "2027-01-01T09:20:52-06:00",
+          "stop": "2027-01-01T10:03:31-06:00",
+          "episode_title": "Camelot",
+          "description": "SG-1 discovers the village of Camelot on an alien world, and must face Merlin's security system when they go in search of an Ancient weapon. Elsewhere, Earth and its allies assemble a fleet when a working Ori Supergate is discovered."
+        },
+        {
+          "title": "Stargate SG-1",
+          "start": "2027-01-01T10:03:31-06:00",
+          "stop": "2027-01-01T10:46:51-06:00",
+          "episode_title": "Learning Curve",
+          "description": "SG-1 discovers a planet where children are used to acquire knowledge for the entire population, then discarded."
+        },
+        {
+          "title": "Stargate SG-1",
+          "start": "2027-01-01T10:46:51-06:00",
+          "stop": "2027-01-01T11:30:10-06:00",
+          "episode_title": "Point of View",
+          "description": "SG-1 must free an alternate reality Earth from a Goa'uld invasion after duplicates of Samantha Carter and Charles Kawalsky come through the quantum mirror."
         }
       ],
       "logo": "logos/65.png"
@@ -1520,59 +1580,66 @@ window.GUIDE_DATA = {
       "programmes": [
         {
           "title": "Star Trek: The Next Generation",
-          "start": "2027-01-01T04:37:38-06:00",
-          "stop": "2027-01-01T05:21:30-06:00",
-          "episode_title": "Night Terrors",
-          "description": "Stardate: 44631.2. Troi faces a recurring nightmare when the Enterprise is caught in a rift in space. Soon, the crew begins to slip into insanity through dream deprivation."
+          "start": "2027-01-01T04:49:11-06:00",
+          "stop": "2027-01-01T05:32:41-06:00",
+          "episode_title": "Birthright (1)",
+          "description": "Stardate: 46578.4. While visiting Deep Space Nine, Worf learns that his father is still alive and being held captive in a secret Romulan prison camp."
+        },
+        {
+          "title": "Star Trek: Deep Space Nine",
+          "start": "2027-01-01T05:32:41-06:00",
+          "stop": "2027-01-01T06:19:06-06:00",
+          "episode_title": "The Siege (3)",
+          "description": "Stardate: Unknown. As a \"Circle\"-led Bajoran military tries to occupy the station, a skeleton crew led by Sisko fight to reveal \"The Circle's\" big secret before they are forced to evacuate themselves. Meanwhile, Kira and Dax lead a mission to reveal the truth about \"The Circle\" on Bajor."
+        },
+        {
+          "title": "Star Trek: Deep Space Nine",
+          "start": "2027-01-01T06:19:06-06:00",
+          "stop": "2027-01-01T07:05:34-06:00",
+          "episode_title": "Invasive Procedures",
+          "description": "Stardate: 47182.1. A jealous Trill, who had waited his entire life to receive a symbiont but never had, decides to steal one. . . Dax's!"
+        },
+        {
+          "title": "Star Trek: Enterprise",
+          "start": "2027-01-01T07:05:34-06:00",
+          "stop": "2027-01-01T07:48:10-06:00",
+          "episode_title": "Azati Prime",
+          "description": "Archer sets out on a suicide mission to destroy the Xindi superweapon as Enterprise faces a brutal attack."
+        },
+        {
+          "title": "Star Trek: Enterprise",
+          "start": "2027-01-01T07:48:10-06:00",
+          "stop": "2027-01-01T08:31:38-06:00",
+          "episode_title": "Damage",
+          "description": "Captain Archer has been returned to Enterprise by the Xindi council awaiting a hearing. But after a heavy attack by the Reptilians, Enterprise is stranded without a functional warp drive. They meet another ship in trouble because of space anomalies. The ship's captain isn't willing to trade in their warp coil and Archer must make a tough decision. Meanwhile T'Pol is having some strange sensations and can't control her emotions."
+        },
+        {
+          "title": "Star Trek: Voyager",
+          "start": "2027-01-01T08:31:38-06:00",
+          "stop": "2027-01-01T09:16:30-06:00",
+          "episode_title": "Lineage",
+          "description": "Stardate: 54452.6 - When B'Elanna learns she is pregnant, she tries to proactively repress her child's Klingon heritage on the basis of her own troubled past."
+        },
+        {
+          "title": "Star Trek: Voyager",
+          "start": "2027-01-01T09:16:30-06:00",
+          "stop": "2027-01-01T10:01:25-06:00",
+          "episode_title": "Repentance",
+          "description": "Stardate: 54474.6 - When Voyager provides emergency transportation for alien prisoners sentenced to die, a medical procedure unexpectedly and radically changes the values and temperament of one of the prisoners."
         },
         {
           "title": "Star Trek: The Next Generation",
-          "start": "2027-01-01T05:21:30-06:00",
-          "stop": "2027-01-01T06:05:18-06:00",
-          "episode_title": "Identity Crisis",
-          "description": "Stardate: 44664.5. Geordi and a former crew mate begin evolving into bizarre creatures when they return to a planet both of them were on during an Away Mission five years earlier."
+          "start": "2027-01-01T10:01:25-06:00",
+          "stop": "2027-01-01T10:44:50-06:00",
+          "episode_title": "Dark Page",
+          "description": "Stardate: 47254.1. Lwaxana Troi collapses with a repressed memory related illness. Her only chance for survival is if Deanna can probe her subconscious and find out what is killing her. However, the secret Lwaxana holds is deeper than Deanna imagined."
         },
         {
-          "title": "Star Trek: Deep Space Nine",
-          "start": "2027-01-01T06:05:18-06:00",
-          "stop": "2027-01-01T06:51:41-06:00",
-          "episode_title": "Family Business",
-          "description": "Stardate: Unknown. Quark and Rom return to the Ferengi home world because their mother has broken the law - by wearing clothes and earning profits, forbidden for women in Ferengi society."
-        },
-        {
-          "title": "Star Trek: Deep Space Nine",
-          "start": "2027-01-01T06:51:41-06:00",
-          "stop": "2027-01-01T07:38:04-06:00",
-          "episode_title": "Shakaar",
-          "description": "Stardate: Unknown. News arrives that Kai Winn has also become Bajor's political leader. She asks Kira to negotiate with an old resistance friend about returning soil reclamators."
-        },
-        {
-          "title": "Star Trek",
-          "start": "2027-01-01T07:38:04-06:00",
-          "stop": "2027-01-01T08:29:39-06:00",
-          "episode_title": "Spock's Brain",
-          "description": "An alien female beams aboard the ship and, after incapacitating the rest of the crew, surgically removes Spock's brain. Kirk and the crew have just hours to locate and replace it before Spock's body dies."
-        },
-        {
-          "title": "Star Trek",
-          "start": "2027-01-01T08:29:39-06:00",
-          "stop": "2027-01-01T09:21:15-06:00",
-          "episode_title": "The Enterprise Incident",
-          "description": "The crew of the Enterprise are on a secret mission to steal a Romulan cloaking device."
-        },
-        {
-          "title": "Star Trek: Voyager",
-          "start": "2027-01-01T09:21:15-06:00",
-          "stop": "2027-01-01T10:08:02-06:00",
-          "episode_title": "Tattoo",
-          "description": "Stardate: Unknown. Upon discovering a cultural symbol drawn in the ground on a planet that was used by his ancestors to 'heal the land', Chakotay tries to contact the beings his tribe called the 'Sky Spirits.'"
-        },
-        {
-          "title": "Star Trek: Voyager",
-          "start": "2027-01-01T10:08:02-06:00",
-          "stop": "2027-01-01T10:54:50-06:00",
-          "episode_title": "Cold Fire",
-          "description": "Stardate: 49164.8. The crew of Voyager make contact with the Caretaker's mate, Suspiria, and a community of Ocampa that have been living on her Array. One of the Ocampa begins to train Kes in growing her psychic abilities, but pushes her to become more powerful than she can control."
+          "title": "Star Trek: The Next Generation",
+          "start": "2027-01-01T10:44:50-06:00",
+          "stop": "2027-01-01T11:28:00-06:00",
+          "episode_title": "Attached",
+          "description": "Captain Picard and Dr. Crusher discover things about one another when they are captured by an opposing alien race, due to the fact that the Enterprise has come to allow the planet's other civilization the choice of being part of the Federation."
         }
       ],
       "logo": "logos/66.png"
@@ -1583,86 +1650,88 @@ window.GUIDE_DATA = {
       "name": "Comedy",
       "programmes": [
         {
-          "title": "The Naked Gun 2½: The Smell of Fear",
-          "start": "2027-01-01T03:23:23-06:00",
-          "stop": "2027-01-01T04:49:23-06:00",
-          "description": "Lieutenant Frank Drebin discovers that his ex-girlfriend's new beau is involved in a plot to kidnap a scientist who advocates solar energy."
+          "title": "Home Improvement",
+          "start": "2027-01-01T04:57:16-06:00",
+          "stop": "2027-01-01T05:21:15-06:00",
+          "episode_title": "Don't Tell Momma",
+          "description": "Jill dents the car, so Tim decides to fix it but he accidently drops a three ton beam on it and tries to hide it from Jill. Meanwhile, Brad and Randy are kicked off of the school bus for gluing Vinnie McGurn's, a bully's, butt."
         },
         {
-          "title": "Moonlighting",
-          "start": "2027-01-01T04:49:23-06:00",
-          "stop": "2027-01-01T05:36:01-06:00",
-          "episode_title": "When Girls Collide (1)",
-          "description": "Maddie's cousin comes to town and David is smitten by her, and it is reciprocated. They spend a lot of time together and end up in bed, which upsets Maddie as her cousin is married and she is still confused about her feelings for David."
-        },
-        {
-          "title": "Moonlighting",
-          "start": "2027-01-01T05:36:01-06:00",
-          "stop": "2027-01-01T06:24:38-06:00",
-          "episode_title": "In 'N Outlaws",
-          "description": "Agnes is apprehensive about meeting Herbert's family at a party, and then she is also called up for jury duty. Agnes is the lone standout in the jury that causes her to be sequestered. Herbert decides to solve the crime to free her."
-        },
-        {
-          "title": "The Office (US)",
-          "start": "2027-01-01T06:24:38-06:00",
-          "stop": "2027-01-01T06:47:31-06:00",
-          "episode_title": "Suit Warehouse",
-          "description": "Clark brings an espresso maker to the office. Dwight and Clark pretend to be a father-and-son to land a sale. Darryl goes on an interview at Jim's company, where Pam drops by unexpectedly."
-        },
-        {
-          "title": "The Office (US)",
-          "start": "2027-01-01T06:47:31-06:00",
-          "stop": "2027-01-01T07:10:29-06:00",
-          "episode_title": "Customer Loyalty",
-          "description": "Dwight learns that Darryl is working at Jim's company. Dwight decides to teach everyone about company loyalty. Erin is flirting with Pete, and Nellie feels she is the one that pushed them together. Cece has a dance recital and Jim misses it."
-        },
-        {
-          "title": "Spin City",
-          "start": "2027-01-01T07:10:29-06:00",
-          "stop": "2027-01-01T07:33:00-06:00",
-          "episode_title": "Rags to Riches",
-          "description": "Caitlin surprises Charlie on his birthday by inviting his father, Ray, for a visit. What no one knows is that Ray is a con man who abandoned Charlie as a child, and who's about to con his way through City Hall as well. Meanwhile, Paul makes every effort to comfort Carter about Rags, who has passed into the great doggy beyond."
-        },
-        {
-          "title": "Spin City",
-          "start": "2027-01-01T07:33:00-06:00",
-          "stop": "2027-01-01T07:55:32-06:00",
-          "episode_title": "Sex, Lies and Video Date",
-          "description": "Randall asks Charlie to keep tabs on his niece Stephanie, who makes passes at him. Paul's latest gaff is of the romantic variety and takes place on a \"Blind Date\" TV show. Carter buys an expensive coat and Randall purchases a new Corvette."
-        },
-        {
-          "title": "Cheers",
-          "start": "2027-01-01T07:55:32-06:00",
-          "stop": "2027-01-01T08:19:57-06:00",
-          "episode_title": "Go Make",
-          "description": "Sam and Rebecca let their imaginations run free during a weekend of baby-making and dream up different versions of their future progeny."
-        },
-        {
-          "title": "Cheers",
-          "start": "2027-01-01T08:19:57-06:00",
-          "stop": "2027-01-01T08:44:23-06:00",
-          "episode_title": "Don't Shoot... I'm Only the Psychiatrist",
-          "description": "Cliff and Norm help Frasier's low-esteem self-help group really help themselves and Woody trims Sam's hair."
-        },
-        {
-          "title": "The Flintstones",
-          "start": "2027-01-01T08:44:23-06:00",
-          "stop": "2027-01-01T10:15:56-06:00",
-          "description": "Modern Stone Age family the Flintstones hit the big screen in this live-action version of the classic cartoon. Fred helps Barney adopt a child. Barney sees an opportunity to repay him when Slate Mining tests its employees to find a new executive. But no good deed goes unpunished."
+          "title": "Home Improvement",
+          "start": "2027-01-01T05:21:15-06:00",
+          "stop": "2027-01-01T05:45:06-06:00",
+          "episode_title": "Death Begins at Forty",
+          "description": "Harry from the hardware store has a mild heart attack as Tim turns 40. Tim is worried and goes off the deep end about getting healthy. The boys give him a Tool Man figure made out of tools, and Jill gets him a ride on a jet (more power!)."
         },
         {
           "title": "The King of Queens",
-          "start": "2027-01-01T10:15:56-06:00",
-          "stop": "2027-01-01T10:38:45-06:00",
-          "episode_title": "Sold-Y Locks",
-          "description": "Doug and Carrie are having dinner at a restaurant and a man keeps looking at her. Doug goes over to him and he tells Doug Carrie's hair is worth 3,000 dollar on the wig market. Doug and Carrie decide to get her hair cut so they can go on a cruise with Deacon and Kelly. However, Carrie's new haircut isn't what Doug had hoped for. Meanwhile Arthur thinks he might not be Carrie's father and decides to investigate this."
+          "start": "2027-01-01T05:45:06-06:00",
+          "stop": "2027-01-01T06:08:37-06:00",
+          "episode_title": "Ticker Treat",
+          "description": "Arthur forbids Halloween to be celebrated in the house, and Doug, fed up with Arthur's demands, defiantly decorates the house with Halloween decorations, which scares Arthur into the hospital. Once Doug finds out why Arthur hates Halloween, he attempts to find a way to make his father-in-law feel better, which is more difficult than he initially thought. Meanwhile, Deacon is concerned with his son's choice of Halloween costume."
         },
         {
           "title": "The King of Queens",
-          "start": "2027-01-01T10:38:45-06:00",
-          "stop": "2027-01-01T11:01:33-06:00",
-          "episode_title": "Emotional Rollercoaster",
-          "description": "Doug's lie to get Carrie to let him ride a rollercoaster at an amusement park blows up in his face. Meanwhile, Arthur lets Deacon shuttle him around in a wheelchair so they can jump to the front of the park's lines and Danny and Spence search for girls to pick up."
+          "start": "2027-01-01T06:08:37-06:00",
+          "stop": "2027-01-01T06:32:09-06:00",
+          "episode_title": "Lyin' Hearted",
+          "description": "While Arthur is hospitalized, Carrie begins to doubt her love for him when she discovers that, for selfish reasons, he concealed a college acceptance letter to her that would have gotten her into her dream university after high school."
+        },
+        {
+          "title": "MXC",
+          "start": "2027-01-01T06:32:09-06:00",
+          "stop": "2027-01-01T06:53:04-06:00",
+          "episode_title": "Pro Athletes vs. Super Models",
+          "description": "The battle rages on as MXC brings together the bulked-up needle users and the throwing-up salad shooters when pumped-up hulks meet three-inch pumps. The MXC Players return with \"Steroids to Heaven\", and we are introduced to the new Miss Hawaiian Tropic Fever. Games include: Eat Shitake; Spit Ball; Irritable Bowl Syndrome; Log Drop"
+        },
+        {
+          "title": "MXC",
+          "start": "2027-01-01T06:53:04-06:00",
+          "stop": "2027-01-01T07:13:58-06:00",
+          "episode_title": "Celebrity Justice vs. TV Motor Sports Shows",
+          "description": "The oil and the legal briefs will fly when MXC brings out the TV car show buffs against the legal analysts for this all-out war. Also, Vic and Kenny drive through downtown Los Angeles shooting celebrities at will, and the MXC Players present \"Crime And No Punishment\". Games include: Sack Lunch; Wall Buggers; Little Man in the Boat; Brass Balls"
+        },
+        {
+          "title": "Barry",
+          "start": "2027-01-01T07:13:58-06:00",
+          "stop": "2027-01-01T07:45:11-06:00",
+          "episode_title": "Chapter Three: Make the Unsafe Choice",
+          "description": "Barry misses an acting class to honor an obligation. The detectives try to piece together a murder puzzle. Sally makes a mistake during an audition, and turns to Barry for comfort. The Chechens rejoice when a legendary assassin arrives."
+        },
+        {
+          "title": "Barry",
+          "start": "2027-01-01T07:45:11-06:00",
+          "stop": "2027-01-01T08:14:59-06:00",
+          "episode_title": "Chapter Four: Commit ... to YOU",
+          "description": "Barry finds that distancing himself from Fuches and the Chechens might be harder than he thought. Sally is dismayed to learn that an audition arranged by a prospective agent has strings attached. Gene promises Ross a bombshell, but only over dinner. Barry invites a Marine buddy and his two pals to a party, where a rising actor threatens Barry's claim on Sally."
+        },
+        {
+          "title": "Cheers",
+          "start": "2027-01-01T08:14:59-06:00",
+          "stop": "2027-01-01T08:39:59-06:00",
+          "episode_title": "The Mail Goes to Jail",
+          "description": "Norm gets in trouble with the law after he helps Cliff out by finishing his mail route, and Cliff hangs him out to dry. Meanwhile, Diane gets stuck underneath the bar while trying to check the heating system."
+        },
+        {
+          "title": "Cheers",
+          "start": "2027-01-01T08:39:59-06:00",
+          "stop": "2027-01-01T09:05:50-06:00",
+          "episode_title": "Bar Bet",
+          "description": "Sam stands to lose the bar to an old friend because of a bet that he would marry Jacqueline Bissett before a certain date."
+        },
+        {
+          "title": "Mystery Science Theater 3000",
+          "start": "2027-01-01T09:05:50-06:00",
+          "stop": "2027-01-01T10:38:46-06:00",
+          "episode_title": "City Limits",
+          "description": "In the theater, the crew watches as gangs in a dystopian future attempt to take back control of their city from an evil corporation in \"City Limits\" (1985). Meanwhile, on the SOL, Joel and the bots invent some new superheroes. This episode features the song \"Oh, Kim Cattrall!\""
+        },
+        {
+          "title": "Mystery Science Theater 3000",
+          "start": "2027-01-01T10:38:46-06:00",
+          "stop": "2027-01-01T12:12:57-06:00",
+          "episode_title": "Teenagers from Outer Space",
+          "description": "In the theater, the crew watches as a teenage alien falls in love with a human girl and helps fight back against his former friends, who are attempting to take over the planet in \"Teenagers from Outer Space\" (1959). Meanwhile, on the SOL, Joel and the bots have an encounter with the disappointing crew of a Skull Cruiser."
         }
       ],
       "logo": "logos/72.png"
@@ -1705,34 +1774,34 @@ window.GUIDE_DATA = {
       "name": "1920s",
       "programmes": [
         {
+          "title": "The General",
+          "start": "2027-01-01T03:54:37-06:00",
+          "stop": "2027-01-01T05:14:14-06:00",
+          "description": "After being rejected by the Confederate military, not realizing it was due to his crucial civilian role, an engineer must single-handedly recapture his beloved locomotive after it is seized by Union spies and return it through enemy lines."
+        },
+        {
           "title": "The Phantom of the Opera",
-          "start": "2027-01-01T03:59:05-06:00",
-          "stop": "2027-01-01T05:46:28-06:00",
+          "start": "2027-01-01T05:14:14-06:00",
+          "stop": "2027-01-01T07:01:37-06:00",
           "description": "At the Opera of Paris, a mysterious phantom threatens a famous lyric singer, Carlotta, and forces her to give up her role (Marguerite in Faust) for unknown Christine Daae. Christine meets this phantom (a masked man) in the catacombs, where he lives. What's his goal? What's his secret?"
         },
         {
           "title": "The Lost World",
-          "start": "2027-01-01T05:46:28-06:00",
-          "stop": "2027-01-01T06:55:27-06:00",
+          "start": "2027-01-01T07:01:37-06:00",
+          "stop": "2027-01-01T08:10:37-06:00",
           "description": "An expedition to rescue Maple White, who has been marooned at the top of a high plateau. Joined by hunter John Roxton, and others, the group goes to South America, where they do indeed find a plateau inhabited by prehistoric creatures, one of which they even manage to bring back to London with them."
         },
         {
-          "title": "Metropolis",
-          "start": "2027-01-01T06:55:27-06:00",
-          "stop": "2027-01-01T09:24:21-06:00",
-          "description": "In a futuristic city sharply divided between the working class and the city planners, the son of the city's mastermind falls in love with a working-class prophet who predicts the coming of a savior to mediate their differences."
-        },
-        {
-          "title": "The General",
-          "start": "2027-01-01T09:24:21-06:00",
-          "stop": "2027-01-01T10:43:59-06:00",
-          "description": "After being rejected by the Confederate military, not realizing it was due to his crucial civilian role, an engineer must single-handedly recapture his beloved locomotive after it is seized by Union spies and return it through enemy lines."
-        },
-        {
           "title": "Battleship Potemkin",
-          "start": "2027-01-01T10:43:59-06:00",
-          "stop": "2027-01-01T11:57:43-06:00",
+          "start": "2027-01-01T08:10:37-06:00",
+          "stop": "2027-01-01T09:24:21-06:00",
           "description": "In the midst of the Russian Revolution of 1905, the crew of the battleship Potemkin mutiny against the brutal, tyrannical regime of the vessel's officers. The resulting street demonstration in Odessa brings on a police massacre."
+        },
+        {
+          "title": "Metropolis",
+          "start": "2027-01-01T09:24:21-06:00",
+          "stop": "2027-01-01T11:53:15-06:00",
+          "description": "In a futuristic city sharply divided between the working class and the city planners, the son of the city's mastermind falls in love with a working-class prophet who predicts the coming of a savior to mediate their differences."
         }
       ],
       "logo": "logos/102.png"
@@ -1743,40 +1812,28 @@ window.GUIDE_DATA = {
       "name": "1930s",
       "programmes": [
         {
-          "title": "Baby Face",
-          "start": "2027-01-01T04:37:48-06:00",
-          "stop": "2027-01-01T05:54:36-06:00",
-          "description": "Lily (Baby Face) sleeps her way from basement speakeasy bartender, literally floor by floor, to the top floor of a New York office building. Bank sub-manager Jimmy McCoy finds her a job in the bank only to be cast aside as she hooks up with the bank's president. When he complains of not seeing her she says: \"I'm working so hard I have to go to bed early every night.\""
-        },
-        {
-          "title": "Gulliver's Travels",
-          "start": "2027-01-01T05:54:36-06:00",
-          "stop": "2027-01-01T07:08:09-06:00",
-          "description": "A doctor washes ashore on an island inhabited by little people."
-        },
-        {
-          "title": "The Man from Utah",
-          "start": "2027-01-01T07:08:09-06:00",
-          "stop": "2027-01-01T08:00:43-06:00",
-          "description": "The Marshal sends John Weston to a rodeo to see if he can find out who is killing the rodeo riders who are about to win the prize money. Barton has organized the rodeo and plans to leave with all the prize money put up by the townspeople. When it appears that Weston will beat Barton's rider, he has his men prepare the same fate for him that befell the other riders."
+          "title": "Gone with the Wind",
+          "start": "2027-01-01T04:34:50-06:00",
+          "stop": "2027-01-01T08:28:59-06:00",
+          "description": "A sheltered and manipulative Southern belle and a roguish profiteer face off in a turbulent romance as the society around them crumbles with the end of slavery and is rebuilt during the Civil War and Reconstruction periods."
         },
         {
           "title": "Somewhere in Sonora",
-          "start": "2027-01-01T08:00:43-06:00",
-          "stop": "2027-01-01T08:59:11-06:00",
+          "start": "2027-01-01T08:28:59-06:00",
+          "stop": "2027-01-01T09:27:26-06:00",
           "description": "Framed for a stagecoach accident, John Bishop is jailed. Bob Leadly helps break him out and in return John heads for Sonora to look for Leadly's missing son. He finds him when he joins Monte Black's gang, a gang from which no member has ever escaped alive."
         },
         {
-          "title": "Allegheny Uprising",
-          "start": "2027-01-01T08:59:11-06:00",
-          "stop": "2027-01-01T10:20:40-06:00",
-          "description": "In British colonial America, Captain Swanson's adherence to the rules results in Trader Callendar's selling to the Indians under cover of a government permit. Jim Smith won't sit still for that. He organizes troopers to dress up as Indians and intercept the shipments which, of course, gets him thrown in jail."
+          "title": "Riders of Destiny",
+          "start": "2027-01-01T09:27:26-06:00",
+          "stop": "2027-01-01T10:17:40-06:00",
+          "description": "Kincade controls the area's water supply and is about to force the ranchers into contracts at exorbitant rates. Government Agent Saunders has a plan that will open up the lost river and dry up Kincade's supply. So he gets the ranchers to insist on a clause that Kincade's land will revert to the public if he fails to deliver water."
         },
         {
-          "title": "The Telegraph Trail",
-          "start": "2027-01-01T10:20:40-06:00",
-          "stop": "2027-01-01T11:15:33-06:00",
-          "description": "Greedy opportunist Gus Lynch, in order to continue to gouge townsfolk for necessary supplies, convinces High Wolf and his Indian tribe that they need to prevent the completion of the new telegraph lines or their tribe will be wiped out by a new influx of white men. Receiving an incomplete message warning of a white man's involvement in the recent Indian uprisings, cavalry scout John Trent is sent in to rectify the situation."
+          "title": "The Dawn Rider",
+          "start": "2027-01-01T10:17:40-06:00",
+          "stop": "2027-01-01T11:12:12-06:00",
+          "description": "Just as John travels to visit his father, he witnesses his death and suffers a gun wound - a beautiful woman is kind enough to help him bring the killers to justice, but jealousy from another man may cause problems."
         }
       ],
       "logo": "logos/103.png"
@@ -1787,34 +1844,34 @@ window.GUIDE_DATA = {
       "name": "1940s",
       "programmes": [
         {
-          "title": "Flame of Barbary Coast",
-          "start": "2027-01-01T03:52:54-06:00",
-          "stop": "2027-01-01T05:24:56-06:00",
-          "description": "Duke falls for Flaxen in the Barbary Coast in turn-of-the-century San Francisco. He loses money to crooked gambler Tito, goes home and PL: learns to gamble, and returns. After he makes a fortune he opens his own place with Flaxen as the entertainer. The 1906 quake destroys his place."
-        },
-        {
           "title": "Dark Command",
-          "start": "2027-01-01T05:24:56-06:00",
-          "stop": "2027-01-01T06:55:26-06:00",
+          "start": "2027-01-01T03:56:50-06:00",
+          "stop": "2027-01-01T05:27:20-06:00",
           "description": "In Kansas during the Civil War, opposing pro-Union and pro-Confederate camps clash and visiting Texan Bob Seton runs afoul of William Cantrell's Raiders."
         },
         {
-          "title": "Back to Bataan",
-          "start": "2027-01-01T06:55:26-06:00",
+          "title": "Seven Sinners",
+          "start": "2027-01-01T05:27:20-06:00",
+          "stop": "2027-01-01T06:51:10-06:00",
+          "description": "Banished from various U.S. protectorates in the Pacific, a saloon entertainer uses her femme-fatale charms to woo politicians, navy personnel, gangsters, riff-raff, judges and a ship's doctor in order to achieve her aims."
+        },
+        {
+          "title": "Reunion in France",
+          "start": "2027-01-01T06:51:10-06:00",
           "stop": "2027-01-01T08:30:53-06:00",
-          "description": "In 1942, after the fall of the Philippines to the Japanese, U.S. Army Col. Joseph Madden stays behind to organize the local resistance against the Japanese invaders."
+          "description": "In German-occupied Paris, a Frenchwoman tries to help smuggle a downed RAF pilot into Portugal despite strict surveillance by suspicious Gestapo officers."
         },
         {
-          "title": "Fort Apache",
+          "title": "Sands of Iwo Jima",
           "start": "2027-01-01T08:30:53-06:00",
-          "stop": "2027-01-01T10:39:40-06:00",
-          "description": "Owen Thursday sees his new posting to the desolate Fort Apache as a chance to claim the military honour which he believes is rightfully his. Arrogant, obsessed with military form and ultimately self-destructive, he attempts to destroy the Apache chief Cochise after luring him across the border from Mexico, against the advice of his subordinates."
+          "stop": "2027-01-01T10:16:48-06:00",
+          "description": "Haunted by personal demons, Marine Sgt. John Stryker is hated and feared by his men, who see him as a cold-hearted sadist. But when their boots hit the beaches, they begin to understand the reason for Stryker's rigid form of discipline."
         },
         {
-          "title": "Lady from Louisiana",
-          "start": "2027-01-01T10:39:40-06:00",
-          "stop": "2027-01-01T12:03:00-06:00",
-          "description": "Northern lawyer John Reynolds travels to New Orleans to try and clean up the local crime syndicate based around a lottery. Although he meets Julie Mirbeau and they are attracted to each other, the fact that her father heads the lottery means they end up on opposite sides. When her father is killed, Julie becomes more and more involved in the shady activities and in blocking Reynolds' attempts at prosecution."
+          "title": "Arsenic and Old Lace",
+          "start": "2027-01-01T10:16:48-06:00",
+          "stop": "2027-01-01T12:10:55-06:00",
+          "description": "Mortimer Brewster, a Brooklyn writer of books on the futility of marriage, risks his reputation after he decides to tie the knot. Things grow complicated when he learns that his beloved maiden aunts Abby and Martha are serial murderers."
         }
       ],
       "logo": "logos/104.png"
@@ -1825,28 +1882,22 @@ window.GUIDE_DATA = {
       "name": "1950s",
       "programmes": [
         {
+          "title": "The High and the Mighty",
+          "start": "2027-01-01T04:38:50-06:00",
+          "stop": "2027-01-01T07:07:06-06:00",
+          "description": "On a flight from Hawaii to California, the engine dies on the plane Dan is flying. As he prepares for a crash landing, the passengers reassess their lives. The template for disaster movies with an Oscar-winning score and a cast list that reads like a who's who of 1950s film."
+        },
+        {
+          "title": "Godzilla",
+          "start": "2027-01-01T07:07:06-06:00",
+          "stop": "2027-01-01T08:44:29-06:00",
+          "description": "Japan is thrown into a panic after several ships are sunk near Odo Island. An expedition to the island led by Dr. Kyohei Yamane soon discover something far more devastating than imagined in the form of a 50 meter tall monster whom the natives call Gojira. Now the monster begins a rampage that threatens to destroy not only Japan, but the rest of the world as well."
+        },
+        {
           "title": "Rio Bravo",
-          "start": "2027-01-01T04:20:40-06:00",
-          "stop": "2027-01-01T06:42:38-06:00",
+          "start": "2027-01-01T08:44:29-06:00",
+          "stop": "2027-01-01T11:06:27-06:00",
           "description": "A small-town sheriff in the American West enlists the help of a disabled man, a drunk, and a young gunfighter in his efforts to hold in jail the brother of the local bad guy."
-        },
-        {
-          "title": "Blood Alley",
-          "start": "2027-01-01T06:42:38-06:00",
-          "stop": "2027-01-01T08:38:48-06:00",
-          "description": "His ship seized by the Chinese Communists, American Merchant Captain Tom Wilder languishes in prison but Chinese villagers help him escape to sail them to Hong-Kong."
-        },
-        {
-          "title": "12 Angry Men",
-          "start": "2027-01-01T08:38:48-06:00",
-          "stop": "2027-01-01T10:16:04-06:00",
-          "description": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other."
-        },
-        {
-          "title": "20,000 Leagues Under the Sea",
-          "start": "2027-01-01T10:16:04-06:00",
-          "stop": "2027-01-01T12:23:52-06:00",
-          "description": "The oceans during the late 1800s are no longer safe; many ships have been lost. Sailors have returned to port with stories of a vicious narwhal (a giant whale with a long horn) which sinks their ships. A naturalist, Professor (Pierre) Aronnax, his assistant, Conseil, and a professional whaler, Ned Land, join a US expedition which attempts to unravel the mystery."
         }
       ],
       "logo": "logos/105.png"
@@ -1858,21 +1909,27 @@ window.GUIDE_DATA = {
       "programmes": [
         {
           "title": "What's New Pussycat",
-          "start": "2027-01-01T04:20:41-06:00",
-          "stop": "2027-01-01T06:05:41-06:00",
+          "start": "2027-01-01T04:42:14-06:00",
+          "stop": "2027-01-01T06:27:15-06:00",
           "description": "A playboy who refuses to give up his hedonistic lifestyle to settle down and marry his true love seeks help from a demented psychoanalyst who is having romantic problems of his own."
         },
         {
-          "title": "Lawrence of Arabia",
-          "start": "2027-01-01T06:05:41-06:00",
-          "stop": "2027-01-01T09:53:36-06:00",
-          "description": "Due to his knowledge of the native Bedouin tribes, British Lieutenant T.E. Lawrence is sent to Arabia to find Prince Faisal and serve as a liaison between the Arabs and the British in their fight against the Turks. With the aid of native Sherif Ali, Lawrence rebels against the orders of his superior officer and strikes out on a daring camel journey across the harsh desert to attack a well-guarded Turkish port."
+          "title": "Mothra vs. Godzilla",
+          "start": "2027-01-01T06:27:15-06:00",
+          "stop": "2027-01-01T07:56:44-06:00",
+          "description": "Journalists Ichiro Sakai and Junko cover the wreckage of a typhoon when an enormous egg is found and claimed by greedy entrepreneurs. Mothra's fairies arrive and are aided by the journalists in a plea for its return. As their requests are denied, Godzilla arises near Nagoya and the people of Infant Island must decide if they are willing to answer Japan's own pleas for help."
         },
         {
-          "title": "Bullitt",
-          "start": "2027-01-01T09:53:36-06:00",
-          "stop": "2027-01-01T11:48:16-06:00",
-          "description": "San Francisco Police Lieutenant Bullitt's tasked by ambitious Walter Chalmers, to guard Johnny Ross, a Chicago mobster who's about to turn evidence against the organisation. Chalmers wants Ross' safety at all cost, or else Bullitt will pay the consequences."
+          "title": "The Sons of Katie Elder",
+          "start": "2027-01-01T07:56:44-06:00",
+          "stop": "2027-01-01T09:59:23-06:00",
+          "description": "The Elder boys return to Clearwater, Texas for their Mother's funeral. John, the eldest, is a well-known gunfighter and trouble follows him wherever he goes. The boys try to get their ranch back from the town's gunsmith who won it from their father in a card game, after which he was murdered. Troubles come, however, just because they carry the Elder name."
+        },
+        {
+          "title": "Ghidorah, the Three-Headed Monster",
+          "start": "2027-01-01T09:59:23-06:00",
+          "stop": "2027-01-01T11:33:22-06:00",
+          "description": "A detective protects a princess who prophecies Earth's destruction by a powerful alien monster; the world's only hope being if Mothra can unite Godzilla and Rodan against the space monster."
         }
       ],
       "logo": "logos/106.png"
@@ -1883,28 +1940,28 @@ window.GUIDE_DATA = {
       "name": "1970s",
       "programmes": [
         {
-          "title": "Apocalypse Now",
-          "start": "2027-01-01T01:39:38-06:00",
-          "stop": "2027-01-01T04:56:36-06:00",
-          "description": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory."
+          "title": "Live and Let Die",
+          "start": "2027-01-01T03:51:48-06:00",
+          "stop": "2027-01-01T05:54:20-06:00",
+          "description": "James Bond investigates a series of murders linked to a Caribbean prime minister and a Harlem crime syndicate. His pursuit leads through voodoo ceremonies, dangerous accomplices, and a concealed narcotics empire."
         },
         {
-          "title": "Mad Max",
-          "start": "2027-01-01T04:56:36-06:00",
-          "stop": "2027-01-01T06:30:42-06:00",
-          "description": "Taking place in a dystopian Australia in the near future, Mad Max tells the story of a highway patrolman cruising the squalid back roads that have become the breeding ground of criminals foraging for gasoline and scraps. After some grisly events at the hands of a motorcycle gang, Max sets out across the barren wastelands in search of revenge."
+          "title": "Moonraker",
+          "start": "2027-01-01T05:54:20-06:00",
+          "stop": "2027-01-01T08:01:43-06:00",
+          "description": "A stolen space shuttle draws James Bond into Hugo Drax's orbit, where a NASA astronaut's parallel investigation exposes a plan to erase humanity and replace it with a handpicked population beyond Earth's reach."
         },
         {
-          "title": "The Godfather Part II",
-          "start": "2027-01-01T06:30:42-06:00",
+          "title": "Brannigan",
+          "start": "2027-01-01T08:01:43-06:00",
           "stop": "2027-01-01T09:53:42-06:00",
-          "description": "The continuing saga of the Corleone crime family tells the story of a young Vito Corleone growing up in Sicily and in 1910s New York; and follows Michael Corleone in the 1950s as he attempts to expand the family business into Las Vegas, Hollywood and Cuba."
+          "description": "Jim Brannigan is sent to London to bring back an American mobster who is being held for extradition, but when he arrives, he has been kidnapped, which was set up by his lawyer. Brannigan, in his American Irish way, brings American law to the people of Scotland Yard in order to recapture this mobster with a price tag on his head and a stuffy old London cop with whom to contend."
         },
         {
-          "title": "The Shootist",
+          "title": "The Exorcist",
           "start": "2027-01-01T09:53:42-06:00",
-          "stop": "2027-01-01T11:29:33-06:00",
-          "description": "Afflicted with a terminal illness John Bernard Books, the last of the legendary gunfighters, quietly returns to Carson City for medical attention from his old friend Dr. Hostetler. Aware that his days are numbered, the troubled man seeks solace and peace in a boarding house run by a widow and her son. However, it is not Books' fate to die in peace, as he becomes embroiled in one last valiant battle."
+          "stop": "2027-01-01T12:06:59-06:00",
+          "description": "Regan MacNeil, a playful 12 year old, begins communicating with an invisible figure through a Ouija board, but as her behavior turns terrifying and doctors fail to explain it, her mother seeks help from a skeptical priest."
         }
       ],
       "logo": "logos/107.png"
@@ -1915,28 +1972,28 @@ window.GUIDE_DATA = {
       "name": "1980s",
       "programmes": [
         {
-          "title": "The Terminator",
-          "start": "2027-01-01T04:30:42-06:00",
-          "stop": "2027-01-01T06:18:49-06:00",
-          "description": "In the post-apocalyptic future, reigning tyrannical supercomputers teleport a cyborg assassin known as the \"Terminator\" back to 1984 to kill Sarah Connor, whose unborn son is destined to lead insurgents against 21st century mechanical hegemony. Meanwhile, the human-resistance movement dispatches a lone warrior to safeguard Sarah. Can he stop the virtually indestructible killing machine?"
+          "title": "The Return of Godzilla",
+          "start": "2027-01-01T04:16:46-06:00",
+          "stop": "2027-01-01T06:01:20-06:00",
+          "description": "After a fishing boat is attacked, the sole surviving crew member realizes it is none other than a resurrected Godzilla. However, efforts to bring the story to light are suppressed by the Japanese government amid growing political tensions between the United States and the Soviet Union, who are both willing to bomb Japan to stop the monster."
         },
         {
-          "title": "Terms of Endearment",
-          "start": "2027-01-01T06:18:49-06:00",
-          "stop": "2027-01-01T08:31:37-06:00",
-          "description": "Aurora and Emma are mother and daughter who march to different drummers. Beginning with Emma's marriage, Aurora shows how difficult and loving she can be. The movie covers several years of their lives as each finds different reasons to go on living and find joy. Aurora's interludes with Garrett Breedlove, retired astronaut and next door neighbor are quite striking. In the end, different people show their love in very different ways."
+          "title": "Lethal Weapon",
+          "start": "2027-01-01T06:01:20-06:00",
+          "stop": "2027-01-01T07:51:51-06:00",
+          "description": "A woman falls to her death and the police determine that it was murder. Put on the case is Sergeant Roger Murtaugh,. He is paired with a new partner, Martin Riggs. The two are polar opposites: Murtaugh an aging by-the-book family man and Riggs, unconventional devil-may-care and suicidal after the death of his wife. They're just going to have to get along."
         },
         {
-          "title": "Field of Dreams",
-          "start": "2027-01-01T08:31:37-06:00",
-          "stop": "2027-01-01T10:18:02-06:00",
-          "description": "Iowa farmer Ray Kinsella is inspired by a voice he can't ignore to pursue a dream he can hardly believe. Supported by his wife, Ray begins the quest by turning his ordinary cornfield into a place where dreams can come true."
+          "title": "A View to a Kill",
+          "start": "2027-01-01T07:51:51-06:00",
+          "stop": "2027-01-01T10:04:04-06:00",
+          "description": "James Bond investigates a powerful industrialist whose suspicious horse breeding and microchip empire conceal a plan to trigger a catastrophic earthquake, while a determined geologist becomes essential to exposing the scheme."
         },
         {
-          "title": "This Is Spinal Tap",
-          "start": "2027-01-01T10:18:02-06:00",
-          "stop": "2027-01-01T11:41:57-06:00",
-          "description": "\"This Is Spinal Tap\" shines a light on the self-contained universe of a metal band struggling to get back on the charts, including everything from its complicated history of ups and downs, gold albums, name changes and undersold concert dates, along with the full host of requisite groupies, promoters, hangers-on and historians, sessions, release events and those special behind-the-scenes moments that keep it all real."
+          "title": "Stripes",
+          "start": "2027-01-01T10:04:04-06:00",
+          "stop": "2027-01-01T12:07:54-06:00",
+          "description": "Hard-luck cabbie John Winger, directionless after being fired from his job and dumped by his girlfriend, enlists in the U.S. Army with his close pal, Russell Ziskey. After his barely satisfactory performance in basic training, the irreverent Winger emerges as the figurehead for a ragtag band of misfits. However, his hijinks threaten to cause an international scandal when he inadvertently commandeers a military assault vehicle behind enemy lines."
         }
       ],
       "logo": "logos/108.png"
@@ -1947,34 +2004,34 @@ window.GUIDE_DATA = {
       "name": "1990s",
       "programmes": [
         {
-          "title": "Stargate",
-          "start": "2027-01-01T03:14:36-06:00",
-          "stop": "2027-01-01T05:20:25-06:00",
-          "description": "An Egyptologist is recruited to solve the mystery of an ancient portal."
+          "title": "Super Mario Bros.",
+          "start": "2027-01-01T03:49:20-06:00",
+          "stop": "2027-01-01T05:35:07-06:00",
+          "description": "Can you make a movie out of a video game? That's the question that is answered by this film. Mario Mario and Luigi Mario, two hard working plumbers find themselves in an alternate universe where evolved dinosaurs live in medium hi-tech squalor. They find themselves the only hope to save the Earth from invasion."
         },
         {
-          "title": "Escape from L.A.",
-          "start": "2027-01-01T05:20:25-06:00",
-          "stop": "2027-01-01T07:02:01-06:00",
-          "description": "The year is 2013 and Snake Plissken is back but this time it's L.A., which through the agency of earthquakes has become an island of the damned. But something has gone wrong in this new moral order, because the President's daughter has absconded to L.A. with a detonation device, and Snake is commandeered to retrieve it. But just below the surface there is a coiled Snake ready to strike."
+          "title": "The Exorcist III",
+          "start": "2027-01-01T05:35:07-06:00",
+          "stop": "2027-01-01T07:25:58-06:00",
+          "description": "A police lieutenant uncovers more than he bargained for as his investigation of a series of murders, which have all the hallmarks of the deceased Gemini serial killer, leads him to question the patients of a psychiatric ward."
         },
         {
-          "title": "The Nightmare Before Christmas",
-          "start": "2027-01-01T07:02:01-06:00",
-          "stop": "2027-01-01T08:15:59-06:00",
-          "description": "Jack Skellington, the pumpkin king of Halloween Town, is bored with doing the same thing every year for Halloween. One day he stumbles into Christmas Town, and is so taken with the idea of Christmas that he tries to get the resident bats, ghouls, and goblins of Halloween Town to help him put on Christmas instead of Halloween -- but alas, they can't get it quite right."
+          "title": "Tremors",
+          "start": "2027-01-01T07:25:58-06:00",
+          "stop": "2027-01-01T09:02:30-06:00",
+          "description": "A small town gradually becomes aware of a strange creature which picks off people one by one. But what is this creature, and where is it? At the same time, a seismologist is working in the area, she detects _tremors_. The creature lives underground, and can 'pop up' without warning. Trapped in their town, the town-folk have no escape."
         },
         {
-          "title": "3 Ninjas Kick Back",
-          "start": "2027-01-01T08:15:59-06:00",
-          "stop": "2027-01-01T09:50:21-06:00",
-          "description": "During a championship baseball match, the three brothers hear that their grandfather in Japan is in trouble, and head out to help him, conceding the match. When they arrive in Japan, they must use all their powers to defend him against his ancient enemy, who has returned to exact revenge."
+          "title": "The Flintstones",
+          "start": "2027-01-01T09:02:30-06:00",
+          "stop": "2027-01-01T10:34:04-06:00",
+          "description": "Modern Stone Age family the Flintstones hit the big screen in this live-action version of the classic cartoon. Fred helps Barney adopt a child. Barney sees an opportunity to repay him when Slate Mining tests its employees to find a new executive. But no good deed goes unpunished."
         },
         {
-          "title": "GoodFellas",
-          "start": "2027-01-01T09:50:21-06:00",
-          "stop": "2027-01-01T12:16:36-06:00",
-          "description": "Henry Hill recounts his life in the mob, from his teenage years to his eventual downfall. Immersed in organized crime, he experiences wealth, power, and violence alongside friends Jimmy Conway and Tommy DeVito. The film blends crime, drama, and dark humor, exploring loyalty, ambition, betrayal, and the consequences of criminal life. Themes of family, morality, and the fleeting nature of power underpin the story."
+          "title": "Tarzan",
+          "start": "2027-01-01T10:34:04-06:00",
+          "stop": "2027-01-01T11:57:21-06:00",
+          "description": "A man raised by gorillas must decide where he really belongs when he discovers he is a human."
         }
       ],
       "logo": "logos/109.png"
@@ -1985,22 +2042,34 @@ window.GUIDE_DATA = {
       "name": "2000s",
       "programmes": [
         {
-          "title": "The Bourne Ultimatum",
-          "start": "2027-01-01T03:30:58-06:00",
-          "stop": "2027-01-01T05:27:11-06:00",
-          "description": "Bourne is brought out of hiding once again by reporter Simon Ross who is trying to unveil Operation Blackbriar, an upgrade to Project Treadstone, in a series of newspaper columns. Information from the reporter stirs a new set of memories, and Bourne must finally uncover his dark past while dodging The Company's best efforts to eradicate him."
+          "title": "Final Fantasy: The Spirits Within",
+          "start": "2027-01-01T03:55:54-06:00",
+          "stop": "2027-01-01T05:42:46-06:00",
+          "description": "Led by a strange dream, scientist Aki Ross struggles to collect the eight spirits in the hope of creating a force powerful enough to protect the planet. With the aid of the Deep Eyes Squadron and her mentor, Dr. Sid, Aki must save the Earth from its darkest hate and unleash the spirits within."
         },
         {
-          "title": "The Lord of the Rings: The Return of the King",
-          "start": "2027-01-01T05:27:11-06:00",
-          "stop": "2027-01-01T09:29:26-06:00",
-          "description": "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring."
+          "title": "The X Files: I Want to Believe",
+          "start": "2027-01-01T05:42:46-06:00",
+          "stop": "2027-01-01T07:28:00-06:00",
+          "description": "Mulder and Scully are called back to duty by the FBI when a former priest claims to be receiving psychic visions pertaining to a kidnapped agent."
         },
         {
-          "title": "School of Rock",
-          "start": "2027-01-01T09:29:26-06:00",
-          "stop": "2027-01-01T11:19:36-06:00",
-          "description": "Fired from his band and hard up for cash, guitarist and vocalist Dewey Finn finagles his way into a job as a fifth-grade substitute teacher at a private school, where he secretly begins teaching his straight-A students the finer points of rock 'n' roll and the power of sticking it to the man. But as the school’s stern principal closes in and the Battle of the Bands looms, Dewey must risk everything to prove that rock 'n' roll can change lives."
+          "title": "Mean Girls",
+          "start": "2027-01-01T07:28:00-06:00",
+          "stop": "2027-01-01T09:05:48-06:00",
+          "description": "Lindsay Lohan stars as Cady Heron, a 16 year old homeschooled girl who not only makes the mistake of falling for Aaron Samuels (Jonathan Bennett), the ex-boyfriend of queenbee Regina George (Rachel McAdams), but also unintentionally joins The Plastics, led by Regina herself. Join Cady as she learns that high school life can and will be really tough."
+        },
+        {
+          "title": "The Mummy: Tomb of the Dragon Emperor",
+          "start": "2027-01-01T09:05:48-06:00",
+          "stop": "2027-01-01T10:58:22-06:00",
+          "description": "Two retired explorers travel to 1946 Shanghai to return a mystical relic. They find their son has unearthed a cursed terracotta emperor; sparking a race to a Himalayan paradise before an invincible army rises to enslave humanity."
+        },
+        {
+          "title": "Mr. Jingles",
+          "start": "2027-01-01T10:58:22-06:00",
+          "stop": "2027-01-01T12:15:46-06:00",
+          "description": "Determined to make the guilty parties pay for what they did, Mr. Jingles goes on a bloody killing spree, wreaking grisly havoc on the families of those who put him behind bars. But the homicidal clown had one witness who got away - and spent years in an institution trying to erase the gory memories. Now she is back and ready to join society again - but someone else is planning a very different homecoming!"
         }
       ],
       "logo": "logos/110.png"
@@ -2011,22 +2080,28 @@ window.GUIDE_DATA = {
       "name": "2010s",
       "programmes": [
         {
-          "title": "Moneyball",
-          "start": "2027-01-01T04:41:11-06:00",
-          "stop": "2027-01-01T06:55:20-06:00",
-          "description": "Oakland A's GM Billy Beane is handicapped with the lowest salary constraint in baseball. If he ever wants to win the World Series, Billy must find a competitive advantage. Billy is about to turn baseball on its ear when he uses statistical data to analyze and place value on the players he picks for the team."
+          "title": "Entourage",
+          "start": "2027-01-01T04:13:42-06:00",
+          "stop": "2027-01-01T05:59:04-06:00",
+          "description": "Movie star Vincent Chase, together with his boys Eric, Turtle, and Johnny, are back - and back in business with super agent-turned-studio head Ari Gold on a risky project that will serve as Vince's directorial debut."
         },
         {
-          "title": "Doctor Strange",
-          "start": "2027-01-01T06:55:20-06:00",
-          "stop": "2027-01-01T08:51:13-06:00",
-          "description": "While on a journey of physical and spiritual healing, a brilliant neurosurgeon is drawn into the world of the mystic arts."
+          "title": "Battle Los Angeles",
+          "start": "2027-01-01T05:59:04-06:00",
+          "stop": "2027-01-01T07:56:10-06:00",
+          "description": "When once distant UFOs become a terrifying threat and an alien invasion force begins attacking Earths major costal and riverside cities, a U.S Marine staff sergeant and his team are sent into battle only to find they must take it upon themselves to defeat an unknown enemy and protect what remains of Los Angeles."
         },
         {
-          "title": "Blade Runner 2049",
-          "start": "2027-01-01T08:51:13-06:00",
-          "stop": "2027-01-01T11:35:35-06:00",
-          "description": "Thirty years after the events of Blade Runner (1982), a new Blade Runner, L.A.P.D. Officer \"K\" (Ryan Gosling), unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard (Harrison Ford), a former L.A.P.D. Blade Runner, who has been missing for thirty years."
+          "title": "Maleficent: Mistress of Evil",
+          "start": "2027-01-01T07:56:10-06:00",
+          "stop": "2027-01-01T09:55:53-06:00",
+          "description": "Maleficent and her goddaughter Aurora begin to question the complex family ties that bind them as they are pulled in different directions by impending nuptials, unexpected allies, and dark new forces at play."
+        },
+        {
+          "title": "Life of Pi",
+          "start": "2027-01-01T09:55:53-06:00",
+          "stop": "2027-01-01T12:03:47-06:00",
+          "description": "A young man who survives a disaster at sea is hurtled into an epic journey of adventure and discovery. While cast away, he forms an unexpected connection with another survivor: a fearsome Bengal tiger."
         }
       ],
       "logo": "logos/111.png"
@@ -2037,28 +2112,22 @@ window.GUIDE_DATA = {
       "name": "2020s",
       "programmes": [
         {
-          "title": "No Sleep: Fragments of Horror",
-          "start": "2027-01-01T03:27:55-06:00",
-          "stop": "2027-01-01T04:46:27-06:00",
-          "description": "This collection of 25 nightmares vividly brought to film will keep you up at night as you recount the bloody madness and dark visions."
+          "title": "The Boonies",
+          "start": "2027-01-01T04:37:20-06:00",
+          "stop": "2027-01-01T06:15:42-06:00",
+          "description": "Aaron joins his brother’s group for a weekend hiking excursion into the Appalachian woods. They meet a husband and wife who report of some strange things happening… That night a clan of locals attack the campers setting in motion a terrifying trek for survival where the loser becomes dinner!"
         },
         {
-          "title": "Creed III",
-          "start": "2027-01-01T04:46:27-06:00",
-          "stop": "2027-01-01T06:44:11-06:00",
-          "description": "After dominating the boxing world, Adonis Creed has thrived in his career and family life. When a childhood friend and former boxing prodigy, Damian Anderson, resurfaces after serving a long sentence in prison, he is eager to prove that he deserves his shot in the ring. The face-off between former friends is more than just a fight. To settle the score, Adonis must put his future on the line to battle Damian — a fighter with nothing to lose."
+          "title": "You Can See Everything",
+          "start": "2027-01-01T06:15:42-06:00",
+          "stop": "2027-01-01T09:11:09-06:00",
+          "description": "A month before she’s sent to prison, notorious Silicon Valley founder and felon Elizabeth Holmes invites Nathan Fielder and a film crew into her home to document her every move, spawning a mind-bending three-year journey that questions everything."
         },
         {
-          "title": "Black Widow",
-          "start": "2027-01-01T06:44:11-06:00",
-          "stop": "2027-01-01T08:58:52-06:00",
-          "description": "In Marvel Studios' action-packed spy thriller \"Black Widow,\" Natasha Romanoff aka Black Widow confronts the darker parts of her ledger when a dangerous conspiracy with ties to her past arises. Pursued by a force that will stop at nothing to bring her down, Natasha must deal with her history as a spy and the broken relationships left in her wake long before she became an Avenger."
-        },
-        {
-          "title": "Madden",
-          "start": "2027-01-01T08:58:52-06:00",
-          "stop": "2027-01-01T10:51:31-06:00",
-          "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game."
+          "title": "Street Fighter",
+          "start": "2027-01-01T09:11:09-06:00",
+          "stop": "2027-01-01T11:16:22-06:00",
+          "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!"
         }
       ],
       "logo": "logos/112.png"
@@ -2068,256 +2137,6 @@ window.GUIDE_DATA = {
       "number": 1000,
       "name": "Promos",
       "programmes": [
-        {
-          "title": "Promo - Holidays",
-          "start": "2027-01-01T04:46:20-06:00",
-          "stop": "2027-01-01T04:46:38-06:00"
-        },
-        {
-          "title": "Promo - 1910s",
-          "start": "2027-01-01T04:46:38-06:00",
-          "stop": "2027-01-01T04:46:56-06:00"
-        },
-        {
-          "title": "Promo - Starfleet",
-          "start": "2027-01-01T04:46:56-06:00",
-          "stop": "2027-01-01T04:47:14-06:00"
-        },
-        {
-          "title": "Cross Promo - 1900s \u0026 Before",
-          "start": "2027-01-01T04:47:14-06:00",
-          "stop": "2027-01-01T04:47:32-06:00"
-        },
-        {
-          "title": "Cross Promo - 1970s",
-          "start": "2027-01-01T04:47:32-06:00",
-          "stop": "2027-01-01T04:47:50-06:00"
-        },
-        {
-          "title": "Promo - The Movie Channel",
-          "start": "2027-01-01T04:47:50-06:00",
-          "stop": "2027-01-01T04:48:08-06:00"
-        },
-        {
-          "title": "Promo - 2000s",
-          "start": "2027-01-01T04:48:08-06:00",
-          "stop": "2027-01-01T04:48:26-06:00"
-        },
-        {
-          "title": "Promo - Gundam RTS 2",
-          "start": "2027-01-01T04:48:26-06:00",
-          "stop": "2027-01-01T04:48:44-06:00"
-        },
-        {
-          "title": "Cross Promo - Adrenaline",
-          "start": "2027-01-01T04:48:44-06:00",
-          "stop": "2027-01-01T04:49:02-06:00"
-        },
-        {
-          "title": "Promo - 2020s",
-          "start": "2027-01-01T04:49:02-06:00",
-          "stop": "2027-01-01T04:49:20-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 1",
-          "start": "2027-01-01T04:49:20-06:00",
-          "stop": "2027-01-01T04:49:38-06:00"
-        },
-        {
-          "title": "Cross Promo - Syndication",
-          "start": "2027-01-01T04:49:38-06:00",
-          "stop": "2027-01-01T04:49:56-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 1",
-          "start": "2027-01-01T04:49:56-06:00",
-          "stop": "2027-01-01T04:50:14-06:00"
-        },
-        {
-          "title": "Promo - 1940s",
-          "start": "2027-01-01T04:50:14-06:00",
-          "stop": "2027-01-01T04:50:32-06:00"
-        },
-        {
-          "title": "Cross Promo - Gundam Theater",
-          "start": "2027-01-01T04:50:32-06:00",
-          "stop": "2027-01-01T04:50:50-06:00"
-        },
-        {
-          "title": "Promo - 1970s",
-          "start": "2027-01-01T04:50:50-06:00",
-          "stop": "2027-01-01T04:51:08-06:00"
-        },
-        {
-          "title": "Cross Promo - 1980s",
-          "start": "2027-01-01T04:51:08-06:00",
-          "stop": "2027-01-01T04:51:26-06:00"
-        },
-        {
-          "title": "Promo - Comedy",
-          "start": "2027-01-01T04:51:26-06:00",
-          "stop": "2027-01-01T04:51:44-06:00"
-        },
-        {
-          "title": "Cross Promo - 2020s",
-          "start": "2027-01-01T04:51:44-06:00",
-          "stop": "2027-01-01T04:52:02-06:00"
-        },
-        {
-          "title": "Promo - Tweenz",
-          "start": "2027-01-01T04:52:02-06:00",
-          "stop": "2027-01-01T04:52:20-06:00"
-        },
-        {
-          "title": "Promo - 1900s \u0026 Before",
-          "start": "2027-01-01T04:52:20-06:00",
-          "stop": "2027-01-01T04:52:38-06:00"
-        },
-        {
-          "title": "Cross Promo - 1910s",
-          "start": "2027-01-01T04:52:38-06:00",
-          "stop": "2027-01-01T04:52:56-06:00"
-        },
-        {
-          "title": "Promo - TV Shows",
-          "start": "2027-01-01T04:52:56-06:00",
-          "stop": "2027-01-01T04:53:14-06:00"
-        },
-        {
-          "title": "Cross Promo - Starfleet",
-          "start": "2027-01-01T04:53:14-06:00",
-          "stop": "2027-01-01T04:53:32-06:00"
-        },
-        {
-          "title": "Cross Promo - The Underworld",
-          "start": "2027-01-01T04:53:32-06:00",
-          "stop": "2027-01-01T04:53:50-06:00"
-        },
-        {
-          "title": "Cross Promo - 1930s",
-          "start": "2027-01-01T04:53:50-06:00",
-          "stop": "2027-01-01T04:54:08-06:00"
-        },
-        {
-          "title": "Cross Promo - Comedy",
-          "start": "2027-01-01T04:54:08-06:00",
-          "stop": "2027-01-01T04:54:27-06:00"
-        },
-        {
-          "title": "Promo - Gundam Table Top Game 2",
-          "start": "2027-01-01T04:54:27-06:00",
-          "stop": "2027-01-01T04:54:45-06:00"
-        },
-        {
-          "title": "Promo - Westerns",
-          "start": "2027-01-01T04:54:45-06:00",
-          "stop": "2027-01-01T04:55:03-06:00"
-        },
-        {
-          "title": "Promo - Gundam TV",
-          "start": "2027-01-01T04:55:03-06:00",
-          "stop": "2027-01-01T04:55:21-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 2",
-          "start": "2027-01-01T04:55:21-06:00",
-          "stop": "2027-01-01T04:55:39-06:00"
-        },
-        {
-          "title": "Promo - Gundam Tower Defense 2",
-          "start": "2027-01-01T04:55:39-06:00",
-          "stop": "2027-01-01T04:55:57-06:00"
-        },
-        {
-          "title": "Promo - Anime Movies",
-          "start": "2027-01-01T04:55:57-06:00",
-          "stop": "2027-01-01T04:56:15-06:00"
-        },
-        {
-          "title": "Cross Promo - Fright Night",
-          "start": "2027-01-01T04:56:15-06:00",
-          "stop": "2027-01-01T04:56:33-06:00"
-        },
-        {
-          "title": "Cross Promo - Mobile Suit Network",
-          "start": "2027-01-01T04:56:33-06:00",
-          "stop": "2027-01-01T04:56:51-06:00"
-        },
-        {
-          "title": "Cross Promo - 2010s",
-          "start": "2027-01-01T04:56:51-06:00",
-          "stop": "2027-01-01T04:57:09-06:00"
-        },
-        {
-          "title": "Cross Promo - 1940s",
-          "start": "2027-01-01T04:57:09-06:00",
-          "stop": "2027-01-01T04:57:27-06:00"
-        },
-        {
-          "title": "Promo - 2010s",
-          "start": "2027-01-01T04:57:27-06:00",
-          "stop": "2027-01-01T04:57:45-06:00"
-        },
-        {
-          "title": "Cross Promo - 2000s",
-          "start": "2027-01-01T04:57:45-06:00",
-          "stop": "2027-01-01T04:58:03-06:00"
-        },
-        {
-          "title": "Cross Promo - 1920s",
-          "start": "2027-01-01T04:58:03-06:00",
-          "stop": "2027-01-01T04:58:21-06:00"
-        },
-        {
-          "title": "Cross Promo - Sci-Fi",
-          "start": "2027-01-01T04:58:21-06:00",
-          "stop": "2027-01-01T04:58:39-06:00"
-        },
-        {
-          "title": "Cross Promo - Tweenz",
-          "start": "2027-01-01T04:58:39-06:00",
-          "stop": "2027-01-01T04:58:57-06:00"
-        },
-        {
-          "title": "Cross Promo - 1950s",
-          "start": "2027-01-01T04:58:57-06:00",
-          "stop": "2027-01-01T04:59:15-06:00"
-        },
-        {
-          "title": "Promo - Stargate Command",
-          "start": "2027-01-01T04:59:15-06:00",
-          "stop": "2027-01-01T04:59:33-06:00"
-        },
-        {
-          "title": "Promo - Anime TV",
-          "start": "2027-01-01T04:59:33-06:00",
-          "stop": "2027-01-01T04:59:51-06:00"
-        },
-        {
-          "title": "Promo - Sitcoms",
-          "start": "2027-01-01T04:59:51-06:00",
-          "stop": "2027-01-01T05:00:09-06:00"
-        },
-        {
-          "title": "Promo - Universal Century",
-          "start": "2027-01-01T05:00:09-06:00",
-          "stop": "2027-01-01T05:00:27-06:00"
-        },
-        {
-          "title": "Promo - Gundam Tower Defense 1",
-          "start": "2027-01-01T05:00:27-06:00",
-          "stop": "2027-01-01T05:00:45-06:00"
-        },
-        {
-          "title": "Cross Promo - Japanimation",
-          "start": "2027-01-01T05:00:45-06:00",
-          "stop": "2027-01-01T05:01:03-06:00"
-        },
-        {
-          "title": "Promo - Action",
-          "start": "2027-01-01T05:01:03-06:00",
-          "stop": "2027-01-01T05:01:21-06:00"
-        },
         {
           "title": "Promo - Horror",
           "start": "2027-01-01T05:01:21-06:00",
@@ -8067,6 +7886,251 @@ window.GUIDE_DATA = {
           "title": "Promo - Squeetee.com 1",
           "start": "2027-01-01T10:46:24-06:00",
           "stop": "2027-01-01T10:46:42-06:00"
+        },
+        {
+          "title": "Cross Promo - Stargate Command",
+          "start": "2027-01-01T10:46:42-06:00",
+          "stop": "2027-01-01T10:47:00-06:00"
+        },
+        {
+          "title": "Cross Promo - Adrenaline",
+          "start": "2027-01-01T10:47:00-06:00",
+          "stop": "2027-01-01T10:47:18-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 1",
+          "start": "2027-01-01T10:47:18-06:00",
+          "stop": "2027-01-01T10:47:36-06:00"
+        },
+        {
+          "title": "Promo - 1970s",
+          "start": "2027-01-01T10:47:36-06:00",
+          "stop": "2027-01-01T10:47:54-06:00"
+        },
+        {
+          "title": "Promo - Holidays",
+          "start": "2027-01-01T10:47:54-06:00",
+          "stop": "2027-01-01T10:48:12-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 1",
+          "start": "2027-01-01T10:48:12-06:00",
+          "stop": "2027-01-01T10:48:30-06:00"
+        },
+        {
+          "title": "Promo - 1900s \u0026 Before",
+          "start": "2027-01-01T10:48:30-06:00",
+          "stop": "2027-01-01T10:48:48-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 2",
+          "start": "2027-01-01T10:48:48-06:00",
+          "stop": "2027-01-01T10:49:06-06:00"
+        },
+        {
+          "title": "Promo - 2020s",
+          "start": "2027-01-01T10:49:06-06:00",
+          "stop": "2027-01-01T10:49:24-06:00"
+        },
+        {
+          "title": "Cross Promo - Universal Century",
+          "start": "2027-01-01T10:49:24-06:00",
+          "stop": "2027-01-01T10:49:42-06:00"
+        },
+        {
+          "title": "Promo - 1920s",
+          "start": "2027-01-01T10:49:42-06:00",
+          "stop": "2027-01-01T10:50:00-06:00"
+        },
+        {
+          "title": "Promo - Cosmic Era",
+          "start": "2027-01-01T10:50:00-06:00",
+          "stop": "2027-01-01T10:50:18-06:00"
+        },
+        {
+          "title": "Cross Promo - Kidz!",
+          "start": "2027-01-01T10:50:18-06:00",
+          "stop": "2027-01-01T10:50:36-06:00"
+        },
+        {
+          "title": "Promo - Monster Island",
+          "start": "2027-01-01T10:50:36-06:00",
+          "stop": "2027-01-01T10:50:54-06:00"
+        },
+        {
+          "title": "Cross Promo - Westerns",
+          "start": "2027-01-01T10:50:54-06:00",
+          "stop": "2027-01-01T10:51:12-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 1",
+          "start": "2027-01-01T10:51:12-06:00",
+          "stop": "2027-01-01T10:51:30-06:00"
+        },
+        {
+          "title": "Promo - 1950s",
+          "start": "2027-01-01T10:51:30-06:00",
+          "stop": "2027-01-01T10:51:48-06:00"
+        },
+        {
+          "title": "Cross Promo - Holidays",
+          "start": "2027-01-01T10:51:48-06:00",
+          "stop": "2027-01-01T10:52:06-06:00"
+        },
+        {
+          "title": "Promo - Tweenz",
+          "start": "2027-01-01T10:52:06-06:00",
+          "stop": "2027-01-01T10:52:24-06:00"
+        },
+        {
+          "title": "Cross Promo - Tweenz",
+          "start": "2027-01-01T10:52:24-06:00",
+          "stop": "2027-01-01T10:52:42-06:00"
+        },
+        {
+          "title": "Cross Promo - Cosmic Era",
+          "start": "2027-01-01T10:52:42-06:00",
+          "stop": "2027-01-01T10:53:00-06:00"
+        },
+        {
+          "title": "Cross Promo - Comedy",
+          "start": "2027-01-01T10:53:00-06:00",
+          "stop": "2027-01-01T10:53:19-06:00"
+        },
+        {
+          "title": "Promo - Comedy",
+          "start": "2027-01-01T10:53:19-06:00",
+          "stop": "2027-01-01T10:53:37-06:00"
+        },
+        {
+          "title": "Cross Promo - Mobile Suit Network",
+          "start": "2027-01-01T10:53:37-06:00",
+          "stop": "2027-01-01T10:53:55-06:00"
+        },
+        {
+          "title": "Cross Promo - 1940s",
+          "start": "2027-01-01T10:53:55-06:00",
+          "stop": "2027-01-01T10:54:13-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 2",
+          "start": "2027-01-01T10:54:13-06:00",
+          "stop": "2027-01-01T10:54:31-06:00"
+        },
+        {
+          "title": "Promo - Anime TV",
+          "start": "2027-01-01T10:54:31-06:00",
+          "stop": "2027-01-01T10:54:49-06:00"
+        },
+        {
+          "title": "Promo - Gundam TV",
+          "start": "2027-01-01T10:54:49-06:00",
+          "stop": "2027-01-01T10:55:07-06:00"
+        },
+        {
+          "title": "Promo - Action",
+          "start": "2027-01-01T10:55:07-06:00",
+          "stop": "2027-01-01T10:55:25-06:00"
+        },
+        {
+          "title": "Promo - Anime Movies",
+          "start": "2027-01-01T10:55:25-06:00",
+          "stop": "2027-01-01T10:55:43-06:00"
+        },
+        {
+          "title": "Promo - 1960s",
+          "start": "2027-01-01T10:55:43-06:00",
+          "stop": "2027-01-01T10:56:01-06:00"
+        },
+        {
+          "title": "Cross Promo - 1960s",
+          "start": "2027-01-01T10:56:01-06:00",
+          "stop": "2027-01-01T10:56:19-06:00"
+        },
+        {
+          "title": "Promo - Squeetee.com 1",
+          "start": "2027-01-01T10:56:19-06:00",
+          "stop": "2027-01-01T10:56:37-06:00"
+        },
+        {
+          "title": "Promo - The Underworld",
+          "start": "2027-01-01T10:56:37-06:00",
+          "stop": "2027-01-01T10:56:55-06:00"
+        },
+        {
+          "title": "Promo - Westerns",
+          "start": "2027-01-01T10:56:55-06:00",
+          "stop": "2027-01-01T10:57:13-06:00"
+        },
+        {
+          "title": "Cross Promo - 2010s",
+          "start": "2027-01-01T10:57:13-06:00",
+          "stop": "2027-01-01T10:57:31-06:00"
+        },
+        {
+          "title": "Cross Promo - Gundam Theater",
+          "start": "2027-01-01T10:57:31-06:00",
+          "stop": "2027-01-01T10:57:49-06:00"
+        },
+        {
+          "title": "Cross Promo - Stargate Command",
+          "start": "2027-01-01T10:57:49-06:00",
+          "stop": "2027-01-01T10:58:07-06:00"
+        },
+        {
+          "title": "Promo - Squeetee.com 2",
+          "start": "2027-01-01T10:58:07-06:00",
+          "stop": "2027-01-01T10:58:25-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 2",
+          "start": "2027-01-01T10:58:25-06:00",
+          "stop": "2027-01-01T10:58:43-06:00"
+        },
+        {
+          "title": "Cross Promo - Starfleet",
+          "start": "2027-01-01T10:58:43-06:00",
+          "stop": "2027-01-01T10:59:01-06:00"
+        },
+        {
+          "title": "Promo - Starfleet",
+          "start": "2027-01-01T10:59:01-06:00",
+          "stop": "2027-01-01T10:59:19-06:00"
+        },
+        {
+          "title": "Cross Promo - The Underworld",
+          "start": "2027-01-01T10:59:19-06:00",
+          "stop": "2027-01-01T10:59:37-06:00"
+        },
+        {
+          "title": "Promo - Kidz!",
+          "start": "2027-01-01T10:59:37-06:00",
+          "stop": "2027-01-01T10:59:55-06:00"
+        },
+        {
+          "title": "Promo - Gundam Tower Defense 2",
+          "start": "2027-01-01T10:59:55-06:00",
+          "stop": "2027-01-01T11:00:13-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 1",
+          "start": "2027-01-01T11:00:13-06:00",
+          "stop": "2027-01-01T11:00:31-06:00"
+        },
+        {
+          "title": "Cross Promo - Monster Island",
+          "start": "2027-01-01T11:00:31-06:00",
+          "stop": "2027-01-01T11:00:49-06:00"
+        },
+        {
+          "title": "Promo - The Movie Channel",
+          "start": "2027-01-01T11:00:49-06:00",
+          "stop": "2027-01-01T11:01:07-06:00"
+        },
+        {
+          "title": "Promo - 1930s",
+          "start": "2027-01-01T11:01:07-06:00",
+          "stop": "2027-01-01T11:01:25-06:00"
         }
       ],
       "logo": "logos/1000.png"
