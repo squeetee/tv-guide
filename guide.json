@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T20:01:24.831034-06:00",
+  "generated_at": "2027-01-01T20:16:24.806931-06:00",
   "timezone": "America/Chicago",
   "source": "tunarr-xmltv",
   "window_hours": 6,
-  "window_start": "2027-01-01T20:01:24.831034-06:00",
-  "window_end": "2027-01-02T02:01:24.831034-06:00",
+  "window_start": "2027-01-01T20:16:24.806931-06:00",
+  "window_end": "2027-01-02T02:16:24.806931-06:00",
   "channel_count": 37,
-  "programme_count": 1476,
+  "programme_count": 1474,
   "channels": [
     {
       "id": "C1.49.tunarr.com",
@@ -155,6 +155,13 @@
           "stop": "2027-01-02T02:15:00-06:00",
           "episode_title": "The Cactus Switch",
           "description": "After falling prey to a con game involving a diamond necklace, Bart ends up in a jail cell with an old but treacherous outlaw. With the help of his son, the cell mate breaks out but leaves Bart behind. After being released, Bart plots to recover his loss from the con with help from the outlaw's son and friends. Bart plans to split the recovery with the son, but the elder outlaw has other plans."
+        },
+        {
+          "title": "The King of Queens",
+          "start": "2027-01-02T02:15:00-06:00",
+          "stop": "2027-01-02T02:38:28-06:00",
+          "episode_title": "Cowardly Lyin'",
+          "description": "Carrie gets tickets to an opera but Doug doesn't want to go so he has Deacon help him lie to get out of it. Carrie catches him in the lie which prompts Doug to confess to a series of lies he's been hiding."
         }
       ],
       "logo": "logos/2.png"
@@ -196,13 +203,6 @@
       "number": 5,
       "name": "Sitcoms",
       "programmes": [
-        {
-          "title": "Spin City",
-          "start": "2027-01-01T19:41:21-06:00",
-          "stop": "2027-01-01T20:03:40-06:00",
-          "episode_title": "These Shoes Were Made for Cheatin'",
-          "description": "Mike tricks Nikki into attending couples counseling. Stuart visits Carter's gym for gay clients. Eighth graders challenge Randall to take a standardized test, and Paul winds up wearing a strange costume for a press conference."
-        },
         {
           "title": "The King of Queens",
           "start": "2027-01-01T20:03:40-06:00",
@@ -293,6 +293,13 @@
           "stop": "2027-01-02T02:02:04-06:00",
           "episode_title": "The Write Stuff",
           "description": "On Tool Time, Tim manages to throw himself out a window while doing renovation work. Jill tries to get Tim to help prepare for a tax audit. Brad and Randy become rivals when Brad's article \"\"Hey Yo!\"\" takes the spotlight away from Randy's \"\"Genetic Mutations in the Second Half of the 20th Century.\"\""
+        },
+        {
+          "title": "Home Improvement",
+          "start": "2027-01-02T02:02:04-06:00",
+          "stop": "2027-01-02T02:25:22-06:00",
+          "episode_title": "The Son Also Mooches",
+          "description": "It's Jill's turn to worry about needing glasses as she reaches middle age. Tim worries that his mother is going to lose money on another of his brother Jeff's business schemes."
         }
       ],
       "logo": "logos/5.png"
@@ -302,12 +309,6 @@
       "number": 11,
       "name": "Kidz!",
       "programmes": [
-        {
-          "title": "Looney Tunes",
-          "start": "2027-01-01T19:58:17-06:00",
-          "stop": "2027-01-01T20:05:59-06:00",
-          "episode_title": "Episode 14"
-        },
         {
           "title": "Pokémon",
           "start": "2027-01-01T20:05:59-06:00",
@@ -394,6 +395,12 @@
           "stop": "2027-01-02T02:07:16-06:00",
           "episode_title": "A Restoration Confrontation! (1)",
           "description": "Ash, Cilan, and Iris make their way to Twist Mountain where they come across a fossil dig that has discovered a fossil Tirtouga. However, Team Rocket arrives and steals the fossil."
+        },
+        {
+          "title": "Castle in the Sky",
+          "start": "2027-01-02T02:07:16-06:00",
+          "stop": "2027-01-02T04:12:44-06:00",
+          "description": "A young boy stumbles into a mysterious girl who floats down from the sky. The girl, Sheeta, was chased by pirates, army and government secret agents. In saving her life, they begin a high flying adventure that goes through all sorts of flying machines, eventually searching for Sheeta's identity in a floating castle of a lost civilization."
         }
       ],
       "logo": "logos/11.png"
@@ -403,13 +410,6 @@
       "number": 12,
       "name": "Tweenz",
       "programmes": [
-        {
-          "title": "Justice League",
-          "start": "2027-01-01T19:40:51-06:00",
-          "stop": "2027-01-01T20:04:31-06:00",
-          "episode_title": "The Terror Beyond (2)",
-          "description": "Fate and Aquaman want to sacrifice Grundy to prevent the return of a mystic being. The being arrives, and Aquaman leaves to protect Atlantis. Hawkgirl finds out the being visited her homeworld long ago."
-        },
         {
           "title": "The Three Stooges",
           "start": "2027-01-01T20:04:31-06:00",
@@ -558,12 +558,6 @@
       "number": 22,
       "name": "Holidays",
       "programmes": [
-        {
-          "title": "Frosty the Snowman",
-          "start": "2027-01-01T19:49:51-06:00",
-          "stop": "2027-01-01T20:16:07-06:00",
-          "description": "A living snowman and a little girl struggle to elude a greedy magician who is after the snowman's magic hat."
-        },
         {
           "title": "Rudolph the Red-Nosed Reindeer",
           "start": "2027-01-01T20:16:07-06:00",
@@ -774,6 +768,13 @@
           "stop": "2027-01-02T02:06:17-06:00",
           "episode_title": "The Prisoner of Rosemont Hall",
           "description": "When the son of an old friend goes missing, Jim goes to the young man's college to try and find out what happened."
+        },
+        {
+          "title": "Miami Vice",
+          "start": "2027-01-02T02:06:17-06:00",
+          "stop": "2027-01-02T02:54:25-06:00",
+          "episode_title": "A Rock and a Hard Place",
+          "description": "Two music executives try to ruin Caitlin's comeback by exposing Crockett as drug kingpin Burnett."
         }
       ],
       "logo": "logos/27.png"
@@ -925,6 +926,20 @@
           "start": "2027-01-02T01:58:57-06:00",
           "stop": "2027-01-02T02:04:59-06:00",
           "episode_title": "Nunnally Diary: Episode 2"
+        },
+        {
+          "title": "Code Geass: Lelouch of the Rebellion",
+          "start": "2027-01-02T02:04:59-06:00",
+          "stop": "2027-01-02T02:12:07-06:00",
+          "episode_title": "Picture Drama R2: Turn 0.56",
+          "description": "Turn 0.56 is the second picture drama of Code Geass: Lelouch of the Rebellion R2. This picture drama is set before the first episode of Season 2. It features Suzaku, Gino, and Anya finding a little girl among the rubble in the latest area they've helped to conquer for Britannia."
+        },
+        {
+          "title": "Your Lie in April",
+          "start": "2027-01-02T02:12:07-06:00",
+          "stop": "2027-01-02T02:35:53-06:00",
+          "episode_title": "Friend A",
+          "description": "Kousei, Tsubaki & Watari sit down to watch Kaori's performance which ends up being completely unlike anything else they've seen. Kaori just seems to have a way with music completely different to how Kousei was taught."
         }
       ],
       "logo": "logos/32.png"
@@ -972,13 +987,6 @@
       "number": 45,
       "name": "Mobile Suit Network",
       "programmes": [
-        {
-          "title": "Gundam Breaker: Battlogue",
-          "start": "2027-01-01T19:53:19-06:00",
-          "stop": "2027-01-01T20:11:03-06:00",
-          "episode_title": "UNDER THE MASK",
-          "description": "Takuma has appeared at last, and Mahara unleashes the hidden full power of the Gundam Barbataurus against him. Thus begins the final confrontation of a Gunpla Battle surpassing the imagination of any Gunpla Fighter."
-        },
         {
           "title": "SD Gundam Force",
           "start": "2027-01-01T20:11:03-06:00",
@@ -1082,6 +1090,12 @@
           "start": "2027-01-02T01:58:59-06:00",
           "stop": "2027-01-02T02:15:51-06:00",
           "episode_title": "Musha, Knight, Command - SD Gundam Scramble"
+        },
+        {
+          "title": "Mobile Suit SD Gundam",
+          "start": "2027-01-02T02:15:51-06:00",
+          "stop": "2027-01-02T02:30:54-06:00",
+          "episode_title": "The Tale of the SD Warring States: World Peace Chapter"
         }
       ],
       "logo": "logos/45.png"
@@ -1176,12 +1190,6 @@
       "number": 48,
       "name": "Cosmic Era",
       "programmes": [
-        {
-          "title": "Mobile Suit Gundam SEED Destiny",
-          "start": "2027-01-01T19:19:49-06:00",
-          "stop": "2027-01-01T20:06:45-06:00",
-          "episode_title": "Final Plus: The Chosen Future"
-        },
         {
           "title": "Mobile Suit Gundam SEED FREEDOM",
           "start": "2027-01-01T20:06:45-06:00",
@@ -1368,13 +1376,6 @@
       "programmes": [
         {
           "title": "Babylon 5",
-          "start": "2027-01-01T19:32:17-06:00",
-          "stop": "2027-01-01T20:15:09-06:00",
-          "episode_title": "Points of Departure",
-          "description": "As Captain John Sheridan assumes command of Babylon 5, he learns the reason why the Minbari inexplicably surrendered to Earth in the Earth-Minbari War while a renegade Minbari ship seeks to restart it."
-        },
-        {
-          "title": "Babylon 5",
           "start": "2027-01-01T20:15:09-06:00",
           "stop": "2027-01-01T20:58:03-06:00",
           "episode_title": "Revelations",
@@ -1422,13 +1423,6 @@
       "number": 65,
       "name": "Stargate Command",
       "programmes": [
-        {
-          "title": "Stargate Atlantis",
-          "start": "2027-01-01T19:25:50-06:00",
-          "stop": "2027-01-01T20:08:32-06:00",
-          "episode_title": "Misbegotten (3)",
-          "description": "The Atlantis team must decide the fate of a colony of Wraith they have turned into humans. Dr. Weir must defend her leadership when she is evaluated by the I.O.A."
-        },
         {
           "title": "Stargate Universe",
           "start": "2027-01-01T20:08:32-06:00",
@@ -1516,13 +1510,6 @@
       "programmes": [
         {
           "title": "Star Trek: Voyager",
-          "start": "2027-01-01T19:26:21-06:00",
-          "stop": "2027-01-01T20:11:14-06:00",
-          "episode_title": "Prophecy",
-          "description": "Stardate: 54518.2 - The captain of a Klingon ship on a generational holy mission believes Torres' unborn child may lead them to a new era of enlightenment."
-        },
-        {
-          "title": "Star Trek: Voyager",
           "start": "2027-01-01T20:11:14-06:00",
           "stop": "2027-01-01T20:56:07-06:00",
           "episode_title": "The Void",
@@ -1576,6 +1563,13 @@
           "stop": "2027-01-02T02:11:30-06:00",
           "episode_title": "Firstborn",
           "description": "Stardate: 47779.4. A disinterested Alexander must face his first Right of Ascension passage, but a mysterious warrior by the name of K'Mtar brings with him a disturbing request."
+        },
+        {
+          "title": "Star Trek: The Next Generation",
+          "start": "2027-01-02T02:11:30-06:00",
+          "stop": "2027-01-02T02:54:57-06:00",
+          "episode_title": "Bloodlines",
+          "description": "Stardate: 47829.1. Picard tries to save his newly-discovered son from the retaliation of a vengeful Ferengi whose only son was killed by Picard during the Battle of Maxia many years before."
         }
       ],
       "logo": "logos/66.png"
@@ -1818,6 +1812,12 @@
           "start": "2027-01-02T00:41:38-06:00",
           "stop": "2027-01-02T02:10:01-06:00",
           "description": "Charles 'Pittsburgh' Markham rides roughshod over his friends, his lovers, and his ideals in his trek toward financial success in the Pittsburgh steel industry, only to find himself deserted and lonely at the top. When his crash comes, he finds that fate has dealt him a second chance."
+        },
+        {
+          "title": "Reap the Wild Wind",
+          "start": "2027-01-02T02:10:01-06:00",
+          "stop": "2027-01-02T04:09:13-06:00",
+          "description": "The Florida Keys in 1840, where the implacable hurricanes of the Caribbean scream, where the salvagers of Key West, like the intrepid and beautiful Loxi Claiborne and her crew, reap, aboard frail schooners, the harvest of the wild wind, facing the shark teeth of the reefs to rescue the sailors and the cargo from the shipwrecks caused by the scavengers of the sea."
         }
       ],
       "logo": "logos/104.png"
@@ -1827,12 +1827,6 @@
       "number": 105,
       "name": "1950s",
       "programmes": [
-        {
-          "title": "12 Angry Men",
-          "start": "2027-01-01T18:33:48-06:00",
-          "stop": "2027-01-01T20:11:04-06:00",
-          "description": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other."
-        },
         {
           "title": "The Conqueror",
           "start": "2027-01-01T20:11:04-06:00",
@@ -1897,12 +1891,6 @@
       "number": 107,
       "name": "1970s",
       "programmes": [
-        {
-          "title": "The Car",
-          "start": "2027-01-01T18:36:57-06:00",
-          "stop": "2027-01-01T20:14:07-06:00",
-          "description": "The Utah community of Santa Ynez is being terrorized by a mysterious black coupe that appears out of nowhere and begins running people down. After the car kills off the town sheriff, Captain Wade Parent is determined to stop the murderous driver."
-        },
         {
           "title": "The Dunwich Horror",
           "start": "2027-01-01T20:14:07-06:00",
@@ -2101,256 +2089,6 @@
       "number": 1000,
       "name": "Promos",
       "programmes": [
-        {
-          "title": "Promo - Gundam Browser Shooter 2",
-          "start": "2027-01-01T20:01:14-06:00",
-          "stop": "2027-01-01T20:01:32-06:00"
-        },
-        {
-          "title": "Promo - Action",
-          "start": "2027-01-01T20:01:32-06:00",
-          "stop": "2027-01-01T20:01:50-06:00"
-        },
-        {
-          "title": "Cross Promo - Adrenaline",
-          "start": "2027-01-01T20:01:50-06:00",
-          "stop": "2027-01-01T20:02:08-06:00"
-        },
-        {
-          "title": "Promo - The Movie Channel",
-          "start": "2027-01-01T20:02:08-06:00",
-          "stop": "2027-01-01T20:02:26-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 1",
-          "start": "2027-01-01T20:02:26-06:00",
-          "stop": "2027-01-01T20:02:44-06:00"
-        },
-        {
-          "title": "Promo - Gundam RTS 2",
-          "start": "2027-01-01T20:02:44-06:00",
-          "stop": "2027-01-01T20:03:02-06:00"
-        },
-        {
-          "title": "Promo - 1900s & Before",
-          "start": "2027-01-01T20:03:02-06:00",
-          "stop": "2027-01-01T20:03:20-06:00"
-        },
-        {
-          "title": "Promo - Monster Island",
-          "start": "2027-01-01T20:03:20-06:00",
-          "stop": "2027-01-01T20:03:38-06:00"
-        },
-        {
-          "title": "Cross Promo - Kidz!",
-          "start": "2027-01-01T20:03:38-06:00",
-          "stop": "2027-01-01T20:03:56-06:00"
-        },
-        {
-          "title": "Promo - Anime Movies",
-          "start": "2027-01-01T20:03:56-06:00",
-          "stop": "2027-01-01T20:04:14-06:00"
-        },
-        {
-          "title": "Promo - Sci-Fi",
-          "start": "2027-01-01T20:04:14-06:00",
-          "stop": "2027-01-01T20:04:32-06:00"
-        },
-        {
-          "title": "Promo - 1980s",
-          "start": "2027-01-01T20:04:32-06:00",
-          "stop": "2027-01-01T20:04:50-06:00"
-        },
-        {
-          "title": "Promo - 1990s",
-          "start": "2027-01-01T20:04:50-06:00",
-          "stop": "2027-01-01T20:05:08-06:00"
-        },
-        {
-          "title": "Cross Promo - Sci-Fi",
-          "start": "2027-01-01T20:05:08-06:00",
-          "stop": "2027-01-01T20:05:26-06:00"
-        },
-        {
-          "title": "Promo - 1930s",
-          "start": "2027-01-01T20:05:26-06:00",
-          "stop": "2027-01-01T20:05:44-06:00"
-        },
-        {
-          "title": "Cross Promo - 2020s",
-          "start": "2027-01-01T20:05:44-06:00",
-          "stop": "2027-01-01T20:06:02-06:00"
-        },
-        {
-          "title": "Cross Promo - The Underworld",
-          "start": "2027-01-01T20:06:02-06:00",
-          "stop": "2027-01-01T20:06:20-06:00"
-        },
-        {
-          "title": "Cross Promo - Syndication",
-          "start": "2027-01-01T20:06:20-06:00",
-          "stop": "2027-01-01T20:06:38-06:00"
-        },
-        {
-          "title": "Cross Promo - 2000s",
-          "start": "2027-01-01T20:06:38-06:00",
-          "stop": "2027-01-01T20:06:56-06:00"
-        },
-        {
-          "title": "Promo - Gundam Tower Defense 2",
-          "start": "2027-01-01T20:06:56-06:00",
-          "stop": "2027-01-01T20:07:14-06:00"
-        },
-        {
-          "title": "Cross Promo - Stargate Command",
-          "start": "2027-01-01T20:07:14-06:00",
-          "stop": "2027-01-01T20:07:32-06:00"
-        },
-        {
-          "title": "Promo - Gundam Browser Shooter 1",
-          "start": "2027-01-01T20:07:32-06:00",
-          "stop": "2027-01-01T20:07:50-06:00"
-        },
-        {
-          "title": "Promo - 1970s",
-          "start": "2027-01-01T20:07:50-06:00",
-          "stop": "2027-01-01T20:08:08-06:00"
-        },
-        {
-          "title": "Promo - Universal Century",
-          "start": "2027-01-01T20:08:08-06:00",
-          "stop": "2027-01-01T20:08:26-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 1",
-          "start": "2027-01-01T20:08:26-06:00",
-          "stop": "2027-01-01T20:08:44-06:00"
-        },
-        {
-          "title": "Cross Promo - 1950s",
-          "start": "2027-01-01T20:08:44-06:00",
-          "stop": "2027-01-01T20:09:02-06:00"
-        },
-        {
-          "title": "Cross Promo - Mobile Suit Network",
-          "start": "2027-01-01T20:09:02-06:00",
-          "stop": "2027-01-01T20:09:20-06:00"
-        },
-        {
-          "title": "Cross Promo - Fright Night",
-          "start": "2027-01-01T20:09:20-06:00",
-          "stop": "2027-01-01T20:09:38-06:00"
-        },
-        {
-          "title": "Promo - Gundam TV",
-          "start": "2027-01-01T20:09:38-06:00",
-          "stop": "2027-01-01T20:09:56-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 2",
-          "start": "2027-01-01T20:09:56-06:00",
-          "stop": "2027-01-01T20:10:14-06:00"
-        },
-        {
-          "title": "Promo - Gundam RTS 1",
-          "start": "2027-01-01T20:10:14-06:00",
-          "stop": "2027-01-01T20:10:32-06:00"
-        },
-        {
-          "title": "Promo - Westerns",
-          "start": "2027-01-01T20:10:32-06:00",
-          "stop": "2027-01-01T20:10:50-06:00"
-        },
-        {
-          "title": "Cross Promo - 1990s",
-          "start": "2027-01-01T20:10:50-06:00",
-          "stop": "2027-01-01T20:11:08-06:00"
-        },
-        {
-          "title": "Promo - 1960s",
-          "start": "2027-01-01T20:11:08-06:00",
-          "stop": "2027-01-01T20:11:26-06:00"
-        },
-        {
-          "title": "Promo - War Room",
-          "start": "2027-01-01T20:11:26-06:00",
-          "stop": "2027-01-01T20:11:44-06:00"
-        },
-        {
-          "title": "Cross Promo - Westerns",
-          "start": "2027-01-01T20:11:44-06:00",
-          "stop": "2027-01-01T20:12:02-06:00"
-        },
-        {
-          "title": "Promo - Squeetee.com 2",
-          "start": "2027-01-01T20:12:02-06:00",
-          "stop": "2027-01-01T20:12:20-06:00"
-        },
-        {
-          "title": "Promo - 2010s",
-          "start": "2027-01-01T20:12:20-06:00",
-          "stop": "2027-01-01T20:12:38-06:00"
-        },
-        {
-          "title": "Promo - Comedy",
-          "start": "2027-01-01T20:12:38-06:00",
-          "stop": "2027-01-01T20:12:56-06:00"
-        },
-        {
-          "title": "Cross Promo - Starfleet",
-          "start": "2027-01-01T20:12:56-06:00",
-          "stop": "2027-01-01T20:13:14-06:00"
-        },
-        {
-          "title": "Cross Promo - 1940s",
-          "start": "2027-01-01T20:13:14-06:00",
-          "stop": "2027-01-01T20:13:32-06:00"
-        },
-        {
-          "title": "Cross Promo - The Movie Channel",
-          "start": "2027-01-01T20:13:32-06:00",
-          "stop": "2027-01-01T20:13:50-06:00"
-        },
-        {
-          "title": "Promo - Haro Herald 1",
-          "start": "2027-01-01T20:13:50-06:00",
-          "stop": "2027-01-01T20:14:08-06:00"
-        },
-        {
-          "title": "Cross Promo - Adrenaline",
-          "start": "2027-01-01T20:14:08-06:00",
-          "stop": "2027-01-01T20:14:26-06:00"
-        },
-        {
-          "title": "Promo - War Room",
-          "start": "2027-01-01T20:14:26-06:00",
-          "stop": "2027-01-01T20:14:44-06:00"
-        },
-        {
-          "title": "Promo - Gundam Browser Shooter 2",
-          "start": "2027-01-01T20:14:44-06:00",
-          "stop": "2027-01-01T20:15:02-06:00"
-        },
-        {
-          "title": "Cross Promo - War Room",
-          "start": "2027-01-01T20:15:02-06:00",
-          "stop": "2027-01-01T20:15:20-06:00"
-        },
-        {
-          "title": "Cross Promo - Westerns",
-          "start": "2027-01-01T20:15:20-06:00",
-          "stop": "2027-01-01T20:15:38-06:00"
-        },
-        {
-          "title": "Promo - 1970s",
-          "start": "2027-01-01T20:15:38-06:00",
-          "stop": "2027-01-01T20:15:56-06:00"
-        },
-        {
-          "title": "Cross Promo - 1930s",
-          "start": "2027-01-01T20:15:56-06:00",
-          "stop": "2027-01-01T20:16:14-06:00"
-        },
         {
           "title": "Promo - Comedy",
           "start": "2027-01-01T20:16:14-06:00",
@@ -8100,6 +7838,256 @@
           "title": "Promo - Stargate Command",
           "start": "2027-01-02T02:01:08-06:00",
           "stop": "2027-01-02T02:01:27-06:00"
+        },
+        {
+          "title": "Cross Promo - Cosmic Era",
+          "start": "2027-01-02T02:01:27-06:00",
+          "stop": "2027-01-02T02:01:45-06:00"
+        },
+        {
+          "title": "Cross Promo - Adrenaline",
+          "start": "2027-01-02T02:01:45-06:00",
+          "stop": "2027-01-02T02:02:03-06:00"
+        },
+        {
+          "title": "Promo - Kidz!",
+          "start": "2027-01-02T02:02:03-06:00",
+          "stop": "2027-01-02T02:02:21-06:00"
+        },
+        {
+          "title": "Promo - Haro Herald 2",
+          "start": "2027-01-02T02:02:21-06:00",
+          "stop": "2027-01-02T02:02:39-06:00"
+        },
+        {
+          "title": "Promo - 1990s",
+          "start": "2027-01-02T02:02:39-06:00",
+          "stop": "2027-01-02T02:02:57-06:00"
+        },
+        {
+          "title": "Promo - War Room",
+          "start": "2027-01-02T02:02:57-06:00",
+          "stop": "2027-01-02T02:03:15-06:00"
+        },
+        {
+          "title": "Promo - Tweenz",
+          "start": "2027-01-02T02:03:15-06:00",
+          "stop": "2027-01-02T02:03:33-06:00"
+        },
+        {
+          "title": "Promo - 1950s",
+          "start": "2027-01-02T02:03:33-06:00",
+          "stop": "2027-01-02T02:03:51-06:00"
+        },
+        {
+          "title": "Cross Promo - Starfleet",
+          "start": "2027-01-02T02:03:51-06:00",
+          "stop": "2027-01-02T02:04:09-06:00"
+        },
+        {
+          "title": "Cross Promo - 2020s",
+          "start": "2027-01-02T02:04:09-06:00",
+          "stop": "2027-01-02T02:04:27-06:00"
+        },
+        {
+          "title": "Cross Promo - Mobile Suit Network",
+          "start": "2027-01-02T02:04:27-06:00",
+          "stop": "2027-01-02T02:04:45-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 2",
+          "start": "2027-01-02T02:04:45-06:00",
+          "stop": "2027-01-02T02:05:03-06:00"
+        },
+        {
+          "title": "Promo - 1970s",
+          "start": "2027-01-02T02:05:03-06:00",
+          "stop": "2027-01-02T02:05:21-06:00"
+        },
+        {
+          "title": "Promo - Gundam Table Top Game 1",
+          "start": "2027-01-02T02:05:21-06:00",
+          "stop": "2027-01-02T02:05:39-06:00"
+        },
+        {
+          "title": "Promo - Holidays",
+          "start": "2027-01-02T02:05:39-06:00",
+          "stop": "2027-01-02T02:05:57-06:00"
+        },
+        {
+          "title": "Cross Promo - Universal Century",
+          "start": "2027-01-02T02:05:57-06:00",
+          "stop": "2027-01-02T02:06:15-06:00"
+        },
+        {
+          "title": "Promo - The Underworld",
+          "start": "2027-01-02T02:06:15-06:00",
+          "stop": "2027-01-02T02:06:33-06:00"
+        },
+        {
+          "title": "Cross Promo - Sitcoms",
+          "start": "2027-01-02T02:06:33-06:00",
+          "stop": "2027-01-02T02:06:51-06:00"
+        },
+        {
+          "title": "Cross Promo - Monster Island",
+          "start": "2027-01-02T02:06:51-06:00",
+          "stop": "2027-01-02T02:07:09-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 2",
+          "start": "2027-01-02T02:07:09-06:00",
+          "stop": "2027-01-02T02:07:27-06:00"
+        },
+        {
+          "title": "Promo - 1980s",
+          "start": "2027-01-02T02:07:27-06:00",
+          "stop": "2027-01-02T02:07:45-06:00"
+        },
+        {
+          "title": "Cross Promo - 1960s",
+          "start": "2027-01-02T02:07:45-06:00",
+          "stop": "2027-01-02T02:08:03-06:00"
+        },
+        {
+          "title": "Cross Promo - Sci-Fi",
+          "start": "2027-01-02T02:08:03-06:00",
+          "stop": "2027-01-02T02:08:21-06:00"
+        },
+        {
+          "title": "Cross Promo - 2010s",
+          "start": "2027-01-02T02:08:21-06:00",
+          "stop": "2027-01-02T02:08:39-06:00"
+        },
+        {
+          "title": "Promo - Starfleet",
+          "start": "2027-01-02T02:08:39-06:00",
+          "stop": "2027-01-02T02:08:57-06:00"
+        },
+        {
+          "title": "Promo - Gundam TV",
+          "start": "2027-01-02T02:08:57-06:00",
+          "stop": "2027-01-02T02:09:15-06:00"
+        },
+        {
+          "title": "Cross Promo - 1940s",
+          "start": "2027-01-02T02:09:15-06:00",
+          "stop": "2027-01-02T02:09:33-06:00"
+        },
+        {
+          "title": "Promo - 2020s",
+          "start": "2027-01-02T02:09:33-06:00",
+          "stop": "2027-01-02T02:09:51-06:00"
+        },
+        {
+          "title": "Promo - 1900s & Before",
+          "start": "2027-01-02T02:09:51-06:00",
+          "stop": "2027-01-02T02:10:09-06:00"
+        },
+        {
+          "title": "Cross Promo - 1930s",
+          "start": "2027-01-02T02:10:09-06:00",
+          "stop": "2027-01-02T02:10:27-06:00"
+        },
+        {
+          "title": "Promo - The Movie Channel",
+          "start": "2027-01-02T02:10:27-06:00",
+          "stop": "2027-01-02T02:10:45-06:00"
+        },
+        {
+          "title": "Promo - Sci-Fi",
+          "start": "2027-01-02T02:10:45-06:00",
+          "stop": "2027-01-02T02:11:03-06:00"
+        },
+        {
+          "title": "Promo - 1940s",
+          "start": "2027-01-02T02:11:03-06:00",
+          "stop": "2027-01-02T02:11:21-06:00"
+        },
+        {
+          "title": "Promo - 2000s",
+          "start": "2027-01-02T02:11:21-06:00",
+          "stop": "2027-01-02T02:11:39-06:00"
+        },
+        {
+          "title": "Promo - Universal Century",
+          "start": "2027-01-02T02:11:39-06:00",
+          "stop": "2027-01-02T02:11:57-06:00"
+        },
+        {
+          "title": "Promo - Westerns",
+          "start": "2027-01-02T02:11:57-06:00",
+          "stop": "2027-01-02T02:12:15-06:00"
+        },
+        {
+          "title": "Promo - Sitcoms",
+          "start": "2027-01-02T02:12:15-06:00",
+          "stop": "2027-01-02T02:12:33-06:00"
+        },
+        {
+          "title": "Promo - Squeetee.com 2",
+          "start": "2027-01-02T02:12:33-06:00",
+          "stop": "2027-01-02T02:12:51-06:00"
+        },
+        {
+          "title": "Promo - Gundam RTS 1",
+          "start": "2027-01-02T02:12:51-06:00",
+          "stop": "2027-01-02T02:13:09-06:00"
+        },
+        {
+          "title": "Cross Promo - Japanimation",
+          "start": "2027-01-02T02:13:09-06:00",
+          "stop": "2027-01-02T02:13:27-06:00"
+        },
+        {
+          "title": "Promo - 1920s",
+          "start": "2027-01-02T02:13:27-06:00",
+          "stop": "2027-01-02T02:13:45-06:00"
+        },
+        {
+          "title": "Promo - Monster Island",
+          "start": "2027-01-02T02:13:45-06:00",
+          "stop": "2027-01-02T02:14:03-06:00"
+        },
+        {
+          "title": "Cross Promo - Syndication",
+          "start": "2027-01-02T02:14:03-06:00",
+          "stop": "2027-01-02T02:14:21-06:00"
+        },
+        {
+          "title": "Cross Promo - Kidz!",
+          "start": "2027-01-02T02:14:21-06:00",
+          "stop": "2027-01-02T02:14:39-06:00"
+        },
+        {
+          "title": "Cross Promo - Westerns",
+          "start": "2027-01-02T02:14:39-06:00",
+          "stop": "2027-01-02T02:14:57-06:00"
+        },
+        {
+          "title": "Promo - Action",
+          "start": "2027-01-02T02:14:57-06:00",
+          "stop": "2027-01-02T02:15:15-06:00"
+        },
+        {
+          "title": "Cross Promo - 2000s",
+          "start": "2027-01-02T02:15:15-06:00",
+          "stop": "2027-01-02T02:15:33-06:00"
+        },
+        {
+          "title": "Promo - Gundam Browser Shooter 2",
+          "start": "2027-01-02T02:15:33-06:00",
+          "stop": "2027-01-02T02:15:51-06:00"
+        },
+        {
+          "title": "Promo - Anime Movies",
+          "start": "2027-01-02T02:15:51-06:00",
+          "stop": "2027-01-02T02:16:09-06:00"
+        },
+        {
+          "title": "Cross Promo - Fright Night",
+          "start": "2027-01-02T02:16:09-06:00",
+          "stop": "2027-01-02T02:16:27-06:00"
         }
       ],
       "logo": "logos/1000.png"
